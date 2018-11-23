@@ -12,6 +12,8 @@ Description:
 - CH Core Patient 
 - Next steps
 
+Telco Infos:
+
 Dial-in number (CH): 044 513 30 38
 Access code: 816942#
 
