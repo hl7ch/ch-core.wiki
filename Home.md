@@ -1,7 +1,21 @@
-Welcome to the ch-core wiki!
-
 Current:
-Doodle for participating in biweekly calls for interested participants [Doodle](https://doodle.com/poll/7dyrde389imwna44).
+
+**3.12.2018 Telco HL7.ch Arbeitsgruppe FHIR - CH Core Kickoff**
+Date and Time: 12/03/2018 4:00 PM Europe/Amsterdam GMT+0100
+Description: - Presentation of fhir.ch
+- FHIR CH Core Implementation Guide setup
+    -  CI Build of Implementation Guide
+    -  Documentation, Development Setup, local build
+- CH Core Patient 
+- Next steps
+
+Dial-in number (CH): 044 513 30 38
+Access code: 816942#
+[International dial-in numbers](https://fccdl.in/i/oliver_egger)
+Online meeting ID: oliver_egger
+[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)
+
+Upcoming Meetings:
 
 History:
 
