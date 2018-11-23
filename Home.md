@@ -23,10 +23,10 @@ Online meeting ID: oliver_egger
 
 Upcoming Meetings:
 
-** 17.12.2018 Telco HL7.ch Arbeitsgruppe FHIR**
-**  7.01.2019 Telco HL7.ch Arbeitsgruppe FHIR**
-** 21.01.2019 Telco HL7.ch Arbeitsgruppe FHIR**
-**  4.02.2019 Telco HL7.ch Arbeitsgruppe FHIR**
+**17.12.2018 Telco HL7.ch Arbeitsgruppe FHIR**
+**7.01.2019 Telco HL7.ch Arbeitsgruppe FHIR**
+**21.01.2019 Telco HL7.ch Arbeitsgruppe FHIR**
+**4.02.2019 Telco HL7.ch Arbeitsgruppe FHIR**
 
 History:
 
