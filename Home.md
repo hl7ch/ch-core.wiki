@@ -23,6 +23,11 @@ Online meeting ID: oliver_egger
 
 Upcoming Meetings:
 
+** 17.12.2018 Telco HL7.ch Arbeitsgruppe FHIR **
+**  7.01.2019 Telco HL7.ch Arbeitsgruppe FHIR **
+** 21.01.2019 Telco HL7.ch Arbeitsgruppe FHIR **
+**  4.02.2019 Telco HL7.ch Arbeitsgruppe FHIR **
+
 History:
 
 2018-11-06 Kickoff FHIR Core development through HL7 Switzerland TC meeting [slides](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20181106_HL7ch_TCMeeting.pdf) 
