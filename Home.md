@@ -1,34 +1,70 @@
-Current:
-
-**3.12.2018 Telco HL7.ch Arbeitsgruppe FHIR - CH Core Kickoff**
+# 17.12.2018 Telco II - HL7.ch Arbeitsgruppe FHIR - CH Core Patient & Practitioner, Priorization
 
 Date and Time: 12/03/2018 4:00 PM Europe/Amsterdam GMT+0100
 
-Description: 
+**Agenda**
+- Housekeeping (5min)
+- Update to CH Core Patient (15 min)
+    - religiousData from eCH
+    - Frau Brönnimann as an example?
+- CH Core Practitioner (20 min)
+    - First draft
+    - Relation to organisation
+    - PracitionerRole
+    - ZSR Number discussion
+- Planning of Resource profiling for CH-Core, Priority of resource profiling and which uses cases we want to cover (15 min)
+    - Kann [CDA-CH V2 Hüftgelenkersatz](http://e-health-wiki.ch/index.php/Ehscda:CDA-CH_2017_(specification)#Storyboard_.22H.C3.BCftgelenkersatz.22) eine Grundlage sein?
+    - Implementierungsleitfäden Austauschformate [eHealth Suisse Wiki](http://e-health-wiki.ch/index.php/EHealth_Suisse_Wiki)
+- AOB (5 min)
+
+Telco Infos:
+
+Dial-in number (CH): 044 513 30 38
+Access code: 816942#
+[International dial-in numbers](https://fccdl.in/i/oliver_egger)
+Online meeting ID: oliver_egger
+[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)
+
+
+# 3.12.2018 Telco HL7.ch Arbeitsgruppe FHIR - CH Core Kickoff
+Meeting notes
+
 - Presentation of fhir.ch
 - FHIR CH Core Implementation Guide setup
     -  CI Build of Implementation Guide
     -  Documentation, Development Setup, local build
 - CH Core Patient 
     Fragen: 
-    [] Braucht es 3.3.4  religionData für den Schweizer Patient?
-    [] Frau Brönnimann als Beispiel?
-- Next steps
+    - Braucht es 3.3.4  religionData für den Schweizer Patient?
+        ja: innerhalb des Spitals zum Beispiel für Seelsorgers
+        ja: Pallativcare
+    - Frau Brönnimann als Beispiel? Francois schickt Beispiel
 
-Telco Infos:
+    Fragen: Versicherungsdaten wo werden die abgelegt? Marco: Wären die nicht in der Coverage? und Claim? http://hl7.org/fhir/financial-module.htm
 
-Dial-in number (CH): 044 513 30 38
-Access code: 816942#
+    Roeland: nach CH Core Patient auch CH Core Practitioner abiilden 
+    
+    Agenda im Kontext von CH Core Practitioner auch Relation zu Organsitionen anschauen, auch zusammen mit PractitionerRole
 
-[International dial-in numbers](https://fccdl.in/i/oliver_egger)
+    Als weiteren Anwendungsfall sollten wir auch abbilden: Hospitalisationsfall und ambulanter Fall.
+    - Hyoptheses beides als Encounter (rekursive)
+    - Bzw. eine priorisierte Liste erstellen, welche Anwendungsfälle wir in einer 1. Phase abbilden wollen.
+    - EpisodeOfCare -> medizinisher Fall
+    - Fall im Spital stationär solange wie er dauert
+        
+    Weiterer Anwendungsfall:   
+    - Nach dem CH Patient einen CH Profil Versicherten definieren und dort drin käme dann die Coverage/Patient plus weiteres ist.
+    - Marcel Hanselmann: eCH hat Fachgruppe Administratives  
 
-Online meeting ID: oliver_egger
+    Marco: Fokus Interoperabilität 
 
-[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)
+    Emmanuel: Etappen definieren für die nächsten Ressourcen, Liste füllen aus den Anwendungszenarien, klar priorisieren 1. Etappe, 2. Etappe
 
-Upcoming Meetings:
+    Gabriel Tanguay
 
-17.12.2018 Telco HL7.ch Arbeitsgruppe FHIR
+Participants: Roeland Luykx, Juerg Bleuer, Marco Descher, Andy Phan, Peter Bloch, Marcel Hanselmann, Thomas Huster, Emmanuel Eschmann, Walter Wellauer, Cyrill Zadra, Gabriel Tanguay, François von Kaenel, Oliver Egger
+
+# Upcoming Meetings:
 
  7.01.2019 Telco HL7.ch Arbeitsgruppe FHIR
 
