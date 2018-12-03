@@ -10,6 +10,9 @@ Description:
     -  CI Build of Implementation Guide
     -  Documentation, Development Setup, local build
 - CH Core Patient 
+    Fragen: 
+    [] Braucht es 3.3.4  religionData für den Schweizer Patient?
+    [] Frau Brönnimann als Beispiel?
 - Next steps
 
 Telco Infos:
