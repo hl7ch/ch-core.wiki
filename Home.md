@@ -2,7 +2,7 @@ see also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 # 17.12.2018 Telco II - HL7.ch Arbeitsgruppe FHIR - CH Core Patient & Practitioner, Priorization
 
-Date and Time: 12/03/2018 4:00 PM Europe/Amsterdam GMT+0100
+Date and Time: 17.12.2018 4:00 PM Europe/Amsterdam GMT+0100
 
 **Agenda**
 - Housekeeping (5min)
