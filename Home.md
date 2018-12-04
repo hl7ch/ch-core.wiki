@@ -62,8 +62,6 @@ Meeting notes
 
     Emmanuel: Etappen definieren für die nächsten Ressourcen, Liste füllen aus den Anwendungszenarien, klar priorisieren 1. Etappe, 2. Etappe
 
-    Gabriel Tanguay
-
 Participants: Roeland Luykx, Juerg Bleuer, Marco Descher, Andy Phan, Peter Bloch, Marcel Hanselmann, Thomas Huster, Emmanuel Eschmann, Walter Wellauer, Cyrill Zadra, Gabriel Tanguay, François von Kaenel, Oliver Egger
 
 # Upcoming Meetings:
