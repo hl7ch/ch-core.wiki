@@ -6,7 +6,7 @@ Date and Time: 12/03/2018 4:00 PM Europe/Amsterdam GMT+0100
 
 **Agenda**
 - Housekeeping (5min)
-- Update to CH Core Patient (15 min)
+- Update to [CH Core Patient](http://build.fhir.org/ig/hl7ch/ch-core/StructureDefinition-ch-core-patient.html) (15 min)
     - religiousData from eCH
     - Frau Brönnimann as an example?
 - CH Core Practitioner (20 min)
@@ -29,7 +29,8 @@ Online meeting ID: oliver_egger
 
 
 # 3.12.2018 Telco HL7.ch Arbeitsgruppe FHIR - CH Core Kickoff
-Meeting notes
+
+**Meeting notes (OE)**
 
 - Presentation of fhir.ch
 - FHIR CH Core Implementation Guide setup
