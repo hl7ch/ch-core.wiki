@@ -7,13 +7,21 @@ Date and Time: 17.12.2018 4:00 PM Europe/Amsterdam GMT+0100
 **Agenda**
 - Housekeeping (5min)
 - Update to [CH Core Patient](http://build.fhir.org/ig/hl7ch/ch-core/StructureDefinition-ch-core-patient.html) (15 min)
-    - religiousData from eCH
-    - Frau Brönnimann as an example?
+    - religiousData from eCH, [Profile](http://build.fhir.org/ig/hl7ch/ch-core/StructureDefinition-ch-core-patient-religion.html), [eCH Code System](http://build.fhir.org/ig/hl7ch/ch-core/CodeSystem-ech-11-religion.html)
+    - [Frau Brönnimann by BFH](http://build.fhir.org/ig/hl7ch/ch-core/Patient-ElisabethBroennimannByBFH.html) 
+    - Vergleich mit [HCIM Patient - nl.zorg.Patient](https://zibs.nl/wiki/Patient-v3.1.1(2018EN))
+         - HCIM Patient: NL-CM:0.1.31 Verwendung von MultipleBirthIndicator in der Schweiz?
+         - HCIM Patient: NL-CM:0.1.32 Verwendung von DeathIndicator, NL-CM:0.1.33 DateOfDeath in der Schweiz?
 - CH Core Practitioner (20 min)
-    - First draft
-    - Relation to organisation
-    - PracitionerRole
+    - First draft [Profile](http://build.fhir.org/ig/hl7ch/ch-core/StructureDefinition-ch-core-practitioner.html)
+    - [Dr. med. Hanspeter Wenger by BFH](http://build.fhir.org/ig/hl7ch/ch-core/Practitioner-HanspeterWengerByBFH.html)
+    - Relation to organisation tbd
+    - PracitionerRole tbd
     - ZSR Number discussion
+    - NamingSystem OID für K-Nummer? The K number is issued to service providers who perform services for the health insurance companies in an employment relationship. See [Sasis](https://www.sasis.ch/de/780)
+    - NamingSystem OID für NIF-Nummer? Providers of benefits covered by the invalidity insurance receive their own identification number (NIF). See [ZAS](https://www.zas.admin.ch/zas/de/home/partenaires-et-institutions-/paiement-des-prestations-individuelles-avs-ai/information-a-l-attention-des-fournisseurs-de-prestations.html)
+
+
 - Planning of Resource profiling for CH-Core, Priority of resource profiling and which uses cases we want to cover (15 min)
     - Kann [CDA-CH V2 Hüftgelenkersatz](http://e-health-wiki.ch/index.php/Ehscda:CDA-CH_2017_(specification)#Storyboard_.22H.C3.BCftgelenkersatz.22) eine Grundlage sein?
     - Implementierungsleitfäden Austauschformate [eHealth Suisse Wiki](http://e-health-wiki.ch/index.php/EHealth_Suisse_Wiki)
