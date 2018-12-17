@@ -21,11 +21,46 @@ Date and Time: 17.12.2018 4:00 PM Europe/Amsterdam GMT+0100
     - NamingSystem OID für K-Nummer? The K number is issued to service providers who perform services for the health insurance companies in an employment relationship. See [Sasis](https://www.sasis.ch/de/780)
     - NamingSystem OID für NIF-Nummer? Providers of benefits covered by the invalidity insurance receive their own identification number (NIF). See [ZAS](https://www.zas.admin.ch/zas/de/home/partenaires-et-institutions-/paiement-des-prestations-individuelles-avs-ai/information-a-l-attention-des-fournisseurs-de-prestations.html)
 
-
 - Planning of Resource profiling for CH-Core, Priority of resource profiling and which uses cases we want to cover (15 min)
+    - TC Meeting Ressourcen schon in der Schweiz im Einsatz:  
+       * Patient
+       * Practitoner/Organisation
+       * Observation, Questionnaire, Questionnaire Response
+       * Medication Request
+       * Immunization
+       * Episode of Care
+       * Task
+       * Clinical Impression
+    - [US Core](http://build.fhir.org/ig/HL7/US-Core-R4/) hat folgende Ressourcen profiliert:
+       * New US Core Diagnostic Report Profile for Report and Note exchange
+       * New US Core DocumentReference Profile
+       * US Core AllergyIntolerance Profile
+       * US Core CarePlan Profile
+       * US Core CareTeam Profile
+       * US Core Condition Profile
+       * US Core Device Profile
+       * US Core DiagnosticReport Profile
+       * US Core DocumentReference Profile
+       * US Core Encounter Profile
+       * US Core Goal Profile
+       * US Core Immunization Profile
+       * US Core Location Profile
+       * US Core Medication Profile
+       * US Core MedicationRequest Profile
+       * US Core MedicationStatement Profile
+       * US Core Organization Profile
+       * US Core Patient Profile
+       * US Core Practitioner Profile
+       * US Core PractitionerRole Profile
+       * US Core Procedure Profile
+       * US Core Result Observation Profile
+       * US Core Smoking Status Observation Profile
+       * In addition US Core uses the Vital Signs Profile from the FHIR Specification.
     - Kann [CDA-CH V2 Hüftgelenkersatz](http://e-health-wiki.ch/index.php/Ehscda:CDA-CH_2017_(specification)#Storyboard_.22H.C3.BCftgelenkersatz.22) eine Grundlage sein?
+    -  [Marcos E-Mail](https://groups.google.com/d/msgid/hl7ch-fhir/4f3e2de1-5dd5-4752-89ef-22e4b9670904%40googlegroups.com):Zuweisung durch einen [ Niedergelassener Arzt ] an ein [ Krankenhaus ] zu spezifischer Untersuchung mit Verständigung 
+       der  [ Versicherung ] unter Information an [ Patient ] sowie Rück-Übermittlung des Ergebnisses an [ Niedergelassener Arzt ] und Kopie an [ Patient ]
     - Implementierungsleitfäden Austauschformate [eHealth Suisse Wiki](http://e-health-wiki.ch/index.php/EHealth_Suisse_Wiki)
-- AOB (5 min)
+- AOB (5 min), F2F am 7.1 in Zürich?
 
 Telco Infos:
 
