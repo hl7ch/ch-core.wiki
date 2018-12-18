@@ -2,8 +2,7 @@ see also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 # Upcoming Meetings:
 
- 7.01.2019 Telco or F2F HL7.ch Arbeitsgruppe FHIR
- Date and Time: 17.12.2018 4:00 PM 
+ 7.01.2019 Telco or F2F HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
  ImpactHub Zurich, Meetingroom C2, Sihlquai 131, 8005 Zürich, Switzerland
 
 Telco Infos:
