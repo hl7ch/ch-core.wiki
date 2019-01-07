@@ -5,6 +5,15 @@ see also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
  7.01.2019 Telco or F2F HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
  ImpactHub Zurich, Meetingroom C2, Sihlquai 131, 8005 Zürich, Switzerland
 
+## Agenda
+
+- Housekeeping (5 min)
+- FHIR Release 4 is published, see [hl7 blog](http://blog.hl7.org/hl7-publishes-fhir-release-4)
+- [CH-Core](http://build.fhir.org/ig/hl7ch/ch-core/index.html) updated to FHIR Version 4.0.0
+- Updated Implementation Guide Structure with tabs on top similar to FHIR specification (Content, Detailed Descriptions, Mappings, Examples, XML, JSON), Examples moved up from bottom table, see [Patient](http://build.fhir.org/ig/hl7ch/ch-core/StructureDefinition-ch-core-patient.html)
+- Updated ValueSets with translations instead of providing them in CodeSystem, that way they show up in the ImplementationGuide, see [MaritalStatus](http://build.fhir.org/ig/hl7ch/ch-core/ValueSet-ch-core-maritalstatus.html)  
+- AOB, Discussion
+
 Telco Infos:
 
 Dial-in number (CH): 044 513 30 38
