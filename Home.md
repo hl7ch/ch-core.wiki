@@ -93,13 +93,14 @@ Patrick Abt, Roeland Luykx, Walter Wellauer, Oliver Egger
 
 # Upcoming Meetings:
 
- 7.01.2019 Telco HL7.ch Arbeitsgruppe FHIR
 
 21.01.2019 Telco HL7.ch Arbeitsgruppe FHIR
 
  4.02.2019 Telco HL7.ch Arbeitsgruppe FHIR
 
 History:
+
+17.12.2018 Telco II - HL7.ch Arbeitsgruppe FHIR - CH Core Patient & Practitioner, Priorization
 
 3.12.2018 Telco Arbeitsgruppe FHIR CH Core Kickoff [Meeting notes](https://github.com/hl7ch/ch-core/wiki/3.12.2018-Telco-Arbeitsgruppe-FHIR---CH-Core-Kickoff)
 
