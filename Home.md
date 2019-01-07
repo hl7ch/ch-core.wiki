@@ -2,12 +2,15 @@ see also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 # Upcoming Meetings:
 
- 7.01.2019 Telco or F2F HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+ 21.01.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
  ImpactHub Zurich, Meetingroom C2, Sihlquai 131, 8005 Zürich, Switzerland
 
-## Agenda
+# 7.01.2019 Telco or F2F HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+ ImpactHub Zurich, Meetingroom C2, Sihlquai 131, 8005 Zürich, Switzerland
 
-- Housekeeping (5 min)
+## Meeting Notes
+
+- Housekeeping 
 - FHIR Release 4 is published, see [hl7 blog](http://blog.hl7.org/hl7-publishes-fhir-release-4)
 - [CH-Core](http://build.fhir.org/ig/hl7ch/ch-core/index.html) updated to FHIR Version 4.0.0
 - Updated Implementation Guide Structure with tabs on top similar to FHIR specification (Content, Detailed Descriptions, Mappings, Examples, XML, JSON), Examples moved up from bottom table, see [Patient](http://build.fhir.org/ig/hl7ch/ch-core/StructureDefinition-ch-core-patient.html)
@@ -25,13 +28,9 @@ PractionerRole:
 - speciality von EPD ValueSet [EprAuthorSpeciality](https://art-decor.org/art-decor/decor-valuesets--ch-epr-?id=2.16.756.5.30.1.127.3.10.1.1.4&effectiveDate=2018-08-14T16:04:21&language=en-US), ev nur ein Teil für Ärzte
 - Embed ZSR Nummer in PractionerRole (or Organization?), to be checked
 
-Telco Infos:
-
-Dial-in number (CH): 044 513 30 38
-Access code: 816942#
-[International dial-in numbers](https://fccdl.in/i/oliver_egger)
-Online meeting ID: oliver_egger
-[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)
+Participants:
+online: Dmytro Rud, Tim Dorner, Stefan Iseli, Roeland Luykx, Pero Grgic, Juerg Bleuer, Linus Betschart 
+f2f: Emmanuel Eschmann, Walter Wellauer, Marcel Hanselmann, Oliver Egger
 
 # 17.12.2018 Telco II - HL7.ch Arbeitsgruppe FHIR - CH Core Patient & Practitioner, Priorization
 
