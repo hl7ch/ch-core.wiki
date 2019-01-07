@@ -20,6 +20,10 @@ Weiterentwicklung CH:Core
 - Austauschformat von CDA-CH eMedikation / Labor
 - Abdeckung wie Argonaut Profile / US Core 
 
+PractionerRole:
+- code von EPD ValueSet [EprAuthorRole](https://art-decor.org/art-decor/decor-valuesets--ch-epr-?id=2.16.756.5.30.1.127.3.10.1&effectiveDate=2017-04-15T17:10:29&language=en-US)
+- speciality von EPD ValueSet [EprAuthorSpeciality](https://art-decor.org/art-decor/decor-valuesets--ch-epr-?id=2.16.756.5.30.1.127.3.10.1.1.4&effectiveDate=2018-08-14T16:04:21&language=en-US), ev nur ein Teil für Ärzte
+
 
 Telco Infos:
 
