@@ -1,6 +1,6 @@
 see also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?#!forum/hl7ch-fhir) and on [fhir zulip d-a-ch channel](https://chat.fhir.org/#narrow/stream/27-german-(d-a-ch)).
 
-# Upcoming Meeting:
+## Upcoming Meeting:
 
  21.01.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 
@@ -14,9 +14,9 @@ Access code: 816942#
 Online meeting ID: oliver_egger
 [Join the online meeting](https://join.freeconferencecall.com/oliver_egger)
 
-# 7.01.2019 Telco or F2F HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM, ImpactHub Zurich, Meetingroom C2, Sihlquai 131, 8005 Zürich, Switzerland
+## 7.01.2019 Telco or F2F HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM, ImpactHub Zurich, Meetingroom C2, Sihlquai 131, 8005 Zürich, Switzerland
 
-## Meeting Notes
+### Meeting Notes
 
 - Housekeeping 
 - FHIR Release 4 is published, see [hl7 blog](http://blog.hl7.org/hl7-publishes-fhir-release-4)
