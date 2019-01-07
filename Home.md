@@ -14,6 +14,13 @@ see also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 - Updated ValueSets with translations instead of providing them in CodeSystem, that way they show up in the ImplementationGuide, see [MaritalStatus](http://build.fhir.org/ig/hl7ch/ch-core/ValueSet-ch-core-maritalstatus.html)  
 - AOB, Discussion
 
+Weiterentwicklung CH:Core
+- Usecase: Überweisungsschreiben CH:ORF was kann davon in CH:Core abgebildet werden als Core Ressourcen?
+- Impfungen Input von Roeland/Arpage
+- Austauschformat von CDA-CH eMedikation / Labor
+- Abdeckung wie Argonaut Profile / US Core 
+
+
 Telco Infos:
 
 Dial-in number (CH): 044 513 30 38
