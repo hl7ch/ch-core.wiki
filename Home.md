@@ -2,7 +2,6 @@ see also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meeting:
 
- 
  4.02.2019 Telco HL7.ch Arbeitsgruppe FHIR
 
 Telco Infos:
@@ -13,6 +12,7 @@ Access code: 816942#
 Online meeting ID: oliver_egger
 [Join the online meeting](https://join.freeconferencecall.com/oliver_egger)
 
+## History:
 
 21.01.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM, Meeting notes
 
@@ -27,8 +27,9 @@ Agenda:
 
 Participants: Tim Dorner, Emmanuel Eschmann, Marco Descher, Roeland Luykx, Oliver Egger
 
-# History:
-## 7.01.2019 Telco or F2F HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM [Meeting notes](https://github.com/hl7ch/ch-core/wiki/7.01.2019-Telco-or-F2F-HL7.ch-Arbeitsgruppe-FHIR)
+
+
+7.01.2019 Telco or F2F HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM [Meeting notes](https://github.com/hl7ch/ch-core/wiki/7.01.2019-Telco-or-F2F-HL7.ch-Arbeitsgruppe-FHIR)
 
 17.12.2018 Telco II - HL7.ch Arbeitsgruppe FHIR - CH Core Patient & Practitioner, Priorization  [Meeting notes](https://github.com/hl7ch/ch-core/wiki/7.12.2018-Telco-II---HL7.ch-Arbeitsgruppe-FHIR)
 
