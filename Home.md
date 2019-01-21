@@ -8,7 +8,8 @@ Agenda:
 - Housekeeping (Notes of last meeting)
 - [FHIR R5 Roadmap](https://onfhir.hl7.org/2019/01/20/fhir-r5-roadmap/)
 - Roeland and I collaborated at the HL7 WGM to provide a docker hapi fhir server for the miniconnectathon 4.4.2019 in Olten, see [github](https://github.com/ahdis/matchbox)
-- ValueSets for Practitioners as discussed before two weeks are in revision at eHealth Suisse, onhold until clear 
+- ValueSets for Practitioners as discussed before two weeks are in revision at eHealth Suisse, on hold until clear 
+- AOB
 
  4.02.2019 Telco HL7.ch Arbeitsgruppe FHIR
 
