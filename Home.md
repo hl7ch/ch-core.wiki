@@ -20,6 +20,15 @@ Access code: 816942#
 Online meeting ID: oliver_egger
 [Join the online meeting](https://join.freeconferencecall.com/oliver_egger)
 
+**25.02.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+
+Agenda:
+- Housekeeping (Notes of last meeting)
+- Patient: VIP Flags? Occupation?
+- Fälle (Encounter for administrative, EpisodeOfCare for medical?)
+- Mini-Connectathon: ideas for mini-connectathon?
+- AOB
+
 ## History:
 
 21.01.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM, Meeting notes
