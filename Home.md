@@ -24,9 +24,10 @@ Online meeting ID: oliver_egger
 
 Agenda:
 - Housekeeping (Notes of last meeting)
+- Mini-Connectathon: ideas for mini-connectathon? You can register [here](https://www.hl7.ch/aktuell/veranstaltungen/hl7-mitgliederversammlung-2019/)
 - Patient: VIP Flags? Occupation?
-- Fälle (Encounter for administrative, EpisodeOfCare for medical?)
-- Mini-Connectathon: ideas for mini-connectathon?
+- Fälle discussion (Encounter for administrative, EpisodeOfCare for medical?), where to put the "Fallnbummer, Account or directly in Encounter?)
+- How to describe in FHIR Anamnesis? Maybe also related to [SOAP discussion](https://chat.fhir.org/#narrow/stream/179166-implementers/topic/GP.20contact.20report)
 - AOB
 
 ## History:
