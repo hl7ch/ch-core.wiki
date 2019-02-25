@@ -25,10 +25,30 @@ Online meeting ID: oliver_egger
 Agenda:
 - Housekeeping (Notes of last meeting)
 - Mini-Connectathon 4.4: ideas for mini-connectathon? You can register [here](https://www.hl7.ch/aktuell/veranstaltungen/hl7-mitgliederversammlung-2019/)
+
 - Patient: VIP Flags? Occupation?
-- Fälle discussion (Encounter for administrative, EpisodeOfCare for medical?), where to put the "Fallnbummer, Account or directly in Encounter?)
+  VIP: Patient Visit Segment PV1.16 (ev. organisationsspezfisch), Mitarbeiter PV1.18 (organisationsspezfisch), Gefangener
+  Mehrere mögliche Schutzcodes (bis zu 12 verschiedenene, VIP, VIP Geschützt, Mitarbeiter, SAP bis zu 16), Abgrenzung zu Consent?
+  Beruf: PID 27 als Freitext
+  TODO: Sollte in FHIR abgebildet werden können, können wir das für fhir-core-ch definieren? Kann allenfalls das mit [Security-labels](https://hl7.org/fhir/security-labels.html) realisiert werden. 
+
+- Patient Legal Guardian
+  Zulip Diskussion: [https://chat.fhir.org/#narrow/stream/179166-implementers/topic/Representation.20of.20a.20patients.20legal.20guardian](Representing of a patients legal guardian). Wie kann der abgelegt werden? ValueSet ist Extensible aber ein Legal Guardian gibt es nicht als RelationShipCode, crosscheck mit Patient Administration, deutsches Profil oder österreichisches Profil.  
+
+- Fälle Diskussion (Encounter for administrative, EpisodeOfCare for medical?), where to put the "Fallnummer, Account or directly in Encounter?)
+    Encounter - hospitalization Wertesets vom BFS Datenset, vom Eintritt bis Austritt, via partOf weitere Encounters referenziert wird
+    ambulant
+    stationär
+    zusätzlich Account       
+    e.v. Breakoutsession am 4.4?
+    
 - How to describe in FHIR Anamnesis? Maybe also related to [SOAP discussion](https://chat.fhir.org/#narrow/stream/179166-implementers/topic/GP.20contact.20report), [Capturing family situation](https://chat.fhir.org/#narrow/stream/179166-implementers/topic/Capturing.20family.20situation)
+    auf nächstes Mal verschoben, Observation mit Snomed CT/ Loinc Codes im einen Projetk    
+
 - AOB
+
+Participants: 
+Dmytro Rud, Marco Descher, Emmanuel Eschmann, Linus Betschart, Marco Hollenstein, Pero Grgic, Roeland Luykx, Tim Dorner, Walter Wellauer, Juerg Bleuer
 
 ## History:
 
