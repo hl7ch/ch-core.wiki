@@ -2,9 +2,7 @@ see also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meeting:
 
-**11.3.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
-
-25.3.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+**25.3.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
  4.4.2019  F2F HL7.ch Miniconnectathon, Olten 9.00 AM - 12.00 AM
 
