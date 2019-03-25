@@ -20,11 +20,16 @@ Agenda:
 
   * any other proposals?
 
+Participants
+   Marco Hollenstein, Marco Descher, Emmanuel Eschmann, Roeland Luykx, Marcel Hanselmann, Walter Wellauer, Stefan Iseli, Linus Betschart
+
 - AOB (next telco 15.4)
 
  4.4.2019  F2F HL7.ch Miniconnectathon, Olten 9.00 AM - 12.00 AM
+    
+15.4.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM 
+  * Fokus Encounter - Fälle, Referenz zu [IHE ITI-31 Volume 1 Encounter Management](https://www.ihe.net/uploadedFiles/Documents/ITI/IHE_ITI_TF_Vol1.pdf)
 
-15.4.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 
 Telco Infos:
 
