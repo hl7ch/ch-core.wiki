@@ -36,8 +36,6 @@ Meeting Notes:
   * ORF (Jürg)
   * HL7 v2 and FHIR (Frank)
 
-  * any other proposals?
-
 Participants
    Marco Hollenstein, Marco Descher, Emmanuel Eschmann, Roeland Luykx, Marcel Hanselmann, Walter Wellauer, Stefan Iseli, Linus Betschart
 
