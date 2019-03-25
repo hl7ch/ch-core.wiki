@@ -5,7 +5,7 @@ see also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
  [4.4.2019  F2F HL7.ch Miniconnectathon, Olten 9.00 AM - 12.00 AM](https://www.hl7.ch/aktuell/veranstaltungen/hl7-mitgliederversammlung-2019/)
     
 15.4.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM 
-  * Fokus Encounter - Fälle, siehe auch Referenz zu [IHE ITI-31 Volume 1 Encounter Management - Seite 134 ff](https://www.ihe.net/uploadedFiles/Documents/ITI/IHE_ITI_TF_Vol1.pdf)
+  * Fokus Encounter - Fälle, siehe auch Referenz zu [IHE ITI-31 Volume 1, 14.5.2 Patient Encounter Management - Seite 143](https://www.ihe.net/uploadedFiles/Documents/ITI/IHE_ITI_TF_Vol1.pdf)
 
 
 Telco Infos:
