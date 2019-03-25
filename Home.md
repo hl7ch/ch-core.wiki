@@ -4,6 +4,24 @@ see also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 **25.3.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
+Agenda:
+- Current registration is 23 participants, registration possible till 29.3
+- Track proposals:
+  
+  * Track 1: [Basic Patient Track](http://wiki.hl7.org/index.php?title=201901_Patient_Track)
+  * Track 2: FHIR CH-Core Profile (Oliver) with [R4 FHIR CH-Core Testserver](http://test.fhir.ch/r4/metadata)
+  * Track 3: Smart-On-Fhir (François, Testserver with MIDATA)
+  * Track 4: Impfungen (Roeland, Testserver with meine-impfungen)
+
+  Adhoc Tracks or Breakout sessions:
+  * Encounter
+  * ORF (Jürg)
+  * HL7 v2 and FHIR (Frank)
+
+  * any other proposals?
+
+- AOB (next telco 15.4)
+
  4.4.2019  F2F HL7.ch Miniconnectathon, Olten 9.00 AM - 12.00 AM
 
 15.4.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
@@ -16,9 +34,13 @@ Access code: 816942#
 Online meeting ID: oliver_egger
 [Join the online meeting](https://join.freeconferencecall.com/oliver_egger)
 
+
+
+## History:
+
 **25.02.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
-Agenda:
+Meeting Notes:
 - Housekeeping (Notes of last meeting)
 - Mini-Connectathon 4.4: ideas for mini-connectathon? You can register [here](https://www.hl7.ch/aktuell/veranstaltungen/hl7-mitgliederversammlung-2019/)
 
@@ -46,7 +68,6 @@ Agenda:
 Participants: 
 Dmytro Rud, Marco Descher, Emmanuel Eschmann, Linus Betschart, Marco Hollenstein, Pero Grgic, Roeland Luykx, Tim Dorner, Walter Wellauer, Juerg Bleuer
 
-## History:
 
 21.01.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM, Meeting notes
 
