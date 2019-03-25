@@ -2,9 +2,27 @@ see also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meeting:
 
+ [4.4.2019  F2F HL7.ch Miniconnectathon, Olten 9.00 AM - 12.00 AM](https://www.hl7.ch/aktuell/veranstaltungen/hl7-mitgliederversammlung-2019/)
+    
+15.4.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM 
+  * Fokus Encounter - Fälle, siehe auch Referenz zu [IHE ITI-31 Volume 1 Encounter Management - Seite 134 ff](https://www.ihe.net/uploadedFiles/Documents/ITI/IHE_ITI_TF_Vol1.pdf)
+
+
+Telco Infos:
+
+Dial-in number (CH): 044 513 30 38
+Access code: 816942#
+[International dial-in numbers](https://fccdl.in/i/oliver_egger)
+Online meeting ID: oliver_egger
+[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)
+
+
+
+## History:
+
 **25.3.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
-Agenda:
+Meeting Notes:
 - Current registration is 23 participants, registration possible till 29.3
 - Track proposals:
   
@@ -22,26 +40,6 @@ Agenda:
 
 Participants
    Marco Hollenstein, Marco Descher, Emmanuel Eschmann, Roeland Luykx, Marcel Hanselmann, Walter Wellauer, Stefan Iseli, Linus Betschart
-
-- AOB (next telco 15.4)
-
- 4.4.2019  F2F HL7.ch Miniconnectathon, Olten 9.00 AM - 12.00 AM
-    
-15.4.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM 
-  * Fokus Encounter - Fälle, Referenz zu [IHE ITI-31 Volume 1 Encounter Management](https://www.ihe.net/uploadedFiles/Documents/ITI/IHE_ITI_TF_Vol1.pdf)
-
-
-Telco Infos:
-
-Dial-in number (CH): 044 513 30 38
-Access code: 816942#
-[International dial-in numbers](https://fccdl.in/i/oliver_egger)
-Online meeting ID: oliver_egger
-[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)
-
-
-
-## History:
 
 **25.02.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
