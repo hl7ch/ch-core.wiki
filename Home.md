@@ -28,7 +28,7 @@ Agenda:
 
 **15.4.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM** 
   * Review HL7 FHIR Miniconnectathon, Github Issues resolved
-  * Fokus Encounter - Fälle, siehe auch Referenz zu [IHE ITI-31 Volume 1, 14.5.2 Patient Encounter Management - Seite 143](https://www.ihe.net/uploadedFiles/Documents/ITI/IHE_ITI_TF_Vol1.pdf): 
+  * Fokus Encounter - Fälle, siehe auch Referenz zu [IHE ITI-31 Volume 1, 14.5.2 Patient Encounter Management - Seite 143](https://www.ihe.net/uploadedFiles/Documents/ITI/IHE_ITI_TF_Vol1.pdf). TODO Vorschlag gemäss Excel Sheet erarbeiten
   * AOB  
        4.6.2019  HL7 TC Meeting in Zürich
       13.6.2019  Informationsanlass in Bern zum HL7 Standard FHIR von eHealth Suisse mit HL7.ch [Anmeldung]( https://www.e-health-suisse.ch/ueber-uns/geschaeftsstelle/veranstaltungen/)
