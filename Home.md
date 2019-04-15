@@ -1,17 +1,12 @@
 see also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?#!forum/hl7ch-fhir) and on [fhir zulip d-a-ch channel](https://chat.fhir.org/#narrow/stream/27-german-(d-a-ch)).
 
-Agenda:
-
-15.4.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM 
-  * Review HL7 FHIR Miniconnectathon, Github Issues resolved
-  * Fokus Encounter - Fälle, siehe auch Referenz zu [IHE ITI-31 Volume 1, 14.5.2 Patient Encounter Management - Seite 143](https://www.ihe.net/uploadedFiles/Documents/ITI/IHE_ITI_TF_Vol1.pdf): 
-  * AOB - 13.6.2019  Informationsanlass in Bern zum HL7 Standard FHIR von eHealth Suisse mit HL7.ch [Anmeldung]( https://www.e-health-suisse.ch/ueber-uns/geschaeftsstelle/veranstaltungen/)
-
 ## Upcoming Meetings:
 
 Mo 06.5.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM 
+* Encounter
 
 Mo 27.5.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM 
+* ORF
 
 Di 4.6.2019 HL7.ch TC Meeting, Zürich 1.30 PM - 5.00 PM
 
@@ -28,6 +23,18 @@ Online meeting ID: oliver_egger
 [Join the online meeting](https://join.freeconferencecall.com/oliver_egger)
 
 ## History:
+
+Agenda:
+
+**15.4.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM** 
+  * Review HL7 FHIR Miniconnectathon, Github Issues resolved
+  * Fokus Encounter - Fälle, siehe auch Referenz zu [IHE ITI-31 Volume 1, 14.5.2 Patient Encounter Management - Seite 143](https://www.ihe.net/uploadedFiles/Documents/ITI/IHE_ITI_TF_Vol1.pdf): 
+  * AOB  
+       4.6.2019  HL7 TC Meeting in Zürich
+      13.6.2019  Informationsanlass in Bern zum HL7 Standard FHIR von eHealth Suisse mit HL7.ch [Anmeldung]( https://www.e-health-suisse.ch/ueber-uns/geschaeftsstelle/veranstaltungen/)
+
+Participants:
+Markus Roseng, Pero Grgic, Marcel Hanselmann, Emmanuel Eschmann, Linus Betschart, Oliver Egger, Michele Korell, Juerg Bleuer, Walter Wellauer
 
 **25.3.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
