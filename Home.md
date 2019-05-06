@@ -1,9 +1,14 @@
 see also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?#!forum/hl7ch-fhir) and on [fhir zulip d-a-ch channel](https://chat.fhir.org/#narrow/stream/27-german-(d-a-ch)).
 
-## Upcoming Meetings:
+Agenda:
 
 Mo 06.5.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM 
-* Encounter
+* Abbildung Encounter [Google Sheet](https://docs.google.com/spreadsheets/d/1mCQwA91tAphpoYiF3ZMmcFyjNCUy0XiADK8NKeK--zk/edit?usp=sharing), [CH-Core Encounter](http://build.fhir.org/ig/hl7ch/ch-core/StructureDefinition-ch-core-encounter.html), [Example](http://build.fhir.org/ig/hl7ch/ch-core/Encounter-EncounterAmbulantBroennimann.xml.html)
+* New Issue: [Versichertenkartennummer](https://github.com/hl7ch/ch-core/issues/4)
+* AOB
+
+## Upcoming Meetings:
+
 
 Mo 27.5.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM 
 * ORF
@@ -23,8 +28,6 @@ Online meeting ID: oliver_egger
 [Join the online meeting](https://join.freeconferencecall.com/oliver_egger)
 
 ## History:
-
-Agenda:
 
 **15.4.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM** 
   * Review HL7 FHIR Miniconnectathon, Github Issues resolved
