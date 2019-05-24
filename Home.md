@@ -2,8 +2,8 @@ see also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-Mo 27.5.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM 
-* [Abbildung Fallnummer #5](https://github.com/hl7ch/ch-core/issues/4)
+Mo 27.5.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM https://github.com/hl7ch/ch-core/wiki/Home/_history
+* [Abbildung Fallnummer #5](https://github.com/hl7ch/ch-core/issues/5)
 * [Versichertenkartennummer für Patient in CH-Core #4](https://github.com/hl7ch/ch-core/issues/4)
 * [Abbildung lokale Patientenid #6](https://github.com/hl7ch/ch-core/issues/6)
 * [CH:ORF](http://build.fhir.org/ig/ahdis/ch-orf/index.html)
