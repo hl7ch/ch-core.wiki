@@ -2,14 +2,7 @@ see also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-Mo 27.5.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM https://github.com/hl7ch/ch-core/wiki/Home/_history
-* [Abbildung Fallnummer #5](https://github.com/hl7ch/ch-core/issues/5)
-* [Versichertenkartennummer für Patient in CH-Core #4](https://github.com/hl7ch/ch-core/issues/4)
-* [Abbildung lokale Patientenid #6](https://github.com/hl7ch/ch-core/issues/6)
-* [CH:ORF](http://build.fhir.org/ig/ahdis/ch-orf/index.html)
-* AOB
-
-Di 4.6.2019 HL7.ch TC Meeting, Zürich 1.30 PM - 5.00 PM
+Di 4.6.2019 HL7.ch TC Meeting, Zürich 1.30 PM - 5.00 PM, see 
 
 Mo 17.6.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM 
 
@@ -24,6 +17,15 @@ Online meeting ID: oliver_egger
 [Join the online meeting](https://join.freeconferencecall.com/oliver_egger)
 
 ## History:
+
+Mo 27.5.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM https://github.com/hl7ch/ch-core/wiki/Home/_history
+* [Abbildung Fallnummer #5](https://github.com/hl7ch/ch-core/issues/5) - ok 
+* [Versichertenkartennummer für Patient in CH-Core #4](https://github.com/hl7ch/ch-core/issues/4) -ok 
+* [Abbildung lokale Patientenid #6](https://github.com/hl7ch/ch-core/issues/6) - ok add to profile with pattern[x]
+* [CH:ORF](http://build.fhir.org/ig/ahdis/ch-orf/index.html) - more infos next [TC Meeting](https://www.hl7.ch/aktuell/veranstaltungen/hl7-tc-meeting-4-6-2019/)
+* AOB
+
+Participants: Juerg Bleuer, Pero Grgic, Marco Hollenstein, Linus Betschart, Walter Wellauer, Roeland Luykx, Oliver Egger 
 
 
 Mo 06.5.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM 
