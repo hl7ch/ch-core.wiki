@@ -2,11 +2,18 @@ see also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-Di 4.6.2019 HL7.ch TC Meeting, Zürich 1.30 PM - 5.00 PM, see 
+Mo 17.6.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 
-Mo 17.6.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM 
+Agenda:
+* Slides TC Meeting im [HL7 Mitgliederbereich](https://www.hl7.ch/mitgliederbereich/technisches-komitee/tc-meeting-4-6-2019/) 
+* eHealth Suisse / HL7.ch FHIR information event from 4.6
+* ORF, Dataelements from Walter see info in [group hl7ch-fhir](https://groups.google.com/forum/?#!forum/hl7ch-fhir)
+* Next telco 8.7, afterwards summer break and back on 19.8
+* AOB
 
-Mo 1.7.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM 
+Next meetings
+Mo 8.7.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM 
+Mo 19.8.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM 
 
 Telco Infos:
 
