@@ -26,7 +26,7 @@ Mo 17.6.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 * Next telco 8.7, afterwards summer break and back on 19.8
 * AOB
 
-Participants: Juerg Bleuer, Pero Grgic, Marco Descher, Emmanuel Eschmann, Jonas Steinberger, Marcel Hanselmann, Walter Wellauer, Roeland Luykx, Oliver Egger 
+Participants: Juerg Bleuer, Pero Grgic, Marco Descher, Linus Betschart, Emmanuel Eschmann, Jonas Steinberger, Marcel Hanselmann, Walter Wellauer, Roeland Luykx, Oliver Egger 
 
 
 Mo 27.5.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM https://github.com/hl7ch/ch-core/wiki/Home/_history
