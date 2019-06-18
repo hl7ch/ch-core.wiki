@@ -2,14 +2,6 @@ see also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-Mo 17.6.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
-
-Agenda:
-* Slides TC Meeting im [HL7 Mitgliederbereich](https://www.hl7.ch/mitgliederbereich/technisches-komitee/tc-meeting-4-6-2019/) 
-* eHealth Suisse / HL7.ch FHIR information event from 4.6
-* ORF, Dataelements from Walter see info in [group hl7ch-fhir](https://groups.google.com/forum/?#!forum/hl7ch-fhir)
-* Next telco 8.7, afterwards summer break and back on 19.8
-* AOB
 
 Next meetings
 Mo 8.7.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM 
@@ -24,6 +16,18 @@ Online meeting ID: oliver_egger
 [Join the online meeting](https://join.freeconferencecall.com/oliver_egger)
 
 ## History:
+
+
+Mo 17.6.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+
+* Slides TC Meeting im [HL7 Mitgliederbereich](https://www.hl7.ch/mitgliederbereich/technisches-komitee/tc-meeting-4-6-2019/) 
+* eHealth Suisse / HL7.ch FHIR information event from 4.6
+* ORF, Dataelements from Walter see info in [group hl7ch-fhir](https://groups.google.com/forum/?#!forum/hl7ch-fhir)
+* Next telco 8.7, afterwards summer break and back on 19.8
+* AOB
+
+Participants: Juerg Bleuer, Pero Grgic, Marco Descher, Emmanuel Eschmann, Jonas Steinberger, Marcel Hanselmann, Walter Wellauer, Roeland Luykx, Oliver Egger 
+
 
 Mo 27.5.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM https://github.com/hl7ch/ch-core/wiki/Home/_history
 * [Abbildung Fallnummer #5](https://github.com/hl7ch/ch-core/issues/5) - ok 
