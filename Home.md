@@ -11,11 +11,11 @@ Agenda
 * AOB
 
 Next meetings
-Mo 19.8.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM 
-Mo  9.9.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
-Mo 30.9.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
-Mo 21.10.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
-Mo 11.11.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Mo 19.8.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM 
+* Mo  9.9.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Mo 30.9.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Mo 21.10.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+*Mo 11.11.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 
 
 Telco Infos:
