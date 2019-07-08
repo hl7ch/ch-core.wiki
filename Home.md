@@ -2,13 +2,7 @@ see also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-Mo 8.7.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 
-Agenda
-* New Implementation Guide CH-EPR: This Implementation Guide is for the meta data specified in the framework of Annex 3 of the FDHA Ordinance on the electronic patient record in Switzerland and is based on on the CH-EPR - Electronic Patient Record repository ART-DECOR® which has been published by eHealth Suisse. [CI Build](http://build.fhir.org/ig/hl7ch/ch-epr/index.html), [Source and additional info](https://github.com/hl7ch/ch-epr)
-* CH-Core: current state and any new open issues?
-* Next meeting after summer break on 19.8
-* AOB
 
 Next meetings
 * Mo 19.8.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM 
@@ -28,6 +22,15 @@ Online meeting ID: oliver_egger
 
 ## History:
 
+Mo 8.7.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+
+* New Implementation Guide CH-EPR: This Implementation Guide is for the meta data specified in the framework of Annex 3 of the FDHA Ordinance on the electronic patient record in Switzerland and is based on on the CH-EPR - Electronic Patient Record repository ART-DECOR® which has been published by eHealth Suisse. [CI Build](http://build.fhir.org/ig/hl7ch/ch-epr/index.html), [Source and additional info](https://github.com/hl7ch/ch-epr). Annex 9 will be added as soon it is ready on Art-Decor
+* CH-Core: no new open issues currently
+* Next meeting after summer break on 19.8
+* AOB
+
+Participants:
+Pero Grgic, Marcel Hanselmann, Vincent Siegenthaler, Oliver Egger
 
 Mo 17.6.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 
