@@ -2,10 +2,15 @@ see also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-
+Mo 19.8.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM 
+Agenda:
+* Implementation Guide CH-EPR updates
+* CH-Core, Harmonize MaritalStatus with hl7.de: https://chat.fhir.org/#narrow/stream/179183-german-(d-a-ch)/topic/Patient.20Basisprofil
+* CH-CLR new implementation guide in development for Cancer Registry Law (see example http://build.fhir.org/ig/ahdis/ch-crl/branches/master/Bundle-ExampleUseCase1a.xml.html)
+* Next meeting 9.9
+* AOB
 
 Next meetings
-* Mo 19.8.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM 
 * Mo  9.9.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 * Mo 21.10.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 *Mo 11.11.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
