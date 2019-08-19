@@ -2,31 +2,40 @@ see also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-Mo 19.8.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM 
+Mo 09.09.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM 
+
 Agenda:
-* Implementation Guide CH-EPR updates
-* CH-Core, Harmonize MaritalStatus with hl7.de: https://chat.fhir.org/#narrow/stream/179183-german-(d-a-ch)/topic/Patient.20Basisprofil
-* CH-CLR new implementation guide in development for Cancer Registry Law (see example http://build.fhir.org/ig/ahdis/ch-crl/branches/master/Bundle-ExampleUseCase1a.xml.html)
-* Next meeting 9.9
+* ...
+* Next meeting 21.10.2019
 * AOB
 
-Next meetings
-* Mo  9.9.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+Next meetings:
 * Mo 21.10.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
-*Mo 11.11.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
-
+* Mo 11.11.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Mo 02.12.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 
 Telco Infos:
-
 Dial-in number (CH): 044 513 30 38
 Access code: 816942#
 [International dial-in numbers](https://fccdl.in/i/oliver_egger)
 Online meeting ID: oliver_egger
 [Join the online meeting](https://join.freeconferencecall.com/oliver_egger)
 
+
 ## History:
 
-Mo 8.7.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+Mo 19.8.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Implementation Guide CH-EPR updates
+* CH-Core, Harmonize MaritalStatus with hl7.de: https://chat.fhir.org/#narrow/stream/179183-german-(d-a-ch)/topic/Patient.20Basisprofil
+* CH-CLR new implementation guide in development for Cancer Registry Law (see example http://build.fhir.org/ig/ahdis/ch-crl/branches/master/Bundle-ExampleUseCase1a.xml.html)
+* Next meeting 9.9
+* AOB
+
+Participants:
+Emmanuel Eschmann, Marcel Hanselmann, Pero Grgic, Stefan Iseli, Gabriel Hess, Vincent Siegenthaler, François von Kaenel, Juerg Bleuer, Oliver Egger, Michaela Ziegler
+
+
+Mo 08.07.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 
 * New Implementation Guide CH-EPR: This Implementation Guide is for the meta data specified in the framework of Annex 3 of the FDHA Ordinance on the electronic patient record in Switzerland and is based on on the CH-EPR - Electronic Patient Record repository ART-DECOR® which has been published by eHealth Suisse. [CI Build](http://build.fhir.org/ig/hl7ch/ch-epr/index.html), [Source and additional info](https://github.com/hl7ch/ch-epr). Annex 9 will be added as soon it is ready on Art-Decor
 * CH-Core: no new open issues currently
