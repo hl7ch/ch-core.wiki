@@ -2,7 +2,7 @@ see also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-Mo 09.09.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM 
+**Mo 09.09.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
 * ...
@@ -24,18 +24,28 @@ Online meeting ID: oliver_egger
 
 ## History:
 
-Mo 19.8.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+**Mo 19.8.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 * Implementation Guide CH-EPR updates
+   * Überarbeitete Version ist online.
+   * Anfangs September wird es nochmals eine Aktualisierung geben: Übersetzungen auf ArtDecor.
 * CH-Core, Harmonize MaritalStatus with hl7.de: https://chat.fhir.org/#narrow/stream/179183-german-(d-a-ch)/topic/Patient.20Basisprofil
+   * Anfrage von Simone (Zulip), ob das Mapping angeglichen werden kann. Im Deutschen Basisprofil wird die eingetragene Lebenspartnerschaft auf Heirat gemappt.
+   * Diskussion: 5 = U, 6 = M, 7 = D, Unterschied ledig und unverheiratet?
+   * Vorschlag für nächste Telco ausarbeiten.
 * CH-CLR new implementation guide in development for Cancer Registry Law (see example http://build.fhir.org/ig/ahdis/ch-crl/branches/master/Bundle-ExampleUseCase1a.xml.html)
-* Next meeting 9.9
+   * Neues Gesetz ab 01.01.2019. BAG hat einen Entwurf für ein Austauschformat gemacht, welches jetzt dann zur Anhörung kommt.
+   * Implementation Guide wird erstellt. 1. Version mit Minimaldaten und Dokumenten, danach wird mehr Strukturierung erarbeitet.
+* Next meeting 09.09.2019
 * AOB
+   * Fragen/Bemerkungen zu CH-Core-Document:
+      * Wieso muss Bundle zwingend eine Composition beinhalten? -> Hier müssen noch CH-spezifische Eigenschaften ergänzt werden.
+      * Practitioner Role und Organization sind noch nicht gemappt -> Issue erstellen 
 
 Participants:
 Emmanuel Eschmann, Marcel Hanselmann, Pero Grgic, Stefan Iseli, Gabriel Hess, Vincent Siegenthaler, François von Kaenel, Juerg Bleuer, Oliver Egger, Michaela Ziegler
 
 
-Mo 08.07.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+**Mo 08.07.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 * New Implementation Guide CH-EPR: This Implementation Guide is for the meta data specified in the framework of Annex 3 of the FDHA Ordinance on the electronic patient record in Switzerland and is based on on the CH-EPR - Electronic Patient Record repository ART-DECOR® which has been published by eHealth Suisse. [CI Build](http://build.fhir.org/ig/hl7ch/ch-epr/index.html), [Source and additional info](https://github.com/hl7ch/ch-epr). Annex 9 will be added as soon it is ready on Art-Decor
 * CH-Core: no new open issues currently
@@ -45,7 +55,7 @@ Mo 08.07.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 Participants:
 Pero Grgic, Marcel Hanselmann, Vincent Siegenthaler, Oliver Egger
 
-Mo 17.6.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+**Mo 17.6.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 * Slides TC Meeting im [HL7 Mitgliederbereich](https://www.hl7.ch/mitgliederbereich/technisches-komitee/tc-meeting-4-6-2019/) 
 * eHealth Suisse / HL7.ch FHIR information event from 4.6
@@ -56,7 +66,7 @@ Mo 17.6.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 Participants: Juerg Bleuer, Pero Grgic, Marco Descher, Linus Betschart, Emmanuel Eschmann, Jonas Steinberger, Marcel Hanselmann, Walter Wellauer, Roeland Luykx, Oliver Egger 
 
 
-Mo 27.5.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM https://github.com/hl7ch/ch-core/wiki/Home/_history
+**Mo 27.5.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM** https://github.com/hl7ch/ch-core/wiki/Home/_history
 * [Abbildung Fallnummer #5](https://github.com/hl7ch/ch-core/issues/5) - ok 
 * [Versichertenkartennummer für Patient in CH-Core #4](https://github.com/hl7ch/ch-core/issues/4) -ok 
 * [Abbildung lokale Patientenid #6](https://github.com/hl7ch/ch-core/issues/6) - ok add to profile with pattern[x]
@@ -66,7 +76,7 @@ Mo 27.5.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM https://github.c
 Participants: Juerg Bleuer, Pero Grgic, Marco Hollenstein, Linus Betschart, Walter Wellauer, Roeland Luykx, Oliver Egger 
 
 
-Mo 06.5.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM 
+**Mo 06.5.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM **
 * Abbildung Encounter [Google Sheet](https://docs.google.com/spreadsheets/d/1mCQwA91tAphpoYiF3ZMmcFyjNCUy0XiADK8NKeK--zk/edit?usp=sharing), [CH-Core Encounter](http://build.fhir.org/ig/hl7ch/ch-core/StructureDefinition-ch-core-encounter.html), [Example](http://build.fhir.org/ig/hl7ch/ch-core/Encounter-EncounterAmbulantBroennimann.xml.html)
 * New Issue: [Versichertenkartennummer](https://github.com/hl7ch/ch-core/issues/4)
 * AOB
