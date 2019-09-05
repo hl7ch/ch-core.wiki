@@ -5,7 +5,21 @@ see also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 **Mo 09.09.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
-* ...
+* CH-Core: Anpassungen ValueSets Metadaten entsprechend Anhang 3 & 9
+   * DocumentReference: http://build.fhir.org/ig/hl7ch/ch-core/StructureDefinition-ch-core-documentreference-examples.html
+   * Organization: http://build.fhir.org/ig/hl7ch/ch-core/StructureDefinition-ch-core-organization-examples.html
+   * PractitionerRole: http://build.fhir.org/ig/hl7ch/ch-core/StructureDefinition-ch-core-practitionerrole-examples.html
+* CH-Core: Harmonize MaritalStatus with hl7.de
+   * MaritalStatusECH011ToFHIRMapping:  
+5 unverheiratet: A (Annulled)  
+**6 in eingetragener Partnerschaft: M (Married)**   
+7 aufgelöste Partnerschaft: D (Divorced)  
+(http://build.fhir.org/ig/hl7ch/ch-core/ConceptMap-maritalstatus-ech11-to-fhir.html)  
+   * unverheiratet: Der zivilstand «unverheiratet» kann als Folge einer Ungültigerklärung der letzten Ehe oder als Folge einer Verschollenerklärung der letzten Ehepartnerin bzw. des letzten Ehepartners entstehen. (gem. Katalog der Merkmale vom BFS)
+* CH-Core: Issue PractitionerRole behoben: Practitioner, Organization and Location referenzieren nun auf CH-Core-Profile (http://build.fhir.org/ig/hl7ch/ch-core/StructureDefinition-ch-core-practitionerrole.html)
+* CH-CRL
+   * Implementation-Guide V0.1.0 publiziert: http://fhir.ch/ig/ch-crl/index.html
+   * Anhörung: 2. September - 7. Oktober 2019
 * Next meeting 21.10.2019
 * AOB
 
