@@ -1,10 +1,30 @@
-see also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?#!forum/hl7ch-fhir) and on [fhir zulip d-a-ch channel](https://chat.fhir.org/#narrow/stream/27-german-(d-a-ch)).
+See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?#!forum/hl7ch-fhir) and on [fhir zulip d-a-ch channel](https://chat.fhir.org/#narrow/stream/27-german-(d-a-ch)).
 
 ## Upcoming Meetings:
 
-**Mo 09.09.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+**Mo 21.10.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
+* ...
+* Next meeting 11.11.2019
+* AOB
+
+Next meetings:
+* Mo 11.11.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Mo 02.12.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+
+_**Telco Infos:**_  
+_Dial-in number (CH): 044 513 30 38_  
+_Access code: 816942#_  
+_[International dial-in numbers](https://fccdl.in/i/oliver_egger)_  
+_Online meeting ID: oliver_egger_  
+_[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)_  
+
+***
+
+## History:
+
+**Mo 09.09.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 * CH-Core: Anpassungen ValueSets Metadaten entsprechend Anhang 3 & 9
    * DocumentReference: http://build.fhir.org/ig/hl7ch/ch-core/StructureDefinition-ch-core-documentreference-examples.html
    * Organization: http://build.fhir.org/ig/hl7ch/ch-core/StructureDefinition-ch-core-organization-examples.html
@@ -20,23 +40,26 @@ Agenda:
 * CH-CRL
    * Implementation-Guide V0.1.0 publiziert: http://fhir.ch/ig/ch-crl/index.html
    * Anhörung: 2. September - 7. Oktober 2019
-* Next meeting 21.10.2019
-* AOB
+   * Publikation im nächsten HL7-Newsletter erwähnen
+* FHIR-Publikationen
+   * HL7-Logo international darf nur publiziert werden, wenn die Publikation ein Ballotverfahren durchläuft
+   * HL7-Logo Schweiz darf nur publiziert werden, wenn die Publikation ein Ballotverfahren durchläuft
+      * Beim IG CH-Core ist das Logo abgebildet, durchläuft Ballotverfahren
+   * FHIR-Logo darf nur publiziert werden, wenn die Publikation ein Ballotverfahren durchläuft (internat. & CH)
+   * **FHIR** nicht in einem Produktenamen verwenden oder Product Director (Grahame Grieve) anfragen
+   * bei fhir.ch sollte es kein Problem sein
+* Neue Libraries online:
+   * https://www.npmjs.com/package/@i4mi/js-on-fhir
+   * https://www.npmjs.com/package/@i4mi/ionic-on-fhir
+   * gerne benutzen und Feedback geben
+* Implementationguide für Laborauftrag
+   * Template benutzen: https://github.com/ahdis/ch-ig (Anleitung im README.md)
+   * GitHub Repository auf https://github.com/hl7ch anlegen
 
-Next meetings:
-* Mo 21.10.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
-* Mo 11.11.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
-* Mo 02.12.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+Participants:
+Marcel Hanselmann, Stefan Iseli, Gabriel Hess, Roeland Luykx, Oliver Egger, Michaela Ziegler
 
-Telco Infos:
-Dial-in number (CH): 044 513 30 38
-Access code: 816942#
-[International dial-in numbers](https://fccdl.in/i/oliver_egger)
-Online meeting ID: oliver_egger
-[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)
-
-
-## History:
+***
 
 **Mo 19.8.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 * Implementation Guide CH-EPR updates
@@ -58,6 +81,7 @@ Online meeting ID: oliver_egger
 Participants:
 Emmanuel Eschmann, Marcel Hanselmann, Pero Grgic, Stefan Iseli, Gabriel Hess, Vincent Siegenthaler, François von Kaenel, Juerg Bleuer, Oliver Egger, Michaela Ziegler
 
+***
 
 **Mo 08.07.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
@@ -69,6 +93,8 @@ Emmanuel Eschmann, Marcel Hanselmann, Pero Grgic, Stefan Iseli, Gabriel Hess, Vi
 Participants:
 Pero Grgic, Marcel Hanselmann, Vincent Siegenthaler, Oliver Egger
 
+***
+
 **Mo 17.6.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 * Slides TC Meeting im [HL7 Mitgliederbereich](https://www.hl7.ch/mitgliederbereich/technisches-komitee/tc-meeting-4-6-2019/) 
@@ -79,6 +105,7 @@ Pero Grgic, Marcel Hanselmann, Vincent Siegenthaler, Oliver Egger
 
 Participants: Juerg Bleuer, Pero Grgic, Marco Descher, Linus Betschart, Emmanuel Eschmann, Jonas Steinberger, Marcel Hanselmann, Walter Wellauer, Roeland Luykx, Oliver Egger 
 
+***
 
 **Mo 27.5.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM** https://github.com/hl7ch/ch-core/wiki/Home/_history
 * [Abbildung Fallnummer #5](https://github.com/hl7ch/ch-core/issues/5) - ok 
@@ -89,8 +116,9 @@ Participants: Juerg Bleuer, Pero Grgic, Marco Descher, Linus Betschart, Emmanuel
 
 Participants: Juerg Bleuer, Pero Grgic, Marco Hollenstein, Linus Betschart, Walter Wellauer, Roeland Luykx, Oliver Egger 
 
+***
 
-**Mo 06.5.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM **
+**Mo 06.5.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 * Abbildung Encounter [Google Sheet](https://docs.google.com/spreadsheets/d/1mCQwA91tAphpoYiF3ZMmcFyjNCUy0XiADK8NKeK--zk/edit?usp=sharing), [CH-Core Encounter](http://build.fhir.org/ig/hl7ch/ch-core/StructureDefinition-ch-core-encounter.html), [Example](http://build.fhir.org/ig/hl7ch/ch-core/Encounter-EncounterAmbulantBroennimann.xml.html)
 * New Issue: [Versichertenkartennummer](https://github.com/hl7ch/ch-core/issues/4)
 * AOB
@@ -98,7 +126,9 @@ Participants: Juerg Bleuer, Pero Grgic, Marco Hollenstein, Linus Betschart, Walt
 Participants:
 Pero Grgic, Emmanuel Eschmann, Marco Descher, Marcel Hanselmann, Walter Wellauer, François von Kaenel, Michele Korell, Oliver Egger
 
-**15.4.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM** 
+***
+
+**15.04.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM** 
   * Review HL7 FHIR Miniconnectathon, Github Issues resolved
   * Fokus Encounter - Fälle, siehe auch Referenz zu [IHE ITI-31 Volume 1, 14.5.2 Patient Encounter Management - Seite 143](https://www.ihe.net/uploadedFiles/Documents/ITI/IHE_ITI_TF_Vol1.pdf). TODO Vorschlag gemäss Excel Sheet erarbeiten
   * AOB  
@@ -108,7 +138,9 @@ Pero Grgic, Emmanuel Eschmann, Marco Descher, Marcel Hanselmann, Walter Wellauer
 Participants:
 Markus Roseng, Pero Grgic, Marcel Hanselmann, Emmanuel Eschmann, Linus Betschart, Oliver Egger, Michele Korell, Juerg Bleuer, Walter Wellauer
 
-**25.3.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+***
+
+**25.03.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Meeting Notes:
 - Current registration is 23 participants, registration possible till 29.3
@@ -126,6 +158,8 @@ Meeting Notes:
 
 Participants
    Marco Hollenstein, Marco Descher, Emmanuel Eschmann, Roeland Luykx, Marcel Hanselmann, Walter Wellauer, Stefan Iseli, Linus Betschart
+
+***
 
 **25.02.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
@@ -157,6 +191,7 @@ Meeting Notes:
 Participants: 
 Dmytro Rud, Marco Descher, Emmanuel Eschmann, Linus Betschart, Marco Hollenstein, Pero Grgic, Roeland Luykx, Tim Dorner, Walter Wellauer, Juerg Bleuer
 
+***
 
 21.01.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM, Meeting notes
 
@@ -171,13 +206,19 @@ Agenda:
 
 Participants: Tim Dorner, Emmanuel Eschmann, Marco Descher, Roeland Luykx, Oliver Egger
 
+***
 
+07.01.2019 Telco or F2F HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM [Meeting notes](https://github.com/hl7ch/ch-core/wiki/7.01.2019-Telco-or-F2F-HL7.ch-Arbeitsgruppe-FHIR)
 
-7.01.2019 Telco or F2F HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM [Meeting notes](https://github.com/hl7ch/ch-core/wiki/7.01.2019-Telco-or-F2F-HL7.ch-Arbeitsgruppe-FHIR)
+***
 
 17.12.2018 Telco II - HL7.ch Arbeitsgruppe FHIR - CH Core Patient & Practitioner, Priorization  [Meeting notes](https://github.com/hl7ch/ch-core/wiki/7.12.2018-Telco-II---HL7.ch-Arbeitsgruppe-FHIR)
 
-3.12.2018 Telco Arbeitsgruppe FHIR CH Core Kickoff [Meeting notes](https://github.com/hl7ch/ch-core/wiki/3.12.2018-Telco-Arbeitsgruppe-FHIR---CH-Core-Kickoff)
+***
 
-2018-11-06 Kickoff FHIR Core development through HL7 Switzerland TC meeting [slides](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20181106_HL7ch_TCMeeting.pdf) 
+03.12.2018 Telco Arbeitsgruppe FHIR CH Core Kickoff [Meeting notes](https://github.com/hl7ch/ch-core/wiki/3.12.2018-Telco-Arbeitsgruppe-FHIR---CH-Core-Kickoff)
+
+***
+
+06.11.2018 Kickoff FHIR Core development through HL7 Switzerland TC meeting [slides](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20181106_HL7ch_TCMeeting.pdf) 
 
