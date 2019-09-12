@@ -42,13 +42,11 @@ _[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)_
    * Anhörung: 2. September - 7. Oktober 2019
    * Publikation im nächsten HL7-Newsletter erwähnen
 * FHIR-Publikationen
-   * HL7-Logo international darf nur publiziert werden, wenn die Publikation ein Ballotverfahren durchläuft
-   * HL7-Logo Schweiz darf nur publiziert werden, wenn die Publikation ein Ballotverfahren durchläuft
-      * Beim IG CH-Core ist das Logo abgebildet, durchläuft Ballotverfahren
-   * FHIR-Logo darf nur publiziert werden, wenn die Publikation ein Ballotverfahren durchläuft (internat. & CH)
+   * the FHIR icon can be used in an IG resulting by any project from hl7 or affiliate or accelerator that is going to HL7 ballot, or by written permission
+   * the HL7 icon can be used by any project from hl7 or accelerator project when preparing an IG that is going to HL7 (note: Affiliates use their own icon, not the base HL7 icon)
    * **FHIR** nicht in einem Produktenamen verwenden oder Product Director (Grahame Grieve) anfragen
-   * bei fhir.ch sollte es kein Problem sein
-* Neue Libraries online:
+   * fhir.ch gehört zur HL7 Benutzergruppe Schweiz
+* Neue Libraries von der BFH online:
    * https://www.npmjs.com/package/@i4mi/js-on-fhir
    * https://www.npmjs.com/package/@i4mi/ionic-on-fhir
    * gerne benutzen und Feedback geben
