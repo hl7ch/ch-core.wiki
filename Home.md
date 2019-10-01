@@ -6,6 +6,7 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 Agenda:
 * Religion issue, see https://github.com/hl7ch/ch-core/issues/18, Proposition to go with Option 1 (only eCH ValueSet)
+* Update on BUR OID registration, Pero, https://github.com/hl7ch/ch-core/issues/11
 * Next meeting 11.11.2019
 * AOB
 
