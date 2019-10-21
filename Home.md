@@ -5,6 +5,7 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 **Mo 21.10.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
+* https://www.hl7.ch/aktuell/news/fhir-in-switzerland-update-ch-core/
 * Religion issue, see https://github.com/hl7ch/ch-core/issues/18, Proposition to go with Option 1 (only eCH ValueSet)
 * Update on BUR OID registration, Pero, https://github.com/hl7ch/ch-core/issues/11
 * Next meeting 11.11.2019
@@ -12,7 +13,9 @@ Agenda:
 
 Next meetings:
 * Mo 11.11.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Di 26.11.2019 TC Meeting in Bern (HCI Solutions AG, 3. Stock, Untermattweg 8, 3027 Bern), 1:30 PM - 5:00 PM
 * Mo 02.12.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Mo 13.01.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 
 _**Telco Infos:**_  
 _Dial-in number (CH): 044 513 30 38_  
