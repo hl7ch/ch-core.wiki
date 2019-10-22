@@ -2,17 +2,14 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-**Mo 21.10.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+**Mo 11.11.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
-* https://www.hl7.ch/aktuell/news/fhir-in-switzerland-update-ch-core/
-* Religion issue, see https://github.com/hl7ch/ch-core/issues/18, Proposition to go with Option 1 (only eCH ValueSet)
-* Update on BUR OID registration, Pero, https://github.com/hl7ch/ch-core/issues/11
-* Next meeting 11.11.2019
+* ...
+* Next meetings: TC Meeting 26.11.2019, Telco 02.12.2019
 * AOB
 
 Next meetings:
-* Mo 11.11.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 * Di 26.11.2019 TC Meeting in Bern (HCI Solutions AG, 3. Stock, Untermattweg 8, 3027 Bern), 1:30 PM - 5:00 PM
 * Mo 02.12.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 * Mo 13.01.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
@@ -27,6 +24,43 @@ _[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)_
 ***
 
 ## History:
+
+**Mo 21.10.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+
+* FHIR in Switzerland: Update CH Core
+   * Technical Coffee Break am EPD Projectathon, Bern, 24.9.2019
+   * Slides: https://www.hl7.ch/aktuell/news/fhir-in-switzerland-update-ch-core/
+   * Kurzpräsentation über den Status rund um FHIR in der Schweiz und weltweit (HL7 Work Group Meeting in Atlanta Sept. 2019)
+
+* Religion issue
+   * https://github.com/hl7ch/ch-core/issues/18
+   * Proposition to go with Option 1 (only eCH ValueSet)
+   * Bisher: Kombination aus HL7 ValueSet international & eCH ValueSet -> Feedback von HL7 Austria, dass es so nicht ok ist
+   * Neu: eigene Extension, die nur noch auf eCH ValueSet basiert (inkl. Übersetzung), Mapping über ConceptMap
+   * Extension [Religion of patient according to eCH-0011](http://build.fhir.org/ig/hl7ch/ch-core/branches/master/StructureDefinition-ch-core-patient-religion.html) mit 'extensible' Binding, so besteht die Möglichkeit das ValueSet bei Bedarf in Zukunft zu erweitern
+   * Diskussion über Code für 'andere'
+      * Aktuell die Möglichkeit '000 unbekannt', 'andere' oder Freittextoptionen wie beispielsweise 'konfessionslos' sind so nicht ganz korrekt abgedeckt
+      * Religion ist aber kein Pflichtfeld, somit kann es auch weggelassen werden
+      * Im Moment ist kein Anwendungsfall bekannt, der eine Erweiterung des ValueSets, bzw. CodeSystems verlangt
+      * Falls nötig, braucht es eine Instanz, die ein entsprechendes ValueSet/CodeSystem definiert, publiziert und verwaltet
+
+* Update BUR OID-Registration (Pero)
+   * https://github.com/hl7ch/ch-core/issues/11
+   * Pero hat sich bezüglich einer OID für die BUR (Betriebs- und Unternehmensregister) an das BFS, bzw. an das Bundesamt für Kommunikation gewendet. Das BAKOM hat folgende OIDs ausgestellt:
+      * UID: 2.16.756.5.35
+      * BUR: 2.16.756.5.45
+   * Die Registration auf refdata ist noch ausstehend
+
+* ValueSet ICD (Michele)
+   * Spital VS: Für die Problemliste der Patienten wird das ValueSet ICD-10 verwendet. Spital VS arbeitet 2-sprachig -> von wem kommen die entsprechenden ValueSets?
+   * https://www.bfs.admin.ch/bfs/de/home/statistiken/gesundheit/nomenklaturen/medkk/instrumente-medizinische-kodierung.html
+   * Aktuell wird deutschsprachig folgende Version verwendet: ICD-10-GM (wird vom BFS frei gegeben)
+   * Ab Januar 2022 wird ICD-11 in Kraft treten
+
+**Participants:**   
+Juerg Bleuer, Oliver Egger, Emmanuel Eschmann, Pero Grgic, Gabriel Hess, Marcel Hanselmann, Michele Korell, Michaela Ziegler
+
+***
 
 **Mo 09.09.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 * CH-Core: Anpassungen ValueSets Metadaten entsprechend Anhang 3 & 9
