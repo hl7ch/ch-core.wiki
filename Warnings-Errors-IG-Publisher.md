@@ -1,0 +1,5 @@
+### Composition.language
+* **Warning:** Resource has a language, but the XHTML does not have a language tag
+
+### 
+
