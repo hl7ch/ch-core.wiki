@@ -1,4 +1,4 @@
-### Composition.language
+### Composition.language (Example)
 * **Warning:** Resource has a language, but the XHTML does not have a language tag
 
 ### 
