@@ -5,7 +5,8 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 **Mo 11.11.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
-* ...
+* Religion reloaded: updated mapping conforming to CDA-CH
+* BUR integrated into Organization
 * Next meetings: TC Meeting 26.11.2019, Telco 02.12.2019
 * AOB
 
