@@ -2,18 +2,17 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-**Mo 11.11.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+**Mo 02.12.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
-* Religion reloaded: updated mapping conforming to CDA-CH
-* BUR integrated into Organization
-* Next meetings: TC Meeting 26.11.2019, Telco 02.12.2019
+* ...
+* Next meeting: Mo 13.01.2020, 4:00 PM - 5:00 PM
 * AOB
 
 Next meetings:
-* Di 26.11.2019 TC Meeting in Bern (HCI Solutions AG, 3. Stock, Untermattweg 8, 3027 Bern), 1:30 PM - 5:00 PM
-* Mo 02.12.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 * Mo 13.01.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Mo 03.02.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Mo 24.02.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 
 _**Telco Infos:**_  
 _Dial-in number (CH): 044 513 30 38_  
@@ -25,6 +24,19 @@ _[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)_
 ***
 
 ## History:
+
+**Mo 11.11.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 4:15 PM**
+
+* Religion reloaded: updated mapping conforming to CDA-CH
+   * Mapping der Religionen wurde bei CDA-CH bereits gemacht. CH Core wurde nun noch daran angepasst.
+* BUR integrated into Organization
+   * BUR wurde im CH Core im Profil integriert.
+   * Wann es auf refdata ersichtlich ist, hat Pero noch keine Antwort erhalten.
+
+**Participants:**   
+Linus Betschart, Juerg Bleuer, Oliver Egger, Gabriel Hess, Marcel Hanselmann, Walter Wellauer, Michaela Ziegler
+
+***
 
 **Mo 21.10.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
