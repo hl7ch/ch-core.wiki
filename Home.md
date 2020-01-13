@@ -2,17 +2,28 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-**Mo 02.12.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+**Mo 13.01.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
-* ...
-* Next meeting: Mo 13.01.2020, 4:00 PM - 5:00 PM
+* Agenda, auch auf Zulip
+* Ende Januar Vernehmlassung geplant
+* EPR-Profile: Neue Profile erstellt, die von den "Core"-Profilen abgeleitet sind, und an den EPR-Kontext angepasst
+   * Bsp. Anpassungen:
+      * EPR-SPID & AHVN13 nicht als Identifier für Patient erlaubt
+      * Extensions für Set ID, Version Number, Information Recipient, Data Enterer, Confidentiality Code 	
+      * Kardinalitäten definiert; bspw. für Identifier, Title
+   * [CH Core Composition Profile EPR](http://build.fhir.org/ig/hl7ch/ch-core/branches/master/StructureDefinition-ch-core-composition-epr.html)
+   * [CH Core DocumentReference Profile EPR](http://build.fhir.org/ig/hl7ch/ch-core/branches/master/StructureDefinition-ch-core-documentreference-epr.html)
+   * [CH Core Patient Profile EPR](http://build.fhir.org/ig/hl7ch/ch-core/branches/master/StructureDefinition-ch-core-patient-epr.html)
+   * [CH Core Practitioner Profile EPR](http://build.fhir.org/ig/hl7ch/ch-core/branches/master/StructureDefinition-ch-core-practitioner-epr.html)
+   * [CH Core Organization Profile EPR](http://build.fhir.org/ig/hl7ch/ch-core/branches/master/StructureDefinition-ch-core-organization-epr.html)
+* Next meeting: Mo 03.02.2020, 4:00 PM - 5:00 PM
 * AOB
 
 Next meetings:
-* Mo 13.01.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 * Mo 03.02.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 * Mo 24.02.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Mo 16.03.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 
 _**Telco Infos:**_  
 _Dial-in number (CH): 044 513 30 38_  
