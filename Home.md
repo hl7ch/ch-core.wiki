@@ -1,29 +1,20 @@
-See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?#!forum/hl7ch-fhir) and on [fhir zulip d-a-ch channel](https://chat.fhir.org/#narrow/stream/27-german-(d-a-ch)).
+See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?#!forum/hl7ch-fhir) and on [fhir zulip switzerland channel](https://chat.fhir.org/#narrow/stream/214781-switzerland).
 
 ## Upcoming Meetings:
 
-**Mo 13.01.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+**Mo 03.02.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
-* Agenda, auch auf Zulip
-* Ende Januar Vernehmlassung geplant
-* EPR-Profile: Neue Profile erstellt, die von den "Core"-Profilen abgeleitet sind, und an den EPR-Kontext angepasst
-   * Bsp. Anpassungen:
-      * EPR-SPID & AHVN13 nicht als Identifier für Patient erlaubt
-      * Extensions für Set ID, Version Number, Information Recipient, Data Enterer, Confidentiality Code 	
-      * Kardinalitäten definiert; bspw. für Identifier, Title
-   * [CH Core Composition Profile EPR](http://build.fhir.org/ig/hl7ch/ch-core/branches/master/StructureDefinition-ch-core-composition-epr.html)
-   * [CH Core DocumentReference Profile EPR](http://build.fhir.org/ig/hl7ch/ch-core/branches/master/StructureDefinition-ch-core-documentreference-epr.html)
-   * [CH Core Patient Profile EPR](http://build.fhir.org/ig/hl7ch/ch-core/branches/master/StructureDefinition-ch-core-patient-epr.html)
-   * [CH Core Practitioner Profile EPR](http://build.fhir.org/ig/hl7ch/ch-core/branches/master/StructureDefinition-ch-core-practitioner-epr.html)
-   * [CH Core Organization Profile EPR](http://build.fhir.org/ig/hl7ch/ch-core/branches/master/StructureDefinition-ch-core-organization-epr.html)
-* Next meeting: Mo 03.02.2020, 4:00 PM - 5:00 PM
+* Vernehmlassung
+* Überarbeitete EPR-Profile
+* ...
+* Next meeting: Mo 24.02.2020, 4:00 PM - 5:00 PM
 * AOB
 
 Next meetings:
-* Mo 03.02.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 * Mo 24.02.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 * Mo 16.03.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Mo 16.04.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 
 _**Telco Infos:**_  
 _Dial-in number (CH): 044 513 30 38_  
@@ -35,6 +26,34 @@ _[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)_
 ***
 
 ## History:
+
+**Mo 13.01.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+
+Agenda:
+* [Zulip channel switzerland](https://chat.fhir.org/#narrow/stream/214781-switzerland/topic/Telco.20HL7.2Ech.20Arbeitsgruppe.20FHIR)
+* Ende Januar ist die Vernehmlassung geplant
+   * CH-Core IG Version 0.1.0 erstellen und publizieren ([fhir.ch](http://fhir.ch/))
+   * FHIR-Server (Connectathon) zur Verfügung stellen, so dass Instanzen einfach validiert werden können
+   * Aufforderung für Feedback versenden (mit Zeitdauer und wie Feedback gegeben werden kann)
+   * Feedback an Telco besprechen
+* EPR-Profile: Neue Profile erstellt, die von den "Core"-Profilen abgeleitet sind, und an den EPR-Kontext angepasst
+   * Bsp. Anpassungen:
+      * EPR-SPID & AHVN13 nicht als Identifier für Patient erlaubt
+      * Extensions für Set ID, Version Number, Information Recipient, Data Enterer, Confidentiality Code 	
+      * Kardinalitäten definiert; bspw. für Identifier, Title
+   * [CH Core Composition Profile EPR](http://build.fhir.org/ig/hl7ch/ch-core/branches/master/StructureDefinition-ch-core-composition-epr.html)
+   * [CH Core Patient Profile EPR](http://build.fhir.org/ig/hl7ch/ch-core/branches/master/StructureDefinition-ch-core-patient-epr.html)
+      * Feedback: Umbenennung zu **ch-core-composition-patient-epr** und Beschreibung ergänzen, so dass klar wird, dass das Profil den Patient im Kontext eines Dokumentes meint und nicht bspw. für eine MPI-Abfrage (siehe auch [Zulip](https://chat.fhir.org/#narrow/stream/214781-switzerland/topic/Telco.20HL7.2Ech.20Arbeitsgruppe.20FHIR))
+   * [CH Core Practitioner Profile EPR](http://build.fhir.org/ig/hl7ch/ch-core/branches/master/StructureDefinition-ch-core-practitioner-epr.html)
+   * [CH Core Organization Profile EPR](http://build.fhir.org/ig/hl7ch/ch-core/branches/master/StructureDefinition-ch-core-organization-epr.html)
+   * [CH Core DocumentReference Profile EPR](http://build.fhir.org/ig/hl7ch/ch-core/branches/master/StructureDefinition-ch-core-documentreference-epr.html)
+      * Feedback: Referenzierte Profile (subject, author) müssen auch die EPR-Profile sein (siehe auch [Zulip](https://chat.fhir.org/#narrow/stream/214781-switzerland/topic/Telco.20HL7.2Ech.20Arbeitsgruppe.20FHIR))
+* Next meeting: Mo 03.02.2020, 4:00 PM - 5:00 PM
+
+**Participants:**   
+Linus Betschart, Juerg Bleuer, Oliver Egger, Emmanuel Eschmann, Marcel Hanselmann, Stefan Iseli, François von Kaenel, Walter Wellauer, Michaela Ziegler
+
+***
 
 **Mo 11.11.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 4:15 PM**
 
