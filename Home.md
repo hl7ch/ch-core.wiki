@@ -7,6 +7,10 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 Agenda:
 * Vernehmlassung
 * Überarbeitete EPR-Profile
+   * [CH Core Document Reference EPR](http://build.fhir.org/ig/hl7ch/ch-core/branches/master/StructureDefinition-ch-core-documentreference-epr.html)
+      * Referenzierung von **author** und **subject** auf EPR-Profile gewechselt
+   * [CH Core Composition Patient EPR](build.fhir.org/ig/hl7ch/ch-core/branches/master/StructureDefinition-ch-core-composition-patient-epr.html)
+      * Umbenennt und Beschreibung ergänzt, dass die Verwendung des Patienten im Kontext eines EPD-Dokuments klarer wird
 * ...
 * Next meeting: Mo 24.02.2020, 4:00 PM - 5:00 PM
 * AOB
