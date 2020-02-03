@@ -2,23 +2,18 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-**Mo 03.02.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+**Mo 24.02.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
-* Vernehmlassung
-* Überarbeitete EPR-Profile
-   * [CH Core Document Reference EPR](http://build.fhir.org/ig/hl7ch/ch-core/branches/master/StructureDefinition-ch-core-documentreference-epr.html)
-      * Referenzierung von **author** und **subject** auf EPR-Profile gewechselt
-   * [CH Core Composition Patient EPR](build.fhir.org/ig/hl7ch/ch-core/branches/master/StructureDefinition-ch-core-composition-patient-epr.html)
-      * Umbenennt und Beschreibung ergänzt, dass die Verwendung des Patienten im Kontext eines EPD-Dokuments klarer wird
+
 * ...
-* Next meeting: Mo 24.02.2020, 4:00 PM - 5:00 PM
+* Next meeting: Mo 16.03.2020, 4:00 PM - 5:00 PM
 * AOB
 
 Next meetings:
-* Mo 24.02.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 * Mo 16.03.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
-* Mo 16.04.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Mo 06.04.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Mo 27.04.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 
 _**Telco Infos:**_  
 _Dial-in number (CH): 044 513 30 38_  
@@ -30,6 +25,33 @@ _[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)_
 ***
 
 ## History:
+
+**Mo 03.02.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+
+Agenda:
+* Vernehmlassung
+   * **Normativer Ballot: CDA-CH V2.1 (2020)**
+   * **STU-Ballot: FHIR CH-Core (0.1.0)**
+   * Die Ankündigung war am Fr 31.01.2020 und das Abstimmungsverfahren wird am Fr 14.02.2020 starten.
+   * Um am Abstimmungsverfahren teilzunehmen braucht es einen Account von http://www.hl7.org/. Für die Teilnahme den Account Oliver mitteilen. Ziel ist es, das Balloting-Tool von HL7.org verwenden zu können.
+   * FHIR-Testserver wird bis zum 14.02.2020 aktualisiert, so dass praktische Tests durchgeführt werden können.
+* CH-Core Profile
+   * Die Profile sind Einschränkungen auf Ressourcen (Austauschformat) und keine API-Spezifikation.
+   * Wie die Systeme mit den Anforderungen (bspw. AHV-Nr. oder EPR-SPID) umgehen, wird nicht über diese Profile gelöst.
+* Überarbeitete EPR-Profile
+   * [CH Core Document Reference EPR](http://build.fhir.org/ig/hl7ch/ch-core/branches/master/StructureDefinition-ch-core-documentreference-epr.html)
+      * Referenzierung von **author** und **subject** auf EPR-Profile gewechselt
+   * [CH Core Composition Patient EPR](build.fhir.org/ig/hl7ch/ch-core/branches/master/StructureDefinition-ch-core-composition-patient-epr.html)
+      * Umbenennt und Beschreibung ergänzt, dass die Verwendung des Patienten im Kontext eines EPD-Dokuments klarer wird
+* AOB
+   * Aktuell findet das HL7-Workgroup Meeting in Sidney statt.
+* Next meeting: Mo 24.02.2020, 4:00 PM - 5:00 PM
+
+**Participants:**   
+
+Oliver Egger, Emmanuel Eschmann, Marcel Hanselmann, Gabriel Hess, Stefan Iseli, Vincent Siegenthaler, Daniel Ratschiller, Dmytro Rud, François von Kaenel, Walter Wellauer, Michaela Ziegler
+
+***
 
 **Mo 13.01.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
