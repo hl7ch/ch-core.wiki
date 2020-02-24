@@ -8,7 +8,7 @@ Agenda:
 * Laufender Ballot für CH-Core sowie CDA-CH V2.1, bitte abstimmen bis am 6.3
 * Planung FHIR Miniconnectathon 16.4 in Solothurn, wer hat Interesse für Tracks?
 * eMedikation CH-EMED via fhir.ch verlinkt, Ziel bis Ende März eine Version zur Anhörung zu bringen
-* Swiss Projectaton 2019 on FHIR: mobile IHE Profile sowie eMedikation
+* Swiss Projectaton 2020 on FHIR: mobile IHE Profile sowie eMedikation
 * Next meeting: Mo 16.03.2020, 4:00 PM - 5:00 PM
 * AOB
 
