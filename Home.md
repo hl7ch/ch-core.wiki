@@ -45,10 +45,12 @@ Agenda:
    * Zeitpunkt für einige ungünstig gewählt: Zürcher Frühlingsferien, ursprüngliches Go Live EPD, Ostern
 * **eMedikation** CH-EMED
    * Via [fhir.ch](http://fhir.ch/) verlinkt
-   * Setzt auf CH-Core Profilen auf. Dokument wird als Bundle mit Compositions abgebildet, ziemlich genau wie das CDA-Dokument.
+   * Setzt auf CH-Core Profilen auf. Dokument wird als Bundle mit Compositions abgebildet, ziemlich genau wie das CDA-Dokument. Äquivalent zu CDA-Austauschformat (technisch basiert auf IHE Pharmacy). Transformation FHIR <-> CDA wird erarbeitet.
    * Ziele:
       * Bis Ende März: Version für Anhörung (keine HL7-Anhörung, eHealth Suisse hat eigenes Anhörungsverfahren)
       * September: Testbar am Projectathon
+   * Unterschied CHMED16AF (eMediplan): v.a. in unterschiedlichen ValueSets, z.B. RouteOfAdministration
+      * HCI will Medication Card document in Zukunft unterstützen (Converter wie zwischen Formaten transformiert werden kann).
 * **Swiss EPR Projectaton** 2020 on FHIR
    * Mobile IHE Profile (Dokumente lesen & schreiben) sowie eMedikation
 * Next meeting: Mo 16.03.2020, 4:00 PM - 5:00 PM
