@@ -2,20 +2,18 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-**Mo 24.02.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+**Mo 16.03.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
-* Laufender Ballot für CH-Core sowie CDA-CH V2.1, bitte abstimmen bis am 6.3
-* Planung FHIR Miniconnectathon 16.4 in Solothurn, wer hat Interesse für Tracks?
-* eMedikation CH-EMED via fhir.ch verlinkt, Ziel bis Ende März eine Version zur Anhörung zu bringen
-* Swiss EPR Projectaton 2020 on FHIR: mobile IHE Profile sowie eMedikation
-* Next meeting: Mo 16.03.2020, 4:00 PM - 5:00 PM
+* ...
+* Next meeting: Mo 06.04.2020, 4:00 PM - 5:00 PM
 * AOB
 
 Next meetings:
-* Mo 16.03.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 * Mo 06.04.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* **Do 16.04.2020 Generalversammlung HL7.ch**
 * Mo 27.04.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Mo 18.05.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 
 _**Telco Infos:**_  
 _Dial-in number (CH): 044 513 30 38_  
@@ -27,6 +25,40 @@ _[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)_
 ***
 
 ## History:
+
+**Mo 24.02.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+
+Agenda:
+* **Laufender Ballot** für CH-Core sowie CDA-CH V2.1
+   * Bitte abstimmen bis am Fr 06.03.2020
+   * Tooling von HL7 International kann aus organisatorischen Gründen (Ferienabwesenheit) nicht eingesetzt werden. Feedback bitte in Google-Sheet eintragen.
+   * Bedeutung Yes/No im Abstimmungsverfahren
+      * Yes: Wenn als Feedback beispielsweise "nur" Typos oder kleinere Sachen kommen, kann mit Yes abgestimmt werden. Jeder Kommentar wird berücksichtig.
+      * No: Feedback welches mit einem No abgegeben werden, müssen aufgelöst/bereinigt werden.
+   * Nach Ablauf des Abstimmungsverfahren müssen wir gemeinsam das Feedback anschauen und Konflikte auflösen. 
+   * Feedback Snapshot:
+      * Beispielsweise beim CH-Core Patient wird der Snapshot nicht optimal abgebildet. Die Elemente des Identifiers erscheinen doppelt. Es wird überprüft, an was es liegt (XML-Definition oder grafische Darstellung).
+   * Frage Terminologien:
+      * Beispielsweise ist das ValueSet der Religionen sehr reduziert. Wichtig wäre es, dass auch nicht aufgeführte Religionen abgebildet werden können (z.B. Zeugen Jehovas). Durch das extensible Binding ist das möglich.
+* Planung **FHIR Miniconnectathon** Do 16.04.2020 in Solothurn
+   * Falls Interesse an speziellen Tracks besteht, bitte bei Oliver melden. Ansonsten wird es ähnlich aufgebaut sein wie letztes Jahr (FHIR Patient, CH-Core Profile, Smart on FHIR, BFH, Meine Impfungen)
+   * Zeitpunkt für einige ungünstig gewählt: Zürcher Frühlingsferien, ursprüngliches Go Live EPD, Ostern
+* **eMedikation** CH-EMED
+   * Via [fhir.ch](http://fhir.ch/) verlinkt
+   * Setzt auf CH-Core Profilen auf. Dokument wird als Bundle mit Compositions abgebildet, ziemlich genau wie das CDA-Dokument.
+   * Ziele:
+      * Bis Ende März: Version für Anhörung (keine HL7-Anhörung, eHealth Suisse hat eigenes Anhörungsverfahren)
+      * September: Testbar am Projectathon
+* **Swiss EPR Projectaton** 2020 on FHIR
+   * Mobile IHE Profile (Dokumente lesen & schreiben) sowie eMedikation
+* Next meeting: Mo 16.03.2020, 4:00 PM - 5:00 PM
+* AOB
+
+**Participants:**   
+
+Oliver Egger, Emmanuel Eschmann, Pero Grgic, Marcel Hanselmann, Gabriel Hess, Stefan Iseli, Vincent Siegenthaler, Dmytro Rud,  Walter Wellauer, Michaela Ziegler
+
+***
 
 **Mo 03.02.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
