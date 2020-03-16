@@ -5,7 +5,7 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 **Mo 16.03.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
-* ...
+* Resolve ballot comments in github and [google sheet](https://docs.google.com/spreadsheets/d/1QsmHHNBoa3XYPjkeIvR7TutcTRkQHzpVkaLM14eDRDM/edit#gid=492689224)
 * Next meeting: Mo 06.04.2020, 4:00 PM - 5:00 PM
 * AOB
 
