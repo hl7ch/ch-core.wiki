@@ -11,7 +11,7 @@ Agenda:
 
 Next meetings:
 * Mo 06.04.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
-* **Do 16.04.2020 Generalversammlung HL7.ch**
+* **Do 16.04.2020 Virtuell Generalversammlung HL7.ch**
 * Mo 27.04.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 * Mo 18.05.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 
