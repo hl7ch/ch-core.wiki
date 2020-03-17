@@ -28,7 +28,7 @@ _[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)_
 
 ## History:
 
-**Mo 06.04.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+**Mo 16.03.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
 * Besprechung der restlichen Ballot-Kommentare CH-Core: [github](https://github.com/hl7ch/ch-core/issues) and [google sheet](https://docs.google.com/spreadsheets/d/1QsmHHNBoa3XYPjkeIvR7TutcTRkQHzpVkaLM14eDRDM/edit#gid=492689224)
