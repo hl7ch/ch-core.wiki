@@ -2,18 +2,20 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-**Mo 16.03.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+**Mo 06.04.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
-* Resolve ballot comments in github and [google sheet](https://docs.google.com/spreadsheets/d/1QsmHHNBoa3XYPjkeIvR7TutcTRkQHzpVkaLM14eDRDM/edit#gid=492689224)
-* Next meeting: Mo 06.04.2020, 4:00 PM - 5:00 PM
+* Beschprechung der restlichen Ballot-Kommentare CH-Core: [github](https://github.com/hl7ch/ch-core/issues) and [google sheet](https://docs.google.com/spreadsheets/d/1QsmHHNBoa3XYPjkeIvR7TutcTRkQHzpVkaLM14eDRDM/edit#gid=492689224)
+* Generalversammlung HL7.ch, Do 16.04.2020
+   * Virtuelle Durchführung
+* Next Telco: Mo 27.04.2020, 4:00 PM - 5:00 PM
 * AOB
 
 Next meetings:
-* Mo 06.04.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
-* **Do 16.04.2020 Virtuell Generalversammlung HL7.ch**
+* **Do 16.04.2020 Virtuelle Generalversammlung HL7.ch**
 * Mo 27.04.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 * Mo 18.05.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Mo 08.06.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 
 _**Telco Infos:**_  
 _Dial-in number (CH): 044 513 30 38_  
@@ -25,6 +27,24 @@ _[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)_
 ***
 
 ## History:
+
+**Mo 16.03.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+
+Agenda:
+* Ballot für CH-Core sowie CDA-CH V2.1 ist seit 06.03. durch
+   * Für den CH-Core hat es viele Kommentare gegeben, welche nun besprochen werden
+   * Zusammenstellung der Kommentare und Entschluss der Besprechung auf [github](https://github.com/hl7ch/ch-core/issues) und [google sheet](https://docs.google.com/spreadsheets/d/1QsmHHNBoa3XYPjkeIvR7TutcTRkQHzpVkaLM14eDRDM/edit#gid=492689224)
+   * Die ursprüngliche Bearbeitungsfrist war 2 Wochen, wir werden aber mehr Zeit benötigen
+   * Die heute nicht besprochenene Kommentare werden an der nächsten Telco vom 06.04. besprochen
+* HL7-Jahresversammlung findet aufgrund der aktuellen Lage virtuell statt, ein Newsletter dazu folgt. Ob der Mini-Connectathon auch virtuell stattfindet ist noch offen.
+* Next meeting: Mo 06.04.2020, 4:00 PM - 5:00 PM
+* AOB
+
+**Participants:**   
+
+Paul Bernet, Oliver Egger, Emmanuel Eschmann, Marcel Hanselmann, Gabriel Hess, Michele Korell, Roeland Luykx, Dmytro Rud, Michaela Ziegler
+
+***
 
 **Mo 24.02.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
