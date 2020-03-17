@@ -5,7 +5,7 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 **Mo 06.04.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
-* Beschprechung der restlichen Ballot-Kommentare CH-Core: [github](https://github.com/hl7ch/ch-core/issues) and [google sheet](https://docs.google.com/spreadsheets/d/1QsmHHNBoa3XYPjkeIvR7TutcTRkQHzpVkaLM14eDRDM/edit#gid=492689224)
+* Besprechung der restlichen Ballot-Kommentare CH-Core: [github](https://github.com/hl7ch/ch-core/issues) and [google sheet](https://docs.google.com/spreadsheets/d/1QsmHHNBoa3XYPjkeIvR7TutcTRkQHzpVkaLM14eDRDM/edit#gid=492689224)
 * Generalversammlung HL7.ch, Do 16.04.2020
    * Virtuelle Durchführung
 * Next Telco: Mo 27.04.2020, 4:00 PM - 5:00 PM
@@ -28,9 +28,20 @@ _[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)_
 
 ## History:
 
-**Mo 16.03.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+**Mo 06.04.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
+* Besprechung der restlichen Ballot-Kommentare CH-Core: [github](https://github.com/hl7ch/ch-core/issues) and [google sheet](https://docs.google.com/spreadsheets/d/1QsmHHNBoa3XYPjkeIvR7TutcTRkQHzpVkaLM14eDRDM/edit#gid=492689224)
+* Generalversammlung HL7.ch, Do 16.04.2020
+   * Virtuelle Durchführung
+* Next Telco: Mo 27.04.2020, 4:00 PM - 5:00 PM
+* AOB
+
+Paul Bernet, Dmytro Rud, Marcel Hanselmann, Gabriel Hess, Roeland Luykx, Emmanuel Eschmann, Michaela Ziegler, Oliver Egger, Michele Korell 
+
+
+**Mo 16.03.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+
 * Ballot für CH-Core sowie CDA-CH V2.1 ist seit 06.03. durch
    * Für den CH-Core hat es viele Kommentare gegeben, welche nun besprochen werden
    * Zusammenstellung der Kommentare und Entschluss der Besprechung auf [github](https://github.com/hl7ch/ch-core/issues) und [google sheet](https://docs.google.com/spreadsheets/d/1QsmHHNBoa3XYPjkeIvR7TutcTRkQHzpVkaLM14eDRDM/edit#gid=492689224)
