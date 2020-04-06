@@ -8,6 +8,8 @@ Agenda:
 * Generalversammlung HL7.ch, Do 16.04.2020
    * Virtuelle Durchführung, Anmeldung via [hl7.ch] der (https://docs.google.com/forms/d/e/1FAIpQLSfBR3SOsYhxJNBC39kPElC0v371WMgjL2lv6kexo9EOAo0IHw/viewform)
 
+TeilnehmerInnen: Michaela Ziegler, Juerg Bleuer, Oliver Egger, Jürgen Link, Dmytro Rud, Marcel Hanselmann, Emmanuel Eschmann, Walter Wellauer, Gabriel Hess, Pero Grgic, François von Kaenel 
+
 * Neuer Fahrplan Ballot mit HL7 Schweiz Vorstand abgestimmt und verabschiedet:
 
   6.4.2020	2. Telco zur Bereinigung von offenen Punkten
@@ -36,6 +38,8 @@ Agenda:
  [#44](https://github.com/hl7ch/ch-core/issues/44),
  [#45](https://github.com/hl7ch/ch-core/issues/45)
 
+Verabschiedung: Ja (10)  - 0 Enthaltung - 0 (Nein)
+
   2. Blockvote für Anpassungen gemäss den Kommentaren, Autoren der Kommentare sind einverstanden mit der Bereinigung
  [#38](https://github.com/hl7ch/ch-core/issues/38),
  [#46](https://github.com/hl7ch/ch-core/issues/46),
@@ -47,8 +51,14 @@ Agenda:
  [#52](https://github.com/hl7ch/ch-core/issues/52),
  [#53](https://github.com/hl7ch/ch-core/issues/53)
 
+Verabschiedung: Ja (11) - 0 Enthaltung - 0 (Nein)
+
   3. Diskussion und weiteres Vorgehen mit Kommentar https://github.com/hl7ch/ch-core/issues/44
 
+Hausarzt, der als funktionsbezogene Rolle der im Encounter.participant.type verwendet werden kann mit PCP (primary care physician) aus ParticipationFunction von HL7 Inc: 2.16.840.1.113883.5.88
+Neues ValueSet für Encounter.participant.type basierend auf http://hl7.org/fhir/R4/valueset-encounter-participant-type.html das den PCP Code ergänzt.
+
+Ja 9: Enthaltung: 0 Nein: 0
 
 * COVID19: 
   «Citizen-reported data for the Open Data community»-App zur schweizweiten Erhebung von COVID-19-Symptomen, Initiative BFH/Midata, provisorischer Implementierungsleitfaden hier http://build.fhir.org/ig/hl7ch/covid-19-prom/branches/master/artifacts.html
