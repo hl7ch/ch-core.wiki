@@ -2,27 +2,46 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
+**Mo 27.04.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+
+Agenda:
+* ...
+* Besprechung neuer Release
+* Next Telco: Mo 18.05.2020, 4:00 PM - 5:00 PM
+* AOB
+
+Next meetings:
+* Mo 18.05.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Mo 08.06.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Mo 29.06.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+
+_**Telco Infos:**_  
+_Dial-in number (CH): 044 513 30 38_  
+_Access code: 816942#_  
+_[International dial-in numbers](https://fccdl.in/i/oliver_egger)_  
+_Online meeting ID: oliver_egger_  
+_[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)_  
+
+***
+
+## History:
+
 **Mo 06.04.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
 * Generalversammlung HL7.ch, Do 16.04.2020
-   * Virtuelle Durchführung, Anmeldung via [hl7.ch] der (https://docs.google.com/forms/d/e/1FAIpQLSfBR3SOsYhxJNBC39kPElC0v371WMgjL2lv6kexo9EOAo0IHw/viewform)
-
-TeilnehmerInnen: Michaela Ziegler, Juerg Bleuer, Oliver Egger, Jürgen Link, Dmytro Rud, Marcel Hanselmann, Emmanuel Eschmann, Walter Wellauer, Gabriel Hess, Pero Grgic, François von Kaenel 
+   * Virtuelle Durchführung
+   * Anmeldung via [hl7.ch](https://www.hl7.ch/) oder [Anmeldeformular](https://docs.google.com/forms/d/e/1FAIpQLSfBR3SOsYhxJNBC39kPElC0v371WMgjL2lv6kexo9EOAo0IHw/viewform)
 
 * Neuer Fahrplan Ballot mit HL7 Schweiz Vorstand abgestimmt und verabschiedet:
-
-  6.4.2020	2. Telco zur Bereinigung von offenen Punkten
-
-  13.4.2020	Publikation Resultat Abstimmungsverfahren, Start Widerspruchsfrist
-
-  20.4.2020	Ende Widerspruchsfrist
-
-  Ende April 2020	Publikation falls erfolgreich
+   * 06.04.2020: 2. Telco zur Bereinigung von offenen Punkten
+   * 13.04.2020: Publikation Resultat Abstimmungsverfahren, Start Widerspruchsfrist
+   * 20.04.2020: Ende Widerspruchsfrist
+   * Ende April 2020: Publikation falls erfolgreich
 
 * Ballot-Kommentare CH-Core: [github](https://github.com/hl7ch/ch-core/issues) and [google sheet](https://docs.google.com/spreadsheets/d/1QsmHHNBoa3XYPjkeIvR7TutcTRkQHzpVkaLM14eDRDM/edit#gid=492689224)
 
-  1. Blockvote für alle Anpassungen gemäss den besprochenen verabschiedeten Änderungen von der Arbeitsgruppe vom letzten Meeting
+   * Blockvote 1 für alle Anpassungen gemäss den besprochenen verabschiedeten Änderungen von der Arbeitsgruppe vom letzten Meeting
  [#30](https://github.com/hl7ch/ch-core/issues/30),
  [#32](https://github.com/hl7ch/ch-core/issues/32),
  [#33](https://github.com/hl7ch/ch-core/issues/33),
@@ -38,9 +57,9 @@ TeilnehmerInnen: Michaela Ziegler, Juerg Bleuer, Oliver Egger, Jürgen Link, Dmy
  [#44](https://github.com/hl7ch/ch-core/issues/44),
  [#45](https://github.com/hl7ch/ch-core/issues/45)
 
-Verabschiedung: Ja (10)  - 0 Enthaltung - 0 (Nein)
+      * Verabschiedung: Ja 10 - Enthaltungen 0 - Nein 0
 
-  2. Blockvote für Anpassungen gemäss den Kommentaren, Autoren der Kommentare sind einverstanden mit der Bereinigung
+   * Blockvote 2 für Anpassungen gemäss den Kommentaren, Autoren der Kommentare sind einverstanden mit der Bereinigung
  [#38](https://github.com/hl7ch/ch-core/issues/38),
  [#46](https://github.com/hl7ch/ch-core/issues/46),
  [#47](https://github.com/hl7ch/ch-core/issues/47),
@@ -51,38 +70,28 @@ Verabschiedung: Ja (10)  - 0 Enthaltung - 0 (Nein)
  [#52](https://github.com/hl7ch/ch-core/issues/52),
  [#53](https://github.com/hl7ch/ch-core/issues/53)
 
-Verabschiedung: Ja (11) - 0 Enthaltung - 0 (Nein)
+      * Verabschiedung: Ja 11 - Enthaltungen 0 - Nein 0
 
-  3. Diskussion und weiteres Vorgehen mit Kommentar https://github.com/hl7ch/ch-core/issues/44
+   * Diskussion und weiteres Vorgehen mit Kommentar https://github.com/hl7ch/ch-core/issues/44
 
-Hausarzt, der als funktionsbezogene Rolle der im Encounter.participant.type verwendet werden kann mit PCP (primary care physician) aus ParticipationFunction von HL7 Inc: 2.16.840.1.113883.5.88
-Neues ValueSet für Encounter.participant.type basierend auf http://hl7.org/fhir/R4/valueset-encounter-participant-type.html das den PCP Code ergänzt.
+      * Hausarzt, der als funktionsbezogene Rolle im Encounter.participant.type verwendet werden kann, mit PCP (primary care physician) aus ParticipationFunction von HL7 Inc: 2.16.840.1.113883.5.88 abbilden. Neues ValueSet für Encounter.participant.type basierend auf http://hl7.org/fhir/R4/valueset-encounter-participant-type.html das den PCP Code ergänzt erstellen.
 
-Ja 9: Enthaltung: 0 Nein: 0
+      * Verabschiedung: Ja 9 - Enthaltungen 0 - Nein 0
 
 * COVID19: 
-  «Citizen-reported data for the Open Data community»-App zur schweizweiten Erhebung von COVID-19-Symptomen, Initiative BFH/Midata, provisorischer Implementierungsleitfaden hier http://build.fhir.org/ig/hl7ch/covid-19-prom/branches/master/artifacts.html
+   * «Citizen-reported data for the Open Data community»-App zur schweizweiten Erhebung von COVID-19-Symptomen
+   * Initiative BFH/Midata
+   * provisorischer [Implementierungsleitfaden](http://build.fhir.org/ig/hl7ch/covid-19-prom/branches/master/artifacts.html)
+   * Diskussion:
+      * Fall ein Patient-Profil gebraucht werden sollte, wäre es gut, wenn es vom CH-Core Patient abgeleitet wird.
+      * Integration Labor-Daten: Aktuell noch in Diskussion.
 
 
-* Next Telco: Mo 27.04.2020, 4:00 PM - 5:00 PM
-* AOB
+**Participants:**   
 
-Next meetings:
-* **Do 16.04.2020 Virtuelle Generalversammlung HL7.ch**
-* Mo 27.04.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
-* Mo 18.05.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
-* Mo 08.06.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
-
-_**Telco Infos:**_  
-_Dial-in number (CH): 044 513 30 38_  
-_Access code: 816942#_  
-_[International dial-in numbers](https://fccdl.in/i/oliver_egger)_  
-_Online meeting ID: oliver_egger_  
-_[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)_  
+Juerg Bleuer, Oliver Egger, Emmanuel Eschmann, Pero Grgic, Marcel Hanselmann, Gabriel Hess, Jürgen Link, Dmytro Rud, François von Kaenel, Walter Wellauer, Michaela Ziegler
 
 ***
-
-## History:
 
 **Mo 16.03.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
