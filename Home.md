@@ -2,23 +2,18 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-**Tu 28.4.2020 instead Mo 27.04.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+**Mo 18.05.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
-* ch-core 1.0.0 Release done!
-* ch-epr-term 2.0.2 released which incorporates Art-Decor CH-EPR Release 201907.2-stable
-* ch-emed 0.1.0 upcoming
-* ch-core STU2 planning
-** open points from ballot https://github.com/hl7ch/ch-core/milestone/1
-** discussion timeline for next ballot
+* ...
 
-* Next Telco: Mo 18.05.2020, 4:00 PM - 5:00 PM
+* Next Telco: Mo 08.06.2020, 4:00 PM - 5:00 PM
 * AOB
 
 Next meetings:
-* Mo 18.05.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 * Mo 08.06.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 * Mo 29.06.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Mo 20.07.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 
 _**Telco Infos:**_  
 _Dial-in number (CH): 044 513 30 38_  
@@ -30,6 +25,52 @@ _[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)_
 ***
 
 ## History:
+
+**Di 28.04.2020 (anstatt Mo 27.04.2020) Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+
+Agenda:
+* CH Core
+   * Release 1.0.0 done!
+   * Ein grosses Danke an die Arbeitsgruppe und die Teilnehmer des Ballots!
+   * Auf fhir.ch ist nun die Links aktualisiert:
+      * [Implementation Guide V1.0.0](http://fhir.ch/ig/ch-core/index.html)
+      * [Source Git Repository](https://github.com/hl7ch/ch-core)
+      * [CI-Build](http://build.fhir.org/ig/hl7ch/ch-core/index.html)
+      * [Publication History](http://fhir.ch/ig/ch-core/history.html)
+   * [Download](http://fhir.ch/ig/ch-core/package.tgz) ist möglich, wenn bei der URL index.html durch package.tgz ersetzt wird.
+
+* CH EPR Term 
+   * Version 2.0.3 released, umfasst Art-Decor CH-EPR Release 202004.0-stable
+   * CH EPR Term ist ein FHIR Implementation Guide, der die Value Sets und Code Systeme im EPD-Kontext aufzeigt.
+   * Neu sind auch Concept Maps integriert, die die Verbindung zwischen Code Systemen und Value Sets aufzeigt. Zum Beispiel: DocumentEntryClassCode -> DocumentEntryTypeCode
+
+* CH EMED
+   * Version 0.1.0 folgt Anfang Mai. Das wird keine reviewte Version sein. Mit eHealth Suisse ist noch offen, ob und wie eine Vernehmlassung stattfindet.
+   * CDA-CH-EMED wird parallel dazu auch aktualisiert. Updates sind neue Versionen von CDA-CH (V2.1 2020) und den IHE Pharmacy Profilen.
+   * Der FHIR CH EMED IG beinhaltet die Abbildung der eMedikations Dokumente, wie sie im EPD-Kontext aussehen.
+   * Am Projectathon sollen diese Austauschformate getestet werden können. Im Fokus wird das Medication Card document stehen. Der publizierte IG CH EMED dient als Grundlage für IHE Services um Validatoren dazu zu erstellen.
+   * eMediplan
+      * CHMED20AF ist der FHIR IG von HCI, basierend auf CH EMED. (CHMED16AF wird wahrscheinlich so nicht weiter existieren)
+      * Die Publikation des CHMED20AF erfolgt bis ca. Mitte Mai. 
+
+
+* CH Core STU2
+   * Zeitliche Gestaltung: 
+      * Arbeit durch die Arbeitsgruppe wird nun nahtlos weitergeführt.
+      * Ballotverfahren nach dem Projectathon bis Frühling 2021. So können am Projectathon Erfahrungen gesammelt werden und es besteht genügend Zeit um STU1 zu testen.
+   * Offene Punkte vom STU1 bei denen man entschieden hat, sie in den STU2 zu nehmen: https://github.com/hl7ch/ch-core/milestone/1
+      * Ergänzt durch [IPS (International Patient Summary) Einfluss auf STU2](https://github.com/hl7ch/ch-core/issues/55)
+
+* HL7 virtueller Connectathon
+   * Wie im HL7 Newsletter erwähnt, wurde das HL7 Work Group Meeting abgesagt. Stattdessen findet ein virtueller Connectathon statt.
+   * 13.-15. Mai 2020
+   * Kosten als HL7-Mitglied: 100 $
+
+**Participants:**   
+
+Oliver Egger, Marcel Hanselmann, Gabriel Hess, Jürgen Link, Daniel Ratschiller, Fabian Schwarzer, François von Kaenel, Walter Wellauer, Michaela Ziegler
+
+***
 
 **Mo 06.04.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
