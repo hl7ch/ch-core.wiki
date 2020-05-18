@@ -5,15 +5,21 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 **Mo 18.05.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
-* ...
-
+* Generelles Update: 
+   * HL7 TC Meeting vom 9.6 wird virtuell sein, Anmeldung bitte via [hier](https://forms.gle/9M9aRJWkkHwTfH8i9)
+   * [HL7 Virtueller Connectathon](https://confluence.hl7.org/display/FHIR/2020-05+Connectathon+24) 667 TeilnehmerInnen, [Reportout](https://docs.google.com/document/d/1B6FvP5IP83tuUPvOMQjZIR5jYyw4OSbahgRqnbkPZZ8/edit)
+* [CH EMED (R4)](http://fhir.ch/ig/ch-emed/index.html) sowie CDA-CH EMED publiziert
+* PLZ - Gemeinde - Kanton: Abbildung in FHIR, Input von François zur Diskussion
+* Abbildung Relationship Healthcare professionals, Input von Roeland zur Diskussion
+* COVID-19 Aktivitäten Update (alle)
+* Feedback zu [CH-Core Issues](https://github.com/hl7ch/ch-core/issues)?  
 * Next Telco: Mo 08.06.2020, 4:00 PM - 5:00 PM
 * AOB
 
 Next meetings:
 * Mo 08.06.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 * Mo 29.06.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
-* Mo 20.07.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Mo 10.08.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 
 _**Telco Infos:**_  
 _Dial-in number (CH): 044 513 30 38_  
