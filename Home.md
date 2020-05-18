@@ -10,6 +10,8 @@ Agenda:
    * [HL7 Virtueller Connectathon](https://confluence.hl7.org/display/FHIR/2020-05+Connectathon+24) 667 TeilnehmerInnen, [Reportout](https://docs.google.com/document/d/1B6FvP5IP83tuUPvOMQjZIR5jYyw4OSbahgRqnbkPZZ8/edit)
 * [CH EMED (R4)](http://fhir.ch/ig/ch-emed/index.html) sowie CDA-CH EMED publiziert
 * PLZ - Gemeinde - Kanton: Abbildung in FHIR, Input von François zur Diskussion
+  * http://data.geo.admin.ch/ch.swisstopo-vd.ortschaftenverzeichnis_plz/PLZO_CSV_WGS84.zip
+  * https://opendata.swiss/de/dataset/amtliches-ortschaftenverzeichnis-mit-postleitzahl-und-perimeter
 * Abbildung Relationship Healthcare professionals, Input von Roeland zur Diskussion
 * COVID-19 Aktivitäten Update (alle)
 * Feedback zu [CH-Core Issues](https://github.com/hl7ch/ch-core/issues)?  
