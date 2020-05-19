@@ -2,26 +2,19 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-**Mo 18.05.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+**Mo 08.06.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
-* Generelles Update: 
-   * HL7 TC Meeting vom 9.6 wird virtuell sein, Anmeldung bitte via [hier](https://forms.gle/9M9aRJWkkHwTfH8i9)
-   * [HL7 Virtueller Connectathon](https://confluence.hl7.org/display/FHIR/2020-05+Connectathon+24) 667 TeilnehmerInnen, [Reportout](https://docs.google.com/document/d/1B6FvP5IP83tuUPvOMQjZIR5jYyw4OSbahgRqnbkPZZ8/edit)
-* [CH EMED (R4)](http://fhir.ch/ig/ch-emed/index.html) sowie CDA-CH EMED publiziert
-* PLZ - Gemeinde - Kanton: Abbildung in FHIR, Input von François zur Diskussion
-  * http://data.geo.admin.ch/ch.swisstopo-vd.ortschaftenverzeichnis_plz/PLZO_CSV_WGS84.zip
-  * https://opendata.swiss/de/dataset/amtliches-ortschaftenverzeichnis-mit-postleitzahl-und-perimeter
-* Abbildung Relationship Healthcare professionals, Input von Roeland zur Diskussion
-* COVID-19 Aktivitäten Update (alle)
-* Feedback zu [CH-Core Issues](https://github.com/hl7ch/ch-core/issues)?  
-* Next Telco: Mo 08.06.2020, 4:00 PM - 5:00 PM
+* Besprechung [CH-Core Issues](https://github.com/hl7ch/ch-core/issues)
+* ... 
+* Next Telco: Mo 29.06.2020, 4:00 PM - 5:00 PM
 * AOB
 
 Next meetings:
-* Mo 08.06.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Di 09.06.2020 TC-Meeting virtuell, 2:00 PM - 5:00 PM
 * Mo 29.06.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 * Mo 10.08.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Mo 31.08.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 
 _**Telco Infos:**_  
 _Dial-in number (CH): 044 513 30 38_  
@@ -33,6 +26,64 @@ _[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)_
 ***
 
 ## History:
+
+**Mo 18.05.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+
+Agenda:
+* Generelles Update
+   * HL7 TC Meeting vom Di 09.60. wird virtuell sein
+      * Anmeldung bitte über dieses [Anmeldeformular](https://forms.gle/9M9aRJWkkHwTfH8i9)
+      * Provisorische Agenda (noch nicht bestätigt): Allgemeines Update, Update Joint Venture Laborprojekt, Update Arbeitsgruppe Radiologie, Arbeitsgruppe EPD - Mobile Access Gateway, Arbeitsgruppe FHIR (CH-EMED), Offene Punkte/Diskussion 
+   * [HL7 Virtueller Connectathon](https://confluence.hl7.org/display/FHIR/2020-05+Connectathon+24): 667 TeilnehmerInnen,  [Track Reportout](https://docs.google.com/document/d/1B6FvP5IP83tuUPvOMQjZIR5jYyw4OSbahgRqnbkPZZ8/edit)
+
+* [CH EMED (R4)](http://fhir.ch/ig/ch-emed/index.html) sowie [CDA-CH-EMED](http://e-health-wiki.ch/index.php/Ehscda:CDA-CH-EMED_(specification)) wurden publiziert
+   * Austauschformat eMedication im IG CH EMED als FHIR-Dokumente und im CDA-CH-EMED als äquivalente CDA-Dokumente abgebildet, der entsprechende Use Case ist ebenfalls abgebildet
+   * Für den Projectathon 2020 werden von IHE-Services Validatoren erstellt um das Austauschformat (FHIR & CDA) zu überprüfen
+   * 2 verschiedene Aspekte am Projectathon:
+      * Austauschformat: bspw. eMedications Dokumente (FHIR & CDA)
+      * Transaktionen (Dokumente vom EPD lesen/ins EPD schreiben): IHE Profil MHD (Mobile Access Gateway) -> unabhängig davon, ob es sich um eMedications Dokumente oder ander Dokumente handelt
+   * Martin Smock wird evtl. am TC-Meeting mehr über das Test Tooling in diesem Kontext erläutern
+
+* PLZ - Gemeinde - Kanton: Abbildung in FHIR, Input von François zur Diskussion
+   * Use Case: PLZ in einem Questionnaire erfassen
+   * Problem: Was ist eine PLZ, wie wird sie definiert? Es gibt mehrere Quellen, welche werden von wem verwendet?
+      * http://data.geo.admin.ch/ch.swisstopo-vd.ortschaftenverzeichnis_plz/PLZO_CSV_WGS84.zip
+      * https://opendata.swiss/de/dataset/amtliches-ortschaftenverzeichnis-mit-postleitzahl-und-perimeter
+   * Diskussion ob die PLZ im IG integriert werden können. 
+      * Quelle (Ausgangsfile)
+      * Pflege (Files sehen nicht bei jedem Release gleich aus)
+      * ConceptMap mit Angabe, wo es mehrere Mapping-Möglichkeiten gibt
+
+* Abbildung Relationship Healthcare professionals, Input von Roeland zur Diskussion
+   * Im HPD Profil von IHE/EPD gibt es die Relationen zwischen den GE, GR und GFP. Das Ganze kann entsprechend
+auch mit FHIR Ressourcen abgebildet werden:
+      * Organization
+      * Practitioner
+      * PractitionerRole
+   * Die Relation HP zu GFP kann aber, da es sich um eine Relation zwischen zwei «gleichen» Entitäten handelt, nicht
+gleich abgebildet werden. Der Vorschlag beinhaltet die Verwendung von folgenden FHIR Ressourcen:
+      * Practitioner
+      * Linkage
+   * Diskussion [Linkage](https://www.hl7.org/fhir/linkage.html)
+      * _This resource allows the assertion of linkages between multiple resource instances (generally of the same type) that are referring to the same underlying business objects._
+      * Da es sich in unserem Use Case um unterschiedliche Business Einheiten handelt, ist diese Ressource wahrscheinlich nicht geeignet.
+   * Diskussion **Extension** für die Relation zwischen MPA & Arzt
+      * Welche Ressourcen würden verlinkt werden? Practitioner oder PractitionerRole?
+
+* COVID-19 Aktivitäten Update (alle)
+   * IG [COVID-19 PROM](http://build.fhir.org/ig/hl7ch/covid-19-prom/branches/master/index.html)
+      * eine weitere mögliche Konsolidierung mit anderen Covid-Formularen (bspw. ETH) hat es (noch) nicht gegeben
+
+* Feedback zu [CH-Core Issues](https://github.com/hl7ch/ch-core/issues)
+   * Aus zeitlichen Gründen sind heute keine Details besprochen worden
+   * An der nächsten Telco sollen nur die Issues besprochen werden (allgemeine Updates werden am TC-Meeting, welches einen Tag später statt findet, besprochen)
+   * Es wäre ideal, wenn die Issue-Ersteller (und die Mitglieder der FHIR-Arbeitsgruppe) schon Vorschläge zu den Issues als Diskussionsgrundlage vorbereiten könnten   
+
+**Participants:**   
+
+Nikola Cihoric, Oliver Egger, Emmanuel Eschmann, Marcel Hanselmann, Jürgen Link, Roeland Luykx, Fabian Schwarzer, François von Kaenel, Walter Wellauer, Michaela Ziegler
+
+***
 
 **Di 28.04.2020 (anstatt Mo 27.04.2020) Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
