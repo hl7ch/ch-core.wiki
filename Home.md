@@ -6,7 +6,13 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 Agenda:
 * Besprechung [CH-Core Issues](https://github.com/hl7ch/ch-core/issues)
-* ... 
+  *  Anrede, Titel: https://github.com/hl7ch/ch-core/issues/34 
+  *  Patient.maritalStatus (unvollständiges ValueSet für getrennt lebend): https://github.com/hl7ch/ch-core/issues/35
+  *  Entfernen von eCH Religions-ValueSet: https://github.com/hl7ch/ch-core/issues/36
+  *  Kennzeichnung der Teilnahme am elektronischen Patientendossier: https://github.com/hl7ch/ch-core/issues/39
+  *  Kennzeichnung des Verdachts auf Wiedereintritt https://github.com/hl7ch/ch-core/issues/40
+  *  Unfallkennzeichen und Unfalldatum  https://github.com/hl7ch/ch-core/issues/41)
+
 * Next Telco: Mo 29.06.2020, 4:00 PM - 5:00 PM
 * AOB
 
