@@ -2,25 +2,22 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-**Mo 08.06.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+**Mo 29.06.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
-* Besprechung [CH-Core Issues](https://github.com/hl7ch/ch-core/issues)
-  *  Anrede, Titel: https://github.com/hl7ch/ch-core/issues/34 
-  *  Patient.maritalStatus (unvollständiges ValueSet für getrennt lebend): https://github.com/hl7ch/ch-core/issues/35
-  *  Entfernen von eCH Religions-ValueSet: https://github.com/hl7ch/ch-core/issues/36
+* Besprechung weitere [CH-Core Issues](https://github.com/hl7ch/ch-core/issues)
   *  Kennzeichnung der Teilnahme am elektronischen Patientendossier: https://github.com/hl7ch/ch-core/issues/39
-  *  Kennzeichnung des Verdachts auf Wiedereintritt https://github.com/hl7ch/ch-core/issues/40
-  *  Unfallkennzeichen und Unfalldatum  https://github.com/hl7ch/ch-core/issues/41)
+  *  Unfallkennzeichen und Unfalldatum: https://github.com/hl7ch/ch-core/issues/41
+* ...
 
-* Next Telco: Mo 29.06.2020, 4:00 PM - 5:00 PM
+* Next Telco: Mo 10.08.2020, 4:00 PM - 5:00 PM (Schöne Sommerferien :-) )
 * AOB
 
 Next meetings:
-* Di 09.06.2020 TC-Meeting virtuell, 2:00 PM - 5:00 PM
-* Mo 29.06.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 * Mo 10.08.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 * Mo 31.08.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Mo 21.09. - Fr 25.09. Projectathon
+* Mo 12.10.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 
 _**Telco Infos:**_  
 _Dial-in number (CH): 044 513 30 38_  
@@ -32,6 +29,22 @@ _[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)_
 ***
 
 ## History:
+
+**Mo 08.06.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+
+Agenda:
+* Besprechung [CH-Core Issues](https://github.com/hl7ch/ch-core/issues)
+  *  Anrede, Titel: https://github.com/hl7ch/ch-core/issues/34 und https://github.com/hl7ch/ch-core/issues/42
+  *  Patient.maritalStatus (unvollständiges ValueSet für getrennt lebend): https://github.com/hl7ch/ch-core/issues/35
+  *  Entfernen von eCH Religions-ValueSet: https://github.com/hl7ch/ch-core/issues/36
+  *  Kennzeichnung des Verdachts auf Wiedereintritt: https://github.com/hl7ch/ch-core/issues/40
+
+**Participants:**   
+
+Oliver Egger, Emmanuel Eschmann, Marcel Hanselmann, Gabriel Hess, Jürgen Link, François von Kaenel, Walter Wellauer, Michaela Ziegler
+Entschuldigt: Juerg Bleuer, Pero Grgic
+
+***
 
 **Mo 18.05.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
