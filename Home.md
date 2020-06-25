@@ -8,7 +8,8 @@ Agenda:
 * Besprechung weitere [CH-Core Issues](https://github.com/hl7ch/ch-core/issues)
   *  Kennzeichnung der Teilnahme am elektronischen Patientendossier: https://github.com/hl7ch/ch-core/issues/39
   *  Unfallkennzeichen und Unfalldatum: https://github.com/hl7ch/ch-core/issues/41
-* ...
+  *  Typo bei Encounter.class https://github.com/hl7ch/ch-core/issues/58
+  *  Kardinalität SetId & VersionNumber https://github.com/hl7ch/ch-core/issues/57
 
 * Next Telco: Mo 10.08.2020, 4:00 PM - 5:00 PM (Schöne Sommerferien :-) )
 * AOB
