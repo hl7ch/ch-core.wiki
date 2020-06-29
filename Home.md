@@ -10,7 +10,7 @@ Agenda:
   *  Unfallkennzeichen und Unfalldatum: https://github.com/hl7ch/ch-core/issues/41
   *  Typo bei Encounter.class https://github.com/hl7ch/ch-core/issues/58
   *  Kardinalität SetId & VersionNumber https://github.com/hl7ch/ch-core/issues/57
-  *  Emmanuel: Issue mit CH-Core http://fhir.ch/ig/ch-core/StructureDefinition-ch-ext-epr-informationrecipient.html, sollten die nicht auf CH-Core Profile referenzieren
+  *  Emmanuel: Issue mit CH-Core http://fhir.ch/ig/ch-core/StructureDefinition-ch-ext-epr-informationrecipient.html, sollten die nicht auf CH-Core Profile referenzieren, Device auch notwendig?
 
 * Next Telco: Mo 10.08.2020, 4:00 PM - 5:00 PM (Schöne Sommerferien :-) )
 * AOB
