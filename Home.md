@@ -2,24 +2,23 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-**Mo 29.06.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+**Mo 10.08.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
 * Besprechung weitere [CH-Core Issues](https://github.com/hl7ch/ch-core/issues)
-  *  Kennzeichnung der Teilnahme am elektronischen Patientendossier: https://github.com/hl7ch/ch-core/issues/39
-  *  Unfallkennzeichen und Unfalldatum: https://github.com/hl7ch/ch-core/issues/41
-  *  Typo bei Encounter.class https://github.com/hl7ch/ch-core/issues/58
-  *  Kardinalität SetId & VersionNumber https://github.com/hl7ch/ch-core/issues/57
-  *  Emmanuel: Issue mit CH-Core http://fhir.ch/ig/ch-core/StructureDefinition-ch-ext-epr-informationrecipient.html, sollten die nicht auf CH-Core Profile referenzieren, Device auch notwendig?
+  *  Typo bei Encounter.class: https://github.com/hl7ch/ch-core/issues/58
+  *  Kardinalität SetId & VersionNumber: https://github.com/hl7ch/ch-core/issues/57
+  *  InformationRecipient: https://github.com/hl7ch/ch-core/issues/59
+* ...
 
-* Next Telco: Mo 10.08.2020, 4:00 PM - 5:00 PM (Schöne Sommerferien :-) )
+* Next Telco: Mo 31.08.2020, 4:00 PM - 5:00 PM   
 * AOB
 
 Next meetings:
-* Mo 10.08.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 * Mo 31.08.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 * Mo 21.09. - Fr 25.09. Projectathon
 * Mo 12.10.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Mo 02.11.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM -> Ausfallen lassen wegen Connecthaton?
 
 _**Telco Infos:**_  
 _Dial-in number (CH): 044 513 30 38_  
@@ -32,6 +31,23 @@ _[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)_
 
 ## History:
 
+**Mo 29.06.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+
+Agenda:
+* Aufnahme neues Issue zu InformationRecipient: https://github.com/hl7ch/ch-core/issues/59
+* Besprechung [CH-Core Issues](https://github.com/hl7ch/ch-core/issues)
+  *  Kennzeichnung der Teilnahme am elektronischen Patientendossier: https://github.com/hl7ch/ch-core/issues/39
+  *  Unfallkennzeichen und Unfalldatum: https://github.com/hl7ch/ch-core/issues/41
+* Diskussion über Angleichung US Core. In Europa geht die Harmonisierung eher Richtung IPS (International Patient Summary). Die HL7 International Patient Summary Workgroup versucht das IPS mit dem US Core abzugleichen. Daher Empfehlung sich am IPS und somit indirekt am US Core zu orientieren.
+* Nächstes Work Group Meeting (mit parallelem FHIR Connectathon) findet online statt (Wo 37).
+
+**Participants:**   
+
+Juerg Bleuer, Oliver Egger, Emmanuel Eschmann, Pero Grgic, Marcel Hanselmann, Gabriel Hess, Jürgen Link, Fabian Schwarzer, Walter Wellauer, Michaela Ziegler   
+Entschuldigt: François von Kaenel
+
+***
+
 **Mo 08.06.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
@@ -43,7 +59,7 @@ Agenda:
 
 **Participants:**   
 
-Oliver Egger, Emmanuel Eschmann, Marcel Hanselmann, Gabriel Hess, Jürgen Link, François von Kaenel, Walter Wellauer, Michaela Ziegler
+Oliver Egger, Emmanuel Eschmann, Marcel Hanselmann, Gabriel Hess, Jürgen Link, François von Kaenel, Walter Wellauer, Michaela Ziegler   
 Entschuldigt: Juerg Bleuer, Pero Grgic
 
 ***
