@@ -9,6 +9,7 @@ Agenda:
   *  Typo bei Encounter.class: https://github.com/hl7ch/ch-core/issues/58
   *  Kardinalität SetId & VersionNumber: https://github.com/hl7ch/ch-core/issues/57
   *  InformationRecipient: https://github.com/hl7ch/ch-core/issues/59
+  *  Minimumkardinalitäten bei Organization (identifier/name): https://github.com/hl7ch/ch-core/issues/60
 * ...
 
 * Next Telco: Mo 31.08.2020, 4:00 PM - 5:00 PM   
