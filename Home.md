@@ -6,6 +6,7 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 Agenda:
 * Besprechung weitere [CH-Core Issues](https://github.com/hl7ch/ch-core/issues)
+  *  Person eCH11 Validierungsfehler https://github.com/hl7ch/ch-core/issues/61
   *  Typo bei Encounter.class: https://github.com/hl7ch/ch-core/issues/58
   *  Kardinalität SetId & VersionNumber: https://github.com/hl7ch/ch-core/issues/57
   *  InformationRecipient: https://github.com/hl7ch/ch-core/issues/59
