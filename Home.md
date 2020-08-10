@@ -2,25 +2,23 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-**Mo 10.08.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+**Mo 31.08.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
-* Besprechung weitere [CH-Core Issues](https://github.com/hl7ch/ch-core/issues)
-  *  Person eCH11 Validierungsfehler https://github.com/hl7ch/ch-core/issues/61
-  *  PractitionerRole example HPWengerRole has an invalid speciality coding https://github.com/hl7ch/ch-core/issues/63
-  *  Typo bei Encounter.class: https://github.com/hl7ch/ch-core/issues/58
-  *  Kardinalität SetId & VersionNumber: https://github.com/hl7ch/ch-core/issues/57
-  *  InformationRecipient: https://github.com/hl7ch/ch-core/issues/59
-  *  Minimumkardinalitäten bei Organization (identifier/name): https://github.com/hl7ch/ch-core/issues/60
-
-* Next Telco: Mo 31.08.2020, 4:00 PM - 5:00 PM   
+* Besprechung offene [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
+  * CH-Core dependsOn CH-EPR-TERM current: https://github.com/hl7ch/ch-core/issues/65
+  * Extension InformationRecipient: https://github.com/hl7ch/ch-core/issues/59
+  * Kardinalitäten im CH Core Organization Profil zu streng? https://github.com/hl7ch/ch-core/issues/60
+  * IPS (International Patient Summary) Einfluss auf STU2: https://github.com/hl7ch/ch-core/issues/55
+* Projectathon: evtl. spontane Session der Arbeitsgruppe, je nach (Raum-) Situation
+* Next Telco: Mo 12.10.2020, 4:00 PM - 5:00 PM   
 * AOB
 
 Next meetings:
-* Mo 31.08.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 * Mo 21.09. - Fr 25.09. Projectathon
 * Mo 12.10.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 * Mo 02.11.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM -> Ausfallen lassen wegen Connecthaton?
+* Mo 23.11.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 
 _**Telco Infos:**_  
 _Dial-in number (CH): 044 513 30 38_  
@@ -32,6 +30,32 @@ _[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)_
 ***
 
 ## History:
+
+**Mo 10.08.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+
+Agenda:
+* Besprechung weitere [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
+  * Person eCH11 Validierungsfehler: https://github.com/hl7ch/ch-core/issues/61
+     * Slicing (addressLine1, addressLine2, street) war nicht korrekt definiert. Geändert von valueX, was für einen beliebigen Datentyp steht, zu valueCode.
+  * PractitionerRole example HPWengerRole has an invalid speciality coding: https://github.com/hl7ch/ch-core/issues/63
+     * Fehlermeldung bei HPWengerRole: unbekannter Code #1001
+     * Grund: Code für speciality ist nicht mehr im ValueSet enthalten -> Code ist eigentlich noch gültig (MedReg), aber nicht mehr im ValueSet enthalten
+     * ValueSets werden aus Art-Decor exportiert
+     * IG CH Core basiert auf dem IG CH EPR Term, und zwar auf der letzten Version (CI-Build) 
+     * **Anpassung Beispiel**: Gültigen Code verwenden
+     * **Umgang mit Versionierungen/Life Cicle von Codes**: https://github.com/hl7ch/ch-core/issues/65
+  * Typo bei Encounter.class: https://github.com/hl7ch/ch-core/issues/58
+  * Kardinalität SetId & VersionNumber: https://github.com/hl7ch/ch-core/issues/57
+  * InformationRecipient: https://github.com/hl7ch/ch-core/issues/59
+     * Issue noch nicht abgeschlossen
+  * Minimumkardinalitäten bei Organization (identifier/name): https://github.com/hl7ch/ch-core/issues/60
+     * Issue noch nicht abgeschlossen
+
+**Participants:**   
+
+Oliver Egger, Emmanuel Eschmann, Pero Grgic, Marcel Hanselmann, Gabriel Hess, Dmytro Rud, François von Kaenel, Michaela Ziegler   
+
+***
 
 **Mo 29.06.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
