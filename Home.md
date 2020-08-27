@@ -6,10 +6,8 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 Agenda:
 * Besprechung offene [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
-  * CH-Core dependsOn CH-EPR-TERM current: https://github.com/hl7ch/ch-core/issues/65
   * Extension InformationRecipient: https://github.com/hl7ch/ch-core/issues/59
   * Kardinalitäten im CH Core Organization Profil zu streng? https://github.com/hl7ch/ch-core/issues/60
-  * IPS (International Patient Summary) Einfluss auf STU2: https://github.com/hl7ch/ch-core/issues/55
 * Projectathon: evtl. spontane Session der Arbeitsgruppe, je nach (Raum-) Situation
 * Verschiebung Telco auf jeweils Dienstag oder Mittwoch möglich ab Oktober?: Mo 12.10.2020, 4:00 PM - 5:00 PM   
 * AOB
