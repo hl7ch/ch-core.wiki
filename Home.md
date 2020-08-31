@@ -2,21 +2,21 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-**Mo 31.08.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+**Evtl. spontanes Meeting während Projectathon (Info würde per Mail erfolgen)**
+
+**Mi 14.10.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
 * Besprechung offene [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
-  * Extension InformationRecipient: https://github.com/hl7ch/ch-core/issues/59
-  * Kardinalitäten im CH Core Organization Profil zu streng? https://github.com/hl7ch/ch-core/issues/60
-* Projectathon: evtl. spontane Session der Arbeitsgruppe, je nach (Raum-) Situation
-* Verschiebung Telco auf jeweils Dienstag oder Mittwoch möglich ab Oktober?: Mo 12.10.2020, 4:00 PM - 5:00 PM   
+* ...  
+* Next meeting: Mi 04.11.2020 (während Connectathon-Woche)?
 * AOB
 
 Next meetings:
-* Mo 21.09. - Fr 25.09. Projectathon
-* Mo 12.10.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
-* Mo 02.11.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM -> Ausfallen lassen wegen Connecthaton?
-* Mo 23.11.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Mi 04.11.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM -> Ausfallen lassen wegen Connecthaton?
+* Di 24.11.2020 TC Meeting
+* Mi 25.11.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Mi 16.12.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
 
 _**Telco Infos:**_  
 _Dial-in number (CH): 044 513 30 38_  
@@ -28,6 +28,27 @@ _[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)_
 ***
 
 ## History:
+
+**Mo 31.08.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+
+Agenda:
+* Vorstellung Annatina Foppa: seit 3 Jahren bei eHealth Suisse, seit Mai im Team von Juerg und Pero zur Unterstützung der Austauschformate und Semantik
+* Besprechung offene [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
+  * Extension InformationRecipient: https://github.com/hl7ch/ch-core/issues/59
+  * Kardinalitäten im CH Core Organization Profil zu streng? https://github.com/hl7ch/ch-core/issues/60
+* Projectathon:
+   * evtl. spontane Session der Arbeitsgruppe, je nach (Raum-) Situation
+   * wenn Meeting organisiert wird, wird per Mail darüber informiert werden
+* Verschiebung Telco auf jeweils Dienstag oder Mittwoch möglich ab Oktober?
+   * Anfrage wegen Überschneidungen am Montag
+   * Einigung, dass ab Mitte Oktober diese Telcos jeweils am **Mittwoch (4:00 PM - 5:00 PM)** stattfinden werden -> siehe auch **Next Meetings**.
+
+**Participants:**   
+
+Juerg Bleuer, Nikola Cihoric, Oliver Egger, Annatina Foppa, Pero Grgic, Marcel Hanselmann, Gabriel Hess, Jürgen Link, Walter Wellauer, Michaela Ziegler   
+Entschuldigt: Emmanuel Eschmann
+
+***
 
 **Mo 10.08.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
