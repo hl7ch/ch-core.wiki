@@ -8,7 +8,7 @@ Agenda:
 * Welcome and introduction of new participants
    * Sébastien Treyvaud (ELCA)
    * Jan Aeschimann (synedra)
-   * evtl. Martin Birchmeier (imito)
+   * Martin Birchmeier (imito)
 * Discussion of open [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
 * ...  
 * Next meeting: Wed 04.11.2020 (during Connectathon week)?
