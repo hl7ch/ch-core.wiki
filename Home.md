@@ -10,12 +10,11 @@ Agenda:
    * Jan Aeschimann (synedra)
    * Martin Birchmeier (imito)
 * Discussion of open [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
-* ...  
-* Next meeting: Wed 04.11.2020 (during Connectathon week)?
+* Next meeting: Wed 04.11.2020 (during Connectathon week)
 * AOB
 
 Next meetings:
-* Wed 04.11.2020 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM -> Skip because of Connectathon?
+* Wed 04.11.2020 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
 * Tue 24.11.2020 TC Meeting
 * Wed 25.11.2020 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
 * Wed 16.12.2020 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
