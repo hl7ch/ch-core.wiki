@@ -2,21 +2,23 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-**Evtl. spontanes Meeting während Projectathon (Info würde per Mail erfolgen)**
-
-**Mi 14.10.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
+**Wed 14.10.2020 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM**
 
 Agenda:
-* Besprechung offene [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
+* Welcome and introduction of new participants
+   * Sébastien Treyvaud (ELCA)
+   * Jan Aeschimann (synedra)
+   * evtl. Martin Birchmeier (imito)
+* Discussion of open [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
 * ...  
-* Next meeting: Mi 04.11.2020 (während Connectathon-Woche)?
+* Next meeting: Wed 04.11.2020 (during Connectathon week)?
 * AOB
 
 Next meetings:
-* Mi 04.11.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM -> Ausfallen lassen wegen Connecthaton?
-* Di 24.11.2020 TC Meeting
-* Mi 25.11.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
-* Mi 16.12.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM
+* Wed 04.11.2020 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM -> Skip because of Connectathon?
+* Tue 24.11.2020 TC Meeting
+* Wed 25.11.2020 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
+* Wed 16.12.2020 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
 
 _**Telco Infos:**_  
 _Dial-in number (CH): 044 513 30 38_  
