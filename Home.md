@@ -9,6 +9,7 @@ Agenda:
    * Sébastien Treyvaud (ELCA)
    * Jan Aeschimann (synedra)
    * Martin Birchmeier (imito)
+   * Rea Iseli (polypoint)
 * Discussion of open [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
 * Next meeting: Wed 04.11.2020 (during Connectathon week)
 * AOB
