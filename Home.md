@@ -2,23 +2,30 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-**Wed 14.10.2020 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM**
+**Wed 04.11.2020 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM**
 
 Agenda:
-* Welcome and introduction of new participants
-   * Sébastien Treyvaud (ELCA)
-   * Jan Aeschimann (synedra)
-   * Martin Birchmeier (imito)
-   * Rea Iseli (polypoint)
 * Discussion of open [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
-* Next meeting: Wed 04.11.2020 (during Connectathon week)
+   * ...
+* Conclusion of solved [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
+   * [fix resource narrative status if narrative text has been defined](https://github.com/hl7ch/ch-core/issues/70)
+   * [CH-Core dependsOn CH-EPR-TERM current](https://github.com/hl7ch/ch-core/issues/65)
+   * [Extension InformationRecipient](https://github.com/hl7ch/ch-core/issues/59)
+   * [Typo bei Encounter.class](https://github.com/hl7ch/ch-core/issues/58)
+   * [Kardinalität SetId & VersionNumber](https://github.com/hl7ch/ch-core/issues/57)
+   * [Patient: Religion: unvollständiges ValueSet](https://github.com/hl7ch/ch-core/issues/36)
+   * [Patient.maritalStatus (unvollständiges ValueSet für getrennt lebend, Konkubinat und Polygamie)](https://github.com/hl7ch/ch-core/issues/35)
+   * ...
+* ...
+* TC Meeting (Tue 24.11.2020)
+* Next meeting: Wed 25.11.2020
 * AOB
 
 Next meetings:
-* Wed 04.11.2020 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
 * Tue 24.11.2020 TC Meeting
 * Wed 25.11.2020 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
 * Wed 16.12.2020 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
+* Wed 06.01.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
 
 _**Telco Infos:**_  
 _Dial-in number (CH): 044 513 30 38_  
