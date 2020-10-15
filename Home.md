@@ -31,6 +31,37 @@ _[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)_
 
 ## History:
 
+**Wed 14.10.2020 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM**
+
+Agenda:
+
+* Welcome and introduction of new participants
+   * Sébastien Treyvaud (ELCA)
+   * Jan Aeschimann (synedra)
+   * Martin Birchmeier (imito)
+   * Rea Iseli (polypoint)
+* Discussion of open [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
+   * [Add CC license to ch-core implementation guide](https://github.com/hl7ch/ch-core/issues/67)
+   * [CH-Encounter: specify a type for the visit number Fallnummer](https://github.com/hl7ch/ch-core/issues/66)
+   * [CH-Core dependsOn CH-EPR-TERM current](https://github.com/hl7ch/ch-core/issues/65)
+* Conclusion of solved [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
+   * [Kardinalitäten im CH Core Organization Profil zu streng?](https://github.com/hl7ch/ch-core/issues/60)
+* Introduction to [Zulip](https://chat.fhir.org/)
+   * Chat about different FHIR topics
+   * You only have to open an account (free of charge) and then you can find current information about FHIR and ask/answer questions etc.
+   * Stream [#switzerland](https://chat.fhir.org/#narrow/stream/214781-switzerland)
+* How to work on problems or solutions and how to contribute inputs
+   * Generell discussion in google group
+   * Issues of IG's in GitHub
+   * Discussion in telcos
+* Next meeting: Wed 04.11.2020 (during Connectathon week)
+
+**Participants:**   
+Jan Aeschimann, Martin Birchmeier, Juerg Bleuer, Nikola Cihoric, Oliver Egger, Marcel Hanselmann, Rea Iseli, Jürgen Link, Fabian Schwarzer, Sébastien Treyvaud, Michaela Ziegler   
+Entschuldigt: Emmanuel Eschmann
+
+***
+
 **Mo 31.08.2020 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
