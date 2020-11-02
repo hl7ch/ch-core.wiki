@@ -17,15 +17,18 @@ Agenda:
    * [#65: CH-Core dependsOn CH-EPR-TERM current](https://github.com/hl7ch/ch-core/issues/65)
    * [#70: fix resource narrative status if narrative text has been defined](https://github.com/hl7ch/ch-core/issues/70)
    * [#77: ch-core-document: add check that fullUrl exists and is an absolute url](https://github.com/hl7ch/ch-core/issues/77)
-* TC Meeting (Tue 24.11.2020)
-* Next meeting: Wed 25.11.2020
+* [TC Meeting](https://www.hl7.ch/aktuell/veranstaltungen/hl7-tc-meeting-24-11-2020/)
+   * Tue 24.11.2020, 2:00 PM - 5:00 PM
+   * Online with [Google Meet](https://meet.google.com/)
+   * Is anyone interested in doing a **short presentation (15 min) on a topic that is in the context of HL7** (not necessarily FHIR). For example an introduction of a new project or a presentation of the IPS (International Patient Summary).
+* Next Telco: Wed 16.12.2020
 * AOB
 
 Next meetings:
-* Tue 24.11.2020 TC Meeting
-* Wed 25.11.2020 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
+* Tue 24.11.2020 TC Meeting online, 2:00 PM - 5:00 PM
 * Wed 16.12.2020 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
 * Wed 06.01.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
+* Wed 27.01.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
 
 _**Telco Infos:**_  
 _Dial-in number (CH): 044 513 30 38_  
