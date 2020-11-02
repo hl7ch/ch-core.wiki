@@ -20,7 +20,7 @@ Agenda:
 * [TC Meeting](https://www.hl7.ch/aktuell/veranstaltungen/hl7-tc-meeting-24-11-2020/)
    * Tue 24.11.2020, 2:00 PM - 5:00 PM
    * Online with [Google Meet](https://meet.google.com/)
-   * Is anyone interested in doing a **short presentation (15 min) on a topic that is in the context of HL7** (not necessarily FHIR). For example an introduction of a new project or a presentation of the IPS (International Patient Summary).
+   * Is anyone interested in doing a **short presentation (15 min) on a topic that is in the context of HL7** (not necessarily FHIR)? For example an introduction of a new project or a presentation of the IPS (International Patient Summary).
 * Next Telco: Wed 16.12.2020
 * AOB
 
