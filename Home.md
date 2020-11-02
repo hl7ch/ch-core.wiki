@@ -8,7 +8,7 @@ Agenda:
 * Discussion of open [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
    * ...
 * Conclusion of solved [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
-   * [#34: Patient.name, Anrede und Titel («prefix»): fehlende Datenstruktur für Anrede und Titel](https://github.com/hl7ch/ch-core/issues/34)
+   * #34: [Patient.name, Anrede und Titel («prefix»): fehlende Datenstruktur für Anrede und Titel](https://github.com/hl7ch/ch-core/issues/34)
    * [#35: Patient.maritalStatus (unvollständiges ValueSet für getrennt lebend, Konkubinat und Polygamie)](https://github.com/hl7ch/ch-core/issues/35)
    * [fix resource narrative status if narrative text has been defined](https://github.com/hl7ch/ch-core/issues/70)
    * [CH-Core dependsOn CH-EPR-TERM current](https://github.com/hl7ch/ch-core/issues/65)
