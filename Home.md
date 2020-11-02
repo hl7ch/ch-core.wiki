@@ -6,19 +6,17 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 Agenda:
 * Discussion of open [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
-   * ...
 * Conclusion of solved [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
-   * #34: [Patient.name, Anrede und Titel («prefix»): fehlende Datenstruktur für Anrede und Titel](https://github.com/hl7ch/ch-core/issues/34)
+   * [#34: Patient.name, Anrede und Titel («prefix»): fehlende Datenstruktur für Anrede und Titel](https://github.com/hl7ch/ch-core/issues/34)
    * [#35: Patient.maritalStatus (unvollständiges ValueSet für getrennt lebend, Konkubinat und Polygamie)](https://github.com/hl7ch/ch-core/issues/35)
-   * [fix resource narrative status if narrative text has been defined](https://github.com/hl7ch/ch-core/issues/70)
-   * [CH-Core dependsOn CH-EPR-TERM current](https://github.com/hl7ch/ch-core/issues/65)
-   * [Extension InformationRecipient](https://github.com/hl7ch/ch-core/issues/59)
-   * [Typo bei Encounter.class](https://github.com/hl7ch/ch-core/issues/58)
-   * [Kardinalität SetId & VersionNumber](https://github.com/hl7ch/ch-core/issues/57)
-   * [Patient: Religion: unvollständiges ValueSet](https://github.com/hl7ch/ch-core/issues/36)
-   * 
-   * ...
-* ...
+   * [#36: Patient: Religion: unvollständiges ValueSet](https://github.com/hl7ch/ch-core/issues/36)   
+   * [#42: Practitioner.name, Anrede, Titel («prefix»): fehlende Datenstruktur für Anrede und Titel](https://github.com/hl7ch/ch-core/issues/42)
+   * [#57: Kardinalität SetId & VersionNumber](https://github.com/hl7ch/ch-core/issues/57)
+   * [#58: Typo bei Encounter.class](https://github.com/hl7ch/ch-core/issues/58)
+   * [#59: Extension InformationRecipient](https://github.com/hl7ch/ch-core/issues/59)
+   * [#65: CH-Core dependsOn CH-EPR-TERM current](https://github.com/hl7ch/ch-core/issues/65)
+   * [#70: fix resource narrative status if narrative text has been defined](https://github.com/hl7ch/ch-core/issues/70)
+   * [#77: ch-core-document: add check that fullUrl exists and is an absolute url](https://github.com/hl7ch/ch-core/issues/77)
 * TC Meeting (Tue 24.11.2020)
 * Next meeting: Wed 25.11.2020
 * AOB
