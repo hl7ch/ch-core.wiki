@@ -2,10 +2,35 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-**Wed 04.11.2020 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM**
+**Wed 16.12.2020 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM**
 
 Agenda:
 * Discussion of open [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
+   * ...
+* Conclusion of solved [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
+   * ...
+* Next Telco: Wed 06.01.2021
+* AOB
+
+Next meetings:
+* Wed 06.01.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
+* Wed 27.01.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
+* Wed 17.02.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
+
+_**Telco Infos:**_  
+_Dial-in number (CH): 044 513 30 38_  
+_Access code: 816942#_  
+_[International dial-in numbers](https://fccdl.in/i/oliver_egger)_  
+_Online meeting ID: oliver_egger_  
+_[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)_  
+
+***
+
+## History:
+
+**Wed 04.11.2020 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM**
+
+Agenda:
 * Conclusion of solved [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
    * [#34: Patient.name, Anrede und Titel («prefix»): fehlende Datenstruktur für Anrede und Titel](https://github.com/hl7ch/ch-core/issues/34)
    * [#35: Patient.maritalStatus (unvollständiges ValueSet für getrennt lebend, Konkubinat und Polygamie)](https://github.com/hl7ch/ch-core/issues/35)
@@ -20,26 +45,17 @@ Agenda:
 * [TC Meeting](https://www.hl7.ch/aktuell/veranstaltungen/hl7-tc-meeting-24-11-2020/)
    * Tue 24.11.2020, 2:00 PM - 5:00 PM
    * Online with [Google Meet](https://meet.google.com/)
+   * Invitation will follow soon
    * Is anyone interested in doing a **short presentation (15 min) on a topic that is in the context of HL7** (not necessarily FHIR)? For example an introduction of a new project or a presentation of the IPS (International Patient Summary).
+      * Walter: Online Appointment Booking (integrated with FHIR)
+      * For further presentations please contact [Oliver](mailto:oliver.egger@ahdis.ch)
 * Next Telco: Wed 16.12.2020
 * AOB
 
-Next meetings:
-* Tue 24.11.2020 TC Meeting online, 2:00 PM - 5:00 PM
-* Wed 16.12.2020 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
-* Wed 06.01.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
-* Wed 27.01.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
-
-_**Telco Infos:**_  
-_Dial-in number (CH): 044 513 30 38_  
-_Access code: 816942#_  
-_[International dial-in numbers](https://fccdl.in/i/oliver_egger)_  
-_Online meeting ID: oliver_egger_  
-_[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)_  
+**Participants:**   
+Jan Aeschimann, Martin Birchmeier, Juerg Bleuer, Oliver Egger, Emmanuel Eschmann, Annatina Foppa, Pero Grgic, Marcel Hanselmann, Beat Heggli, Gabriel Hess, Rea Iseli, Jürgen Link, Roeland Luykx, Daniel Ratschiller, Sébastien Treyvaud, Walter Wellauer, Michaela Ziegler   
 
 ***
-
-## History:
 
 **Wed 14.10.2020 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM**
 
