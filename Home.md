@@ -51,7 +51,7 @@ Agenda:
 * AOB
    * Discussion on collaboration/exchange between the various committees (HL7 Switzerland, IHE Suisse, eHealth Suisse, IPAG)
       * How does a standardisation process run in an organised way through all the necessary committees (drafts, review, publishing...)?
-      * eHealth Suisse is in the process of building a standardization group for next year, more detailed information will follow.
+      * eHealth Suisse/HL7 Switzerland/IHE Suisse are discussing about a hearing and review process for next year, more detailed information will follow.
    * The next step on the eTOC (Transition of Care) will be to elaborate the specification of the allergys/intolerances.
    * Tentative date for **eMedication testing** is 10-12 of march 2021 (information follows next week)
       * The goal is that the eMedication profiles will become part of annex 4. Starting with the Medication Card document in summer 2021.
