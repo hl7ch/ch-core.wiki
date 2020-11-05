@@ -17,12 +17,10 @@ Next meetings:
 * Wed 27.01.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
 * Wed 17.02.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
 
-_**Telco Infos:**_  
-_Dial-in number (CH): 044 513 30 38_  
-_Access code: 816942#_  
-_[International dial-in numbers](https://fccdl.in/i/oliver_egger)_  
-_Online meeting ID: oliver_egger_  
-_[Join the online meeting](https://join.freeconferencecall.com/oliver_egger)_  
+_**Google Meet:**_   
+_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
+_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
+_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
 
 ***
 
@@ -51,6 +49,11 @@ Agenda:
       * For further presentations please contact [Oliver](mailto:oliver.egger@ahdis.ch)
 * Next Telco: Wed 16.12.2020
 * AOB
+   * Discussion on collaboration/exchange between the various committees (HL7 Switzerland, IHE Suisse, eHealth Suisse, IPAG)
+      * How does a standardisation process run in an organised way through all the necessary committees (drafts, review, publishing...)?
+      * eHealth Suisse is in the process of building a standardisation group for next year, more detailed information will follow.
+   * Tentative date for **eMedication testing** is 10-12 of march 2021 (information follows next week)
+   * We change the telco tool from free conference call to google meet (no zoom license)
 
 **Participants:**   
 Jan Aeschimann, Martin Birchmeier, Juerg Bleuer, Oliver Egger, Emmanuel Eschmann, Annatina Foppa, Pero Grgic, Marcel Hanselmann, Beat Heggli, Gabriel Hess, Rea Iseli, Jürgen Link, Roeland Luykx, Daniel Ratschiller, Sébastien Treyvaud, Walter Wellauer, Michaela Ziegler   
