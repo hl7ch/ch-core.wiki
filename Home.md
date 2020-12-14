@@ -5,10 +5,34 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 **Wed 16.12.2020 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM**
 
 Agenda:
-* Discussion of open [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
-   * ...
 * Conclusion of solved [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
-   * ...
+   * CH-Encounter: specify a type for the visit number Fallnummer [#66](https://github.com/hl7ch/ch-core/issues/66)
+   * Unfallkennzeichen und Unfalldatum: fehlen in CHCoreEncounte[#41](https://github.com/hl7ch/ch-core/issues/41)
+   * Encounter.hospitalization.reAdmission: unvollständiges ValueSet [#40](github.com/hl7ch/ch-core/issues/40)
+   * Patient: Religion: unvollständiges ValueSet [#36](github.com/hl7ch/ch-core/issues/36)
+   * Patient.maritalStatus (unvollständiges ValueSet für getrennt lebend, Konkubinat und Polygamie) [#35](github.com/hl7ch/ch-core/issues/36)
+ Open
+* Discussion of open [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
+* Preparation for STU2 Ballot
+   * [Ballot Regeln](https://www.hl7.ch/default/assets/File/Publikationen/20200130_BallotVerfahrenHL7Schweiz.pdf)
+   * Zeitplan für Ballot?
+
+     24.1.2020	Ankündigung Abstimmungsverfahren
+
+      7.2.2020	Start Abstimmungsverfahren, Publikation CH-Core STU2
+
+     28.2.2020	Ende Abstimmungsverfahren
+
+      6.3.2020	Publikation Zwischenresultat Abstimmungsverfahren an Teilnehmende
+
+     10.3.2020	Allfällige Telco zur Bereinigung von offenen Punkten (-> eMedikation testing)
+
+     13.3.2020	Publikation Resultat Abstimmungsverfahren, Start Wiederspruchsfrist
+
+     20.3.2020	Ende Widerspruchsfrist
+
+     April 2020	Publikation, falls erfolgreich
+
 * Next Telco: Wed 06.01.2021
 * AOB
 
