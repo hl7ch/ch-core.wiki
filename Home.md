@@ -17,21 +17,21 @@ Agenda:
    * [Ballot Regeln](https://www.hl7.ch/default/assets/File/Publikationen/20200130_BallotVerfahrenHL7Schweiz.pdf)
    * Zeitplan für Ballot?
 
-     24.1.2020	Ankündigung Abstimmungsverfahren
+     24.01.2021	 Ankündigung Abstimmungsverfahren
 
-      7.2.2020	Start Abstimmungsverfahren, Publikation CH-Core STU2
+     07.02.2021	 Start Abstimmungsverfahren, Publikation CH-Core STU2
 
-     28.2.2020	Ende Abstimmungsverfahren
+     28.02.2021	 Ende Abstimmungsverfahren
 
-      6.3.2020	Publikation Zwischenresultat Abstimmungsverfahren an Teilnehmende
+     06.03.2021	 Publikation Zwischenresultat Abstimmungsverfahren an Teilnehmende
 
-     10.3.2020	Allfällige Telco zur Bereinigung von offenen Punkten (-> eMedikation testing)
+     10.03.2021	 Allfällige Telco zur Bereinigung von offenen Punkten (-> eMedikation testing)
 
-     13.3.2020	Publikation Resultat Abstimmungsverfahren, Start Wiederspruchsfrist
+     13.03.2021	 Publikation Resultat Abstimmungsverfahren, Start Wiederspruchsfrist
 
-     20.3.2020	Ende Widerspruchsfrist
+     20.03.2021	 Ende Widerspruchsfrist
 
-     April 2020	Publikation, falls erfolgreich
+     April 2021	 Publikation, falls erfolgreich
 
 * Next Telco: Wed 06.01.2021
 * AOB
