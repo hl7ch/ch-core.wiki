@@ -2,44 +2,31 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-**Wed 16.12.2020 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM**
+**Wed, 06.01.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM**
 
 Agenda:
 * Conclusion of solved [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
-   * CH-Encounter: specify a type for the visit number Fallnummer [#66](https://github.com/hl7ch/ch-core/issues/66)
-   * Unfallkennzeichen und Unfalldatum: fehlen in CHCoreEncounte[#41](https://github.com/hl7ch/ch-core/issues/41)
-   * Encounter.hospitalization.reAdmission: unvollständiges ValueSet [#40](github.com/hl7ch/ch-core/issues/40)
-   * Patient: Religion: unvollständiges ValueSet [#36](github.com/hl7ch/ch-core/issues/36)
-   * Patient.maritalStatus (unvollständiges ValueSet für getrennt lebend, Konkubinat und Polygamie) [#35](github.com/hl7ch/ch-core/issues/36)
- Open
+   * ...
 * Discussion of open [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
 * Preparation for STU2 Ballot
    * [Ballot Regeln](https://www.hl7.ch/default/assets/File/Publikationen/20200130_BallotVerfahrenHL7Schweiz.pdf)
-   * Zeitplan für Ballot?
+   * Zeitplan für Ballot
+      * Sun, 24.01.2021: Ankündigung Abstimmungsverfahren
+      * Sun, 07.02.2021: Abstimmungsverfahren, Publikation CH Core STU2
+      * Sun, 07.03.2021: Ende Abstimmungsverfahren
+      * Sat, 13.03.2021: Publikation Zwischenresultat Abstimmungsverfahren an Teilnehmende
+      * Wed, 17.03.2021: Allfällige Telco zur Bereinigung von offenen Punkten
+      * Sat, 20.03.2021: Publikation Resultat Abstimmungsverfahren, Start Widerspruchsfrist
+      * Sat, 27.03.2021: Ende Widerspruchsfrist
+      * April 2021: Publikation, falls erfolgreich
 
-     24.01.2021	 Ankündigung Abstimmungsverfahren
-
-     07.02.2021	 Start Abstimmungsverfahren, Publikation CH-Core STU2
-
-     28.02.2021	 Ende Abstimmungsverfahren
-
-     06.03.2021	 Publikation Zwischenresultat Abstimmungsverfahren an Teilnehmende
-
-     10.03.2021	 Allfällige Telco zur Bereinigung von offenen Punkten (-> eMedikation testing)
-
-     13.03.2021	 Publikation Resultat Abstimmungsverfahren, Start Wiederspruchsfrist
-
-     20.03.2021	 Ende Widerspruchsfrist
-
-     April 2021	 Publikation, falls erfolgreich
-
-* Next Telco: Wed 06.01.2021
+* Next Telco: Wed, 27.01.2021
 * AOB
 
-Next meetings:
-* Wed 06.01.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
-* Wed 27.01.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
-* Wed 17.02.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
+Next events:
+* Wed, 27.01.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
+* Wed, 17.02.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
+* Wed, 10.03.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM (eMedication Testing: 10.-12.03.2021)
 
 _**Google Meet:**_   
 _[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
@@ -49,6 +36,47 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 ***
 
 ## History:
+
+**Wed 16.12.2020 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM**
+
+Agenda:
+* Conclusion of solved [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
+   * CH-Encounter: specify a type for the visit number Fallnummer [#66](https://github.com/hl7ch/ch-core/issues/66)
+      * All is clear, issue is closed.
+   * Unfallkennzeichen und Unfalldatum: fehlen in CHCoreEncounte[#41](https://github.com/hl7ch/ch-core/issues/41)
+      * Request fulfilled, issue is closed.
+      * The representation of the accident number (in which resource and for which use case) was discussed. Has nothing to do with this current issue, can be addressed in a new issue if there is a need.
+   * Encounter.hospitalization.reAdmission: unvollständiges ValueSet [#40](github.com/hl7ch/ch-core/issues/40)
+      * Request fulfilled, issue is closed.
+   * Patient: Religion: unvollständiges ValueSet [#36](github.com/hl7ch/ch-core/issues/36)
+      * All is clear, issue is closed.
+   * Patient.maritalStatus (unvollständiges ValueSet für getrennt lebend, Konkubinat und Polygamie) [#35](github.com/hl7ch/ch-core/issues/36)
+      * The extension has to be added to the patient, then the issue can be closed.
+* Discussion of open [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
+* Preparation for STU2 Ballot
+   * [Ballot Regeln](https://www.hl7.ch/default/assets/File/Publikationen/20200130_BallotVerfahrenHL7Schweiz.pdf)
+   * Zeitplan für Ballot
+
+     24.01.2021	 Ankündigung Abstimmungsverfahren
+
+     07.02.2021	 Start Abstimmungsverfahren, Publikation CH-Core STU2
+
+     ~~28.02.2021~~ 07.03.2021  Ende Abstimmungsverfahren (**um eine Woche verlängert**, da in Skiferienzeit)
+
+     ~~06.03.2021~~ 13.03.2021  Publikation Zwischenresultat Abstimmungsverfahren an Teilnehmende
+
+     ~~10.03.2021~~ 17.03.2021  Allfällige Telco zur Bereinigung von offenen Punkten (~~-> eMedikation testing~~)
+
+     ~~13.03.2021~~ 20.03.2021  Publikation Resultat Abstimmungsverfahren, Start Widerspruchsfrist
+
+     ~~20.03.2021~~ 27.03.2021  Ende Widerspruchsfrist
+
+     April 2021	 Publikation, falls erfolgreich
+
+**Participants:**   
+Martin Birchmeier, Juerg Bleuer, Oliver Egger, Emmanuel Eschmann, Annatina Foppa, Pero Grgic, Marcel Hanselmann, Gabriel Hess, Jürgen Link, Daniel Ratschiller, Fabian Schwarzer, Walter Wellauer, Michaela Ziegler   
+
+***
 
 **Wed 04.11.2020 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM**
 
