@@ -6,8 +6,10 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 Agenda:
 * Conclusion of solved [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
-   * ...
+   * [Patient.maritalStatus (unvollständiges ValueSet für getrennt lebend, Konkubinat und Polygamie) #35](https://github.com/hl7ch/ch-core/issues/35)
+   * [Add CC license to ch-core implementation guide #36](https://github.com/hl7ch/ch-core/issues/67)
 * Discussion of open [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
+   * [Examples for EPR consent](https://github.com/hl7ch/ch-core/issues/39), http://build.fhir.org/ig/hl7ch/ch-core/branches/epr_consent/Consent-PatientHasEpr.html, http://build.fhir.org/ig/hl7ch/ch-core/branches/epr_consent/Consent-EncounterExcludedForEpr.html
 * Preparation for STU2 Ballot
    * [Ballot Regeln](https://www.hl7.ch/default/assets/File/Publikationen/20200130_BallotVerfahrenHL7Schweiz.pdf)
    * Zeitplan für Ballot
