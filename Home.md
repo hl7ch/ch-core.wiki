@@ -2,33 +2,35 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-**Wed, 06.01.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM**
+**Wed, 27.01.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM**
 
 Agenda:
 * Conclusion of solved [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
-   * [Patient.maritalStatus (unvollständiges ValueSet für getrennt lebend, Konkubinat und Polygamie) #35](https://github.com/hl7ch/ch-core/issues/35)
-   * [Add CC license to ch-core implementation guide #36](https://github.com/hl7ch/ch-core/issues/67)
+   * [Examples for EPR consent #39](https://github.com/hl7ch/ch-core/issues/39)
+      * http://build.fhir.org/ig/hl7ch/ch-core/branches/epr_consent/Consent-PatientHasEpr.html
+      * http://build.fhir.org/ig/hl7ch/ch-core/branches/epr_consent/Consent-EncounterExcludedForEpr.html
 * Discussion of open [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
-   * [Examples for EPR consent](https://github.com/hl7ch/ch-core/issues/39), http://build.fhir.org/ig/hl7ch/ch-core/branches/epr_consent/Consent-PatientHasEpr.html, http://build.fhir.org/ig/hl7ch/ch-core/branches/epr_consent/Consent-EncounterExcludedForEpr.html
+   * ...
 * Preparation for STU2 Ballot
-   * [Ballot Regeln](https://www.hl7.ch/default/assets/File/Publikationen/20200130_BallotVerfahrenHL7Schweiz.pdf)
-   * Zeitplan für Ballot
-      * Sun, 24.01.2021: Ankündigung Abstimmungsverfahren
-      * Sun, 07.02.2021: Abstimmungsverfahren, Publikation CH Core STU2
-      * Sun, 07.03.2021: Ende Abstimmungsverfahren
-      * Sat, 13.03.2021: Publikation Zwischenresultat Abstimmungsverfahren an Teilnehmende
-      * Wed, 17.03.2021: Allfällige Telco zur Bereinigung von offenen Punkten
-      * Sat, 20.03.2021: Publikation Resultat Abstimmungsverfahren, Start Widerspruchsfrist
-      * Sat, 27.03.2021: Ende Widerspruchsfrist
-      * April 2021: Publikation, falls erfolgreich
+   * [Ballot Rules](https://www.hl7.ch/default/assets/File/Publikationen/20200130_BallotVerfahrenHL7Schweiz.pdf)
+   * Timetable Ballot
+      * Sun, 31.01.2021: Ankündigung Abstimmungsverfahren
+      * Sun, 14.02.2021: Abstimmungsverfahren, Publikation CH Core STU2
+      * Sun, 14.03.2021: Ende Abstimmungsverfahren
+      * Sat, 20.03.2021: Publikation Zwischenresultat Abstimmungsverfahren an Teilnehmende
+      * Wed, 24.03.2021: Allfällige Telco zur Bereinigung von offenen Punkten
+      * Sat, 27.03.2021: Publikation Resultat Abstimmungsverfahren, Start Widerspruchsfrist
+      * Sat, 03.04.2021: Ende Widerspruchsfrist
+      * End of April 2021: Publikation, falls erfolgreich
 
-* Next Telco: Wed, 27.01.2021
+* Next Telco: Wed, 17.02.2021
 * AOB
 
 Next events:
-* Wed, 27.01.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
 * Wed, 17.02.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
-* Wed, 10.03.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM (eMedication Testing: 10.-12.03.2021)
+* Wed, 10.03.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM ([eMedication Testing](https://www.e-health-suisse.ch/en/technik-semantik/epr-projectathon/epr-projectathon-2021.html): 10.-12.03.2021)
+* Thu, 25.03.2021 [HL7.ch Annual Meeting & Mini-CAT](https://www.hl7.ch/aktuell/veranstaltungen/hl7-mitgliederversammlung-2021/) 
+* Wed, 31.03.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
 
 _**Google Meet:**_   
 _[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
@@ -38,6 +40,40 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 ***
 
 ## History:
+
+**Wed, 06.01.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM**
+
+Agenda:
+* Conclusion of solved [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
+   * [Patient.maritalStatus (unvollständiges ValueSet für getrennt lebend, Konkubinat und Polygamie) #35](https://github.com/hl7ch/ch-core/issues/35)
+   * [Add CC license to ch-core implementation guide #36](https://github.com/hl7ch/ch-core/issues/67)
+* Discussion of open [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
+   * [Examples for EPR consent](https://github.com/hl7ch/ch-core/issues/39)
+      * [Patient has EPR](http://build.fhir.org/ig/hl7ch/ch-core/branches/epr_consent/Consent-PatientHasEpr.html)
+      * [Encounter excluded for EPR](http://build.fhir.org/ig/hl7ch/ch-core/branches/epr_consent/Consent-EncounterExcludedForEpr.html)
+      * Further discussion about other consents (Swiss legal basis: EPDG & HFG (Humanforschungsgesetz))
+* Preparation for STU2 Ballot
+   * [Ballot Rules](https://www.hl7.ch/default/assets/File/Publikationen/20200130_BallotVerfahrenHL7Schweiz.pdf)
+   * Timetable Ballot -> everything will take place **one week later**, because of the hearing of eMedication
+      * Sun, 31.01.2021 ~~24.01.2021~~: Ankündigung Abstimmungsverfahren
+      * Sun, 14.02.2021 ~~07.02.2021~~: Abstimmungsverfahren, Publikation CH Core STU2
+      * Sun, 14.03.2021 ~~07.03.2021~~: Ende Abstimmungsverfahren
+      * Sat, 20.03.2021 ~~13.03.2021~~: Publikation Zwischenresultat Abstimmungsverfahren an Teilnehmende
+      * Wed, 24.03.2021 ~~17.03.2021~~: Allfällige Telco zur Bereinigung von offenen Punkten
+      * Sat, 27.03.2021 ~~20.03.2021~~: Publikation Resultat Abstimmungsverfahren, Start Widerspruchsfrist
+      * Sat, 03.04.2021 ~~27.03.2021~~: Ende Widerspruchsfrist
+      * End of April 2021: Publikation, falls erfolgreich
+* AOB
+   * For the ballot it has to be decided whether everything is reviewed or only the differences to the STU1 ballot.
+   * The HL7 publisher offers as a new feature the comparison with the previous version
+      * See [QA](http://build.fhir.org/ig/hl7ch/ch-core/branches/master/qa.html) -> Previous Version Comparison (e.g. [Comparison with version 1.0.0](http://build.fhir.org/ig/hl7ch/ch-core/branches/master/comparison-v1.0.0/index.html))
+   * A FHIR server is provided for the validation operation (possibly not from the beginning of the ballot)
+   * eMedication: A proposal for the unit definition of HCI is ready and will be reviewed by eHealth Suisse next week
+
+**Participants:**   
+Martin Birchmeier, Oliver Egger, Emmanuel Eschmann, Annatina Foppa, Marcel Hanselmann, Gabriel Hess, Dmytro Rud, Walter Wellauer, Michaela Ziegler   
+
+***
 
 **Wed 16.12.2020 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM**
 
