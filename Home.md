@@ -2,34 +2,33 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-**Wed, 27.01.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM**
+**Wed, 27.01.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 4:30 PM**
 
 Agenda:
-* Conclusion of solved [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
-   * [Examples for EPR consent #39](https://github.com/hl7ch/ch-core/issues/39)
-      * http://build.fhir.org/ig/hl7ch/ch-core/branches/epr_consent/Consent-PatientHasEpr.html
-      * http://build.fhir.org/ig/hl7ch/ch-core/branches/epr_consent/Consent-EncounterExcludedForEpr.html
-* Discussion of open [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
-   * ...
+* [CH Core Issues](https://github.com/hl7ch/ch-core/issues)
+   * Participation EPR [#39](https://github.com/hl7ch/ch-core/issues/39)
+   * EPRDataEnterer: valueReference only to Practitioner (not Person) [#85](https://github.com/hl7ch/ch-core/issues/85)
 * Preparation for STU2 Ballot
    * [Ballot Rules](https://www.hl7.ch/default/assets/File/Publikationen/20200130_BallotVerfahrenHL7Schweiz.pdf)
    * Timetable Ballot
-      * Sun, 31.01.2021: Ankündigung Abstimmungsverfahren
-      * Sun, 14.02.2021: Abstimmungsverfahren, Publikation CH Core STU2
-      * Sun, 14.03.2021: Ende Abstimmungsverfahren
-      * Sat, 20.03.2021: Publikation Zwischenresultat Abstimmungsverfahren an Teilnehmende
+      * Mon, 01.02.2021: Ankündigung Abstimmungsverfahren
+      * Mon, 15.02.2021: Abstimmungsverfahren, Publikation CH Core STU2
+      * Mon, 15.03.2021: Ende Abstimmungsverfahren
+      * Mon, 22.03.2021: Publikation Zwischenresultat Abstimmungsverfahren an Teilnehmende
       * Wed, 24.03.2021: Allfällige Telco zur Bereinigung von offenen Punkten
-      * Sat, 27.03.2021: Publikation Resultat Abstimmungsverfahren, Start Widerspruchsfrist
-      * Sat, 03.04.2021: Ende Widerspruchsfrist
+      * Mon, 29.03.2021: Publikation Resultat Abstimmungsverfahren, Start Widerspruchsfrist
+      * Mon, 05.04.2021: Ende Widerspruchsfrist
       * End of April 2021: Publikation, falls erfolgreich
 
-* Next Telco: Wed, 17.02.2021
+* Next Telco: Wed, 10.02.2021, **3:00 PM - 4:00 PM**
 * AOB
 
 Next events:
+* Wed, 10.02.2021 Telco HL7.ch FHIR Work Group, **3:00 PM - 4:00 PM**
 * Wed, 17.02.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
-* Wed, 10.03.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM ([eMedication Testing](https://www.e-health-suisse.ch/en/technik-semantik/epr-projectathon/epr-projectathon-2021.html): 10.-12.03.2021)
+* 10.-12.03.2021 [eMedication Testing](https://www.e-health-suisse.ch/en/technik-semantik/epr-projectathon/epr-projectathon-2021.html)
 * Thu, 25.03.2021 [HL7.ch Annual Meeting & Mini-CAT](https://www.hl7.ch/aktuell/veranstaltungen/hl7-mitgliederversammlung-2021/) 
+* Wed, 24.03.2021 Allfällige Telco zur Bereinigung von offenen Punkten, 4:00 PM - 5:00 PM
 * Wed, 31.03.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
 
 _**Google Meet:**_   
