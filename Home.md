@@ -2,6 +2,41 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
+**Wed, 10.02.2021 Telco HL7.ch FHIR Work Group, 3:00 PM - 4:00 PM**
+
+Agenda:
+* Introduction Implementation Guide CH VACD
+* Preparation for STU2 Ballot
+   * [Ballot Rules](https://www.hl7.ch/default/assets/File/Publikationen/20200130_BallotVerfahrenHL7Schweiz.pdf)
+   * Timetable Ballot
+      * Mon, 01.02.2021: Ankündigung Abstimmungsverfahren
+      * Mon, 15.02.2021: Abstimmungsverfahren, Publikation CH Core STU2
+      * Mon, 15.03.2021: Ende Abstimmungsverfahren
+      * Mon, 22.03.2021: Publikation Zwischenresultat Abstimmungsverfahren an Teilnehmende
+      * Wed, 24.03.2021: Allfällige Telco zur Bereinigung von offenen Punkten
+      * Mon, 29.03.2021: Publikation Resultat Abstimmungsverfahren, Start Widerspruchsfrist
+      * Mon, 05.04.2021: Ende Widerspruchsfrist
+      * End of April 2021: Publikation, falls erfolgreich
+
+* Next Telco: Wed, 17.02.2021, 4:00 PM - 5:00 PM
+* AOB
+
+Next events:
+* Wed, 17.02.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
+* 10.-12.03.2021 [eMedication Testing](https://www.e-health-suisse.ch/en/technik-semantik/epr-projectathon/epr-projectathon-2021.html)
+* Thu, 25.03.2021 [HL7.ch Annual Meeting & Mini-CAT](https://www.hl7.ch/aktuell/veranstaltungen/hl7-mitgliederversammlung-2021/) 
+* Wed, 24.03.2021 Allfällige Telco zur Bereinigung von offenen Punkten, 4:00 PM - 5:00 PM
+* Wed, 31.03.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
+
+_**Google Meet:**_   
+_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
+_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
+_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+
+***
+
+## History:
+
 **Wed, 27.01.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 4:30 PM**
 
 Agenda:
@@ -19,26 +54,25 @@ Agenda:
       * Mon, 29.03.2021: Publikation Resultat Abstimmungsverfahren, Start Widerspruchsfrist
       * Mon, 05.04.2021: Ende Widerspruchsfrist
       * End of April 2021: Publikation, falls erfolgreich
-
+* 3 parallel seperate Ballots 
+   * CH Core, CH EMED, CH VACD
+   * 3 different Webforms to record and discuss issues
+* [fhir.ch](http://fhir.ch/)
+   * CH VACD has to be linked
+   * Insert structure/subchapter
+   * Add additional information
+      * Governance (HL7 Switzerland, eHealth Suisse, private Organizations)
+      * Status (Ballot) 
+   * How are different IGs handled (document based, database based)?
+* IG Allergy and Intolerance
+   * Name suggestions: **CH Allergy**, CH AI (A=allergy, I=intolerance), CH ALLIT
 * Next Telco: Wed, 10.02.2021, **3:00 PM - 4:00 PM**
-* AOB
 
-Next events:
-* Wed, 10.02.2021 Telco HL7.ch FHIR Work Group, **3:00 PM - 4:00 PM**
-* Wed, 17.02.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
-* 10.-12.03.2021 [eMedication Testing](https://www.e-health-suisse.ch/en/technik-semantik/epr-projectathon/epr-projectathon-2021.html)
-* Thu, 25.03.2021 [HL7.ch Annual Meeting & Mini-CAT](https://www.hl7.ch/aktuell/veranstaltungen/hl7-mitgliederversammlung-2021/) 
-* Wed, 24.03.2021 Allfällige Telco zur Bereinigung von offenen Punkten, 4:00 PM - 5:00 PM
-* Wed, 31.03.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
+**Participants:**   
+Juerg Bleuer, Oliver Egger, Emmanuel Eschmann, Annatina Foppa, Pero Grgic, Marcel Hanselmann, Jürgen Link, Roeland Luykx, Daniel Ratschiller, Sébastien Treyvaud, François von Kaenel, Walter Wellauer, Michaela Ziegler   
 
-_**Google Meet:**_   
-_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
-_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
-_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
 
 ***
-
-## History:
 
 **Wed, 06.01.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM**
 
