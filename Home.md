@@ -22,7 +22,7 @@ Agenda:
 * AOB
 
 Next events:
-* Wed, 24.04.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
+* Wed, 24.03.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM
 * 10.-12.03.2021 [eMedication Testing](https://www.e-health-suisse.ch/en/technik-semantik/epr-projectathon/epr-projectathon-2021.html)
 * Thu, 25.03.2021 [HL7.ch Annual Meeting & Mini-CAT](https://www.hl7.ch/aktuell/veranstaltungen/hl7-mitgliederversammlung-2021/) 
 * Wed, 24.03.2021 Allfällige Telco zur Bereinigung von offenen Punkten, 4:00 PM - 5:00 PM
