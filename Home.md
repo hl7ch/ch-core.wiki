@@ -5,7 +5,7 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 **Wed, 24.03.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM**
 
 Agenda:
-* Update STU2 Ballot
+* 16:00 CH-Core: Discussion of STU2 results and categorizing issues, planning next steps
    * [Ballot Rules](https://www.hl7.ch/default/assets/File/Publikationen/20200130_BallotVerfahrenHL7Schweiz.pdf)
    * Timetable Ballot
       * Mon, 01.02.2021: Ankündigung Abstimmungsverfahren
@@ -16,6 +16,9 @@ Agenda:
       * Mon, 29.03.2021: Publikation Resultat Abstimmungsverfahren, Start Widerspruchsfrist
       * Mon, 05.04.2021: Ende Widerspruchsfrist
       * End of April 2021: Publikation, falls erfolgreich
+* 16:30 CH-Emed: Discussion of informative ballot feedback and next steps
+* 16:45 CH-Vacd: Discussion of informative ballot feedback and next steps
+
 
 * Next Telco: 
 * AOB
