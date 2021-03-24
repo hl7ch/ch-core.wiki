@@ -12,7 +12,8 @@ Agenda:
       * Mon, 15.02.2021: Abstimmungsverfahren, Publikation CH Core STU2
       * Mon, 15.03.2021: Ende Abstimmungsverfahren
       * Mon, 22.03.2021: Publikation Zwischenresultat Abstimmungsverfahren an Teilnehmende
-      * **Wed, 24.03.2021: Allfällige Telco zur Bereinigung von offenen Punkten**
+      * Wed, 24.03.2021: Allfällige Telco zur Bereinigung von offenen Punkten**
+      * ** Wed,  7.4.2021: 14.30 Uhr - 15.30 Uhr weitere Telco zur Bereinigung von offenen Punkten ***
       * Mon, 29.03.2021: Publikation Resultat Abstimmungsverfahren, Start Widerspruchsfrist
       * Mon, 05.04.2021: Ende Widerspruchsfrist
       * End of April 2021: Publikation, falls erfolgreich
