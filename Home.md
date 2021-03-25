@@ -2,30 +2,32 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-**Wed, 24.03.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM**
+**Wed, 07.04.2021 Telco HL7.ch FHIR Work Group, 2:30 PM - 3:30 PM**
 
 Agenda:
-* 16:00 CH-Core: Discussion of STU2 results and categorizing issues, planning next steps
+* CH Core STU 2
+   * Discussion of open issues and closing of resolved issues ([issues](https://github.com/hl7ch/ch-core/issues))
    * [Ballot Rules](https://www.hl7.ch/default/assets/File/Publikationen/20200130_BallotVerfahrenHL7Schweiz.pdf)
    * Timetable Ballot
       * Mon, 01.02.2021: Ankündigung Abstimmungsverfahren
       * Mon, 15.02.2021: Abstimmungsverfahren, Publikation CH Core STU2
       * Mon, 15.03.2021: Ende Abstimmungsverfahren
       * Mon, 22.03.2021: Publikation Zwischenresultat Abstimmungsverfahren an Teilnehmende
-      * Wed, 24.03.2021: Allfällige Telco zur Bereinigung von offenen Punkten**
-      * **Wed,  7.4.2021: 14.30 Uhr - 15.30 Uhr weitere Telco zur Bereinigung von offenen Punkten**
-      * Mon, 29.03.2021: Publikation Resultat Abstimmungsverfahren, Start Widerspruchsfrist
-      * Mon, 05.04.2021: Ende Widerspruchsfrist
-      * End of April 2021: Publikation, falls erfolgreich
-* 16:30 CH-Emed: Discussion of informative ballot feedback and next steps
-* 16:45 CH-Vacd: Discussion of informative ballot feedback and next steps
-
+      * Wed, 24.03.2021: Allfällige Telco zur Bereinigung von offenen Punkten
+      * **Wed, 07.04.2021: 14.30 Uhr - 15.30 Uhr weitere Telco zur Bereinigung von offenen Punkten**
+      * Publikation Resultat Abstimmungsverfahren, Start Widerspruchsfrist
+      * Ende Widerspruchsfrist
+      * Publikation, falls erfolgreich
+* CH EMED
+   * Current status?
+* CH VACD
+   * Current status?
 
 * Next Telco: 
 * AOB
 
 Next events:
-* Thu, 25.03.2021 [HL7.ch Annual Meeting & Mini-CAT](https://www.hl7.ch/aktuell/veranstaltungen/hl7-mitgliederversammlung-2021/) 
+* 
 
 _**Google Meet:**_   
 _[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
@@ -35,6 +37,39 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 ***
 
 ## History:
+
+**Wed, 24.03.2021 Telco HL7.ch FHIR Work Group, 4:00 PM - 5:00 PM**
+
+Agenda:
+* 16:00 CH Core
+   * Discussion of STU2 results and categorizing issues, planning next steps (for details see [Google sheet](https://docs.google.com/spreadsheets/d/15gYbg0SZel6BYu2TkMfB_k88D9_esmFK1edYX1-7Mqs/edit#gid=0))
+   * [Ballot Rules](https://www.hl7.ch/default/assets/File/Publikationen/20200130_BallotVerfahrenHL7Schweiz.pdf)
+   * Timetable Ballot
+      * Mon, 01.02.2021: Ankündigung Abstimmungsverfahren
+      * Mon, 15.02.2021: Abstimmungsverfahren, Publikation CH Core STU2
+      * Mon, 15.03.2021: Ende Abstimmungsverfahren
+      * Mon, 22.03.2021: Publikation Zwischenresultat Abstimmungsverfahren an Teilnehmende
+      * Today: **Wed, 24.03.2021: Allfällige Telco zur Bereinigung von offenen Punkten**
+      * Next Telco: **Wed, 07.04.2021: 14.30 Uhr - 15.30 Uhr weitere Telco zur Bereinigung von offenen Punkten**
+      * Publikation Resultat Abstimmungsverfahren, Start Widerspruchsfrist
+      * Ende Widerspruchsfrist
+      * Publikation, falls erfolgreich
+* 16:30 CH EMED
+   * Discussion of informative ballot feedback and next steps
+   * [Summary](https://github.com/ehealthsuisse/ch-emed/blob/master/informative_ballot_0.2.0)
+* 16:45 CH VACD
+   * Discussion of informative ballot feedback and next steps
+   * [Summary](https://github.com/ehealthsuisse/ch-vacd/blob/master/ballot/informative_ballot_0.1.0.md)
+
+
+* Next Telco: Wed, 07.04.2021: **14.30 Uhr - 15.30 Uhr** weitere Telco zur Bereinigung von offenen Punkten
+
+**Participants:**   
+Juerg Bleuer, Oliver Egger, Emmanuel Eschmann, Pero Grgic, Jürgen Link, Roeland Luykx, Daniel Ratschiller, François von Kaenel, Walter Wellauer, Michaela Ziegler   
+
+
+***
+
 
 **Wed, 10.02.2021 Telco HL7.ch FHIR Work Group, 3:00 PM - 4:00 PM**
 
