@@ -8,6 +8,10 @@ Agenda:
 * CH Core STU 2
    * Discussion of open issues and closing of resolved issues ([issues](https://github.com/hl7ch/ch-core/issues))
    * [Ballot Rules](https://www.hl7.ch/default/assets/File/Publikationen/20200130_BallotVerfahrenHL7Schweiz.pdf)
+   * Issues 90-98 have been integrated into master and have been accepted by submitters, see [CI Build for final result](http://build.fhir.org/ig/hl7ch/ch-core/index.html) 
+   * Issue 99 was decided to define for the next ballot
+   * Issue 100-103 are waiting on acceptance by submitter see [branch](http://build.fhir.org/ig/hl7ch/ch-core/branches/stu2ballot-refcoreprofiles/index.html) and [pr](https://github.com/hl7ch/ch-core/pull/108)
+   * Issue 104: propose to postpone for the next ballot
    * Timetable Ballot
       * Mon, 01.02.2021: Ankündigung Abstimmungsverfahren
       * Mon, 15.02.2021: Abstimmungsverfahren, Publikation CH Core STU2
@@ -15,8 +19,8 @@ Agenda:
       * Mon, 22.03.2021: Publikation Zwischenresultat Abstimmungsverfahren an Teilnehmende
       * Wed, 24.03.2021: Allfällige Telco zur Bereinigung von offenen Punkten
       * **Wed, 07.04.2021: 14.30 Uhr - 15.30 Uhr weitere Telco zur Bereinigung von offenen Punkten**
-      * Publikation Resultat Abstimmungsverfahren, Start Widerspruchsfrist
-      * Ende Widerspruchsfrist
+      * Mo, 12.4.2021:  Publikation Resultat Abstimmungsverfahren, Start Widerspruchsfrist
+      * Mo, 19.4.2021: Ende Widerspruchsfrist
       * Publikation, falls erfolgreich
 * CH EMED
    * Current status?
@@ -24,10 +28,13 @@ Agenda:
    * Current status?
 
 * Next Telco: 
-* AOB
+    21.4 14.00 for CH-Core, CH-Emed, CH-Vacd? 
 
+* AOB
+  * Next Ballot Cycle for HL7, beginning July to End of Projectathon, candidates: ch-emed, ch-vacd, ch-orf, ch-rad-order, ch-lab-order, ch-allergies, ch-epr-mhealth?
+  
 Next events:
-* 
+* Next TC Meeting 22.6 14.00 - 17.00
 
 _**Google Meet:**_   
 _[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
