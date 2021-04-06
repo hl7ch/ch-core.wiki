@@ -22,13 +22,11 @@ Agenda:
       * Mo, 12.4.2021:  Publikation Resultat Abstimmungsverfahren, Start Widerspruchsfrist
       * Mo, 19.4.2021: Ende Widerspruchsfrist
       * Publikation, falls erfolgreich
-* CH EMED
-   * Current status?
-* CH VACD
-   * Current status?
+* CH EMED / CH VACD
+   * If enough time [CH Core references](https://github.com/ehealthsuisse/ch-emed/issues/36]
 
 * Next Telco: 
-    21.4 14.00 for CH-Core, CH-Emed, CH-Vacd? 
+    21.4 14.00 for CH-Core, CH-Emed, CH-Vacd 
 
 * AOB
   * Next Ballot Cycle for HL7, beginning July to End of Projectathon, candidates: ch-emed, ch-vacd, ch-orf, ch-rad-order, ch-lab-order, ch-allergies, ch-epr-mhealth?
