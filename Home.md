@@ -23,7 +23,7 @@ Agenda:
       * Mo, 19.4.2021: Ende Widerspruchsfrist
       * Publikation, falls erfolgreich
 * CH EMED / CH VACD
-   * If enough time [CH Core references](https://github.com/ehealthsuisse/ch-emed/issues/36]
+   * If enough time [CH Core references](https://github.com/ehealthsuisse/ch-emed/issues/36)
 
 * Next Telco: 
     21.4 14.00 for CH-Core, CH-Emed, CH-Vacd 
