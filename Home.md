@@ -17,6 +17,7 @@ Agenda:
      * [ch-allergyintolerance](http://build.fhir.org/ig/hl7ch/ch-allergyintolerance/branches/master/StructureDefinition-ch-allergyintolerance.html)
      * [eToc Allergie](http://build.fhir.org/ig/hl7ch/ch-etoc/branches/main/StructureDefinition-ch-etoc-allergyintolerance.html)
      * alternative: [conformsTo approach with constraint](http://build.fhir.org/ig/ehealthsuisse/ch-epr-mhealth/StructureDefinition-ch-mhd-documentreference-comprehensive.html)
+   * Intensional or extensional Value Sets
 
 * Next Telco: 12.5 14.00 - 15.00
 
