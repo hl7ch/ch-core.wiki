@@ -6,25 +6,23 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 Agenda:
 * CH Core STU 2
-   * [Ballot Rules](https://www.hl7.ch/default/assets/File/Publikationen/20200130_BallotVerfahrenHL7Schweiz.pdf)
-   * Timetable Ballot
-      * Mon, 01.02.2021: Ankündigung Abstimmungsverfahren
-      * Mon, 15.02.2021: Abstimmungsverfahren, Publikation CH Core STU2
-      * Mon, 15.03.2021: Ende Abstimmungsverfahren
-      * Mon, 22.03.2021: Publikation Zwischenresultat Abstimmungsverfahren an Teilnehmende
-      * Wed, 24.03.2021: Allfällige Telco zur Bereinigung von offenen Punkten
-      * Wed, 07.04.2021: 14.30 Uhr - 15.30 Uhr weitere Telco zur Bereinigung von offenen Punkten
-      * Mon, 12.04.2021:  Publikation Resultat Abstimmungsverfahren, Start Widerspruchsfrist
-      * Mon, 19.04.2021: Ende Widerspruchsfrist
-      * Publikation, falls erfolgreich
-* CH EMED / CH VACD
-   * [CH Core references](https://github.com/ehealthsuisse/ch-emed/issues/36)
+   * Widerspruchsfrist abgelaufen, Ballot successful, publication till end of month
+   * new version ch-epr-term 2021-04-stable in [development](http://build.fhir.org/ig/hl7ch/ch-epr-term/index.html)
 
-* Next Telco: 
+* CH EMED / CH VACD
+   * [CH Core EPR references](https://github.com/ehealthsuisse/ch-emed/issues/36)
+     * Composition Resource in EPR exchange formats to patient: CH Core Patient EPR
+     * general references from resources (e.g. MedicationStatement) to patients, practitioners -> only CH-Core ressource or also EPR versions?
+   * CH Allergie, eTOC: AllergyIntolerance: Derive from IPS or not?
+     * [ch-allergyintolerance](http://build.fhir.org/ig/hl7ch/ch-allergyintolerance/branches/master/StructureDefinition-ch-allergyintolerance.html)
+     * [eToc Allergie](http://build.fhir.org/ig/hl7ch/ch-etoc/branches/main/StructureDefinition-ch-etoc-allergyintolerance.html)
+     * alternative: [conformsTo approach with constraint](http://build.fhir.org/ig/ehealthsuisse/ch-epr-mhealth/StructureDefinition-ch-mhd-documentreference-comprehensive.html)
+
+* Next Telco: 12.5 14.00 - 15.00
 
 * AOB
   * Next ballot cycle for HL7, beginning July to end of Projectathon, candidates:    
-    CH EMED, CH VACD, CH ORF, CH RAD-Order, CH LAB-Order, CH Allergies, CH EPR mHealth?
+    CH EMED, CH VACD, CH ORF, CH RAD-Order, CH LAB-Order, CH Allergies, CH EPR mHealth
   
 Next events:
 * [TC Meeting, online](https://www.hl7.ch/aktuell/veranstaltungen/hl7-tc-meeting-22-06-2021/): Tue, 22.06.2021, 14.00 - 17.00
