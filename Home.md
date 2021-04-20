@@ -7,7 +7,7 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 Agenda:
 * CH Core STU 2
    * Widerspruchsfrist abgelaufen, Ballot successful, publication till end of month
-   * new version ch-epr-term 2021-04-stable in [development](http://build.fhir.org/ig/hl7ch/ch-epr-term/index.html)
+   * new version ch-epr-term 202104.0-stable in [development](http://build.fhir.org/ig/hl7ch/ch-epr-term/index.html)
 
 * CH EMED / CH VACD
    * [CH Core EPR references](https://github.com/ehealthsuisse/ch-emed/issues/36)
