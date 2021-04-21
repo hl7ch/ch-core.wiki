@@ -2,6 +2,34 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
+**Wed, 12.05.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM**
+
+Agenda:
+* CH Core STU 2
+   * Guidelines for FHIR Implementation Guides
+   * ...
+
+* CH EMED / CH VACD
+   * ...
+
+* Next Telco: 
+
+* AOB
+  * Next ballot cycle for HL7, beginning July to end of Projectathon, candidates:    
+    CH EMED, CH VACD, CH ORF, CH RAD-Order, CH LAB-Order, CH Allergies, CH EPR mHealth
+  
+Next events:
+* [TC Meeting, online](https://www.hl7.ch/aktuell/veranstaltungen/hl7-tc-meeting-22-06-2021/): Tue, 22.06.2021, 14.00 - 17.00
+
+_**Google Meet:**_   
+_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
+_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
+_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+
+***
+
+## History:
+
 **Wed, 21.04.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM**
 
 Agenda:
@@ -19,23 +47,21 @@ Agenda:
      * alternative: [conformsTo approach with constraint](http://build.fhir.org/ig/ehealthsuisse/ch-epr-mhealth/StructureDefinition-ch-mhd-documentreference-comprehensive.html)
    * Intensional or extensional Value Sets
 
-* Next Telco: 12.5 14.00 - 15.00
+* Next Telco: Wed, 12.05.2021, 2:00 PM - 3:00 PM
 
 * AOB
+  * Decisions about implementation guides taken together should be documented as guidelines
+      * GitHub CH Core -> Wiki
+      * Link on fhir.ch
   * Next ballot cycle for HL7, beginning July to end of Projectathon, candidates:    
     CH EMED, CH VACD, CH ORF, CH RAD-Order, CH LAB-Order, CH Allergies, CH EPR mHealth
-  
-Next events:
-* [TC Meeting, online](https://www.hl7.ch/aktuell/veranstaltungen/hl7-tc-meeting-22-06-2021/): Tue, 22.06.2021, 14.00 - 17.00
 
-_**Google Meet:**_   
-_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
-_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
-_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+**Participants:**   
+Juerg Bleuer, Nikola Cihoric, Oliver Egger, Emmanuel Eschmann, Annatina Foppa, Pero Grgic, Marcel Hanselmann, Jürgen Link, Roeland Luykx, François von Kaenel, Vincent Siegenthaler, Walter Wellauer, Michaela Ziegler   
+
 
 ***
 
-## History:
 
 **Wed, 07.04.2021 Telco HL7.ch FHIR Work Group, 2:30 PM - 3:30 PM**
 
