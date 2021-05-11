@@ -5,14 +5,17 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 **Wed, 12.05.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM**
 
 Agenda:
-* CH Core STU 2
-   * Guidelines for FHIR Implementation Guides
+* CH Core STU3 roadmap
+   * Issues #110, #111, #112
    * ...
 
-* CH EMED / CH VACD
+* CH EMED
    * ...
 
-* Next Telco: 
+* CH VACD
+   * ...
+
+* Next Telco 
 
 * AOB
   * Next ballot cycle for HL7, beginning July to end of Projectathon, candidates:    
