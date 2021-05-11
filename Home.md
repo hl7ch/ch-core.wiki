@@ -19,7 +19,7 @@ Agenda:
 
 * AOB
   * Next ballot cycle for HL7, beginning July to end of Projectathon, candidates:    
-    CH EMED, CH VACD, CH ORF, CH RAD-Order, CH LAB-Order, CH Allergies, CH EPR mHealth
+    CH EMED, CH VACD, CH ORF, CH RAD-Order, CH LAB-Order, CH eTOC, CH AllergyIntolerance, CH EPR mHealth
   
 Next events:
 * [TC Meeting, online](https://www.hl7.ch/aktuell/veranstaltungen/hl7-tc-meeting-22-06-2021/): Tue, 22.06.2021, 14.00 - 17.00
