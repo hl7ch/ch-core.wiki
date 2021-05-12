@@ -962,7 +962,7 @@ Dmytro Rud, Marco Descher, Emmanuel Eschmann, Linus Betschart, Marco Hollenstein
 
 ***
 
-21.01.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM, Meeting notes
+**21.01.2019 Telco HL7.ch Arbeitsgruppe FHIR, 4:00 PM - 5:00 PM**
 
 Agenda:
 - Housekeeping (Notes of last meeting)
@@ -985,9 +985,46 @@ Participants: Tim Dorner, Emmanuel Eschmann, Marco Descher, Roeland Luykx, Olive
 
 ***
 
-03.12.2018 Telco Arbeitsgruppe FHIR CH Core Kickoff [Meeting notes](https://github.com/hl7ch/ch-core/wiki/3.12.2018-Telco-Arbeitsgruppe-FHIR---CH-Core-Kickoff)
+**03.12.2018 Telco Arbeitsgruppe FHIR CH Core Kickoff**
+
+Meeting notes (OE)
+
+- Presentation of fhir.ch
+- FHIR CH Core Implementation Guide setup
+    -  CI Build of Implementation Guide
+    -  Documentation, Development Setup, local build
+- CH Core Patient 
+    Fragen: 
+    - Braucht es 3.3.4  religionData für den Schweizer Patient?
+        ja: innerhalb des Spitals zum Beispiel für Seelsorgers
+        ja: Pallativcare
+    - Frau Brönnimann als Beispiel? Francois schickt Beispiel
+
+    Fragen: Versicherungsdaten wo werden die abgelegt? Marco: Wären die nicht in der Coverage? und Claim? http://hl7.org/fhir/financial-module.htm
+
+    Roeland: nach CH Core Patient auch CH Core Practitioner abiilden 
+    
+    Agenda im Kontext von CH Core Practitioner auch Relation zu Organsitionen anschauen, auch zusammen mit PractitionerRole
+
+    Als weiteren Anwendungsfall sollten wir auch abbilden: Hospitalisationsfall und ambulanter Fall.
+    - Hyoptheses beides als Encounter (rekursive)
+    - Bzw. eine priorisierte Liste erstellen, welche Anwendungsfälle wir in einer 1. Phase abbilden wollen.
+    - EpisodeOfCare -> medizinisher Fall
+    - Fall im Spital stationär solange wie er dauert
+        
+    Weiterer Anwendungsfall:   
+    - Nach dem CH Patient einen CH Profil Versicherten definieren und dort drin käme dann die Coverage/Patient plus weiteres ist.
+    - Marcel Hanselmann: eCH hat Fachgruppe Administratives  
+
+    Marco: Fokus Interoperabilität 
+
+    Emmanuel: Etappen definieren für die nächsten Ressourcen, Liste füllen aus den Anwendungszenarien, klar priorisieren 1. Etappe, 2. Etappe
+
+Participants: Roeland Luykx, Juerg Bleuer, Marco Descher, Andy Phan, Peter Bloch, Marcel Hanselmann, Thomas Huster, Emmanuel Eschmann, Walter Wellauer, Cyrill Zadra, Gabriel Tanguay, François von Kaenel, Oliver Egger
 
 ***
 
-06.11.2018 Kickoff FHIR Core development through HL7 Switzerland TC meeting [slides](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20181106_HL7ch_TCMeeting.pdf) 
+**06.11.2018 Kickoff FHIR Core development through HL7 Switzerland TC meeting**
+
+[slides](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20181106_HL7ch_TCMeeting.pdf) 
 
