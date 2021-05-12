@@ -2,12 +2,13 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-**Wed, 12.05.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM**
+**Wed, 02.06.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM**
 
 Agenda:
 * CH Core STU3 roadmap
-   * Issues #110, #111, #112
-   * ...
+   * Issues
+   * Original representation (embedded PDF)
+   * Coverage
 
 * CH EMED
    * ...
@@ -15,14 +16,18 @@ Agenda:
 * CH VACD
    * ...
 
-* Next Telco 
+* Next Telco: 
 
 * AOB
   * Next ballot cycle for HL7, beginning July to end of Projectathon, candidates:    
     CH EMED, CH VACD, CH ORF, CH RAD-Order, CH LAB-Order, CH eTOC, CH AllergyIntolerance, CH EPR mHealth
+      * Presentation of the IG's at the TC Meeting
   
 Next events:
 * [TC Meeting, online](https://www.hl7.ch/aktuell/veranstaltungen/hl7-tc-meeting-22-06-2021/): Tue, 22.06.2021, 14.00 - 17.00
+   * Registration [here](https://forms.gle/p21Tko4JmoHCgrPs5)
+   * See also on Zulip [#switzerland](https://chat.fhir.org/#narrow/stream/214781-switzerland/topic/TC.20Meeting.2022.2E.20Juni.2C.20von.2014.3A00.20bis.2017.3A00.20Uhr)
+
 
 _**Google Meet:**_   
 _[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
@@ -32,6 +37,32 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 ***
 
 ## History:
+
+**Wed, 12.05.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM**
+
+Agenda:
+* CH Core STU3 roadmap
+   * Issues [#110](https://github.com/hl7ch/ch-core/issues/110), [#111](https://github.com/hl7ch/ch-core/issues/111), [#112](https://github.com/hl7ch/ch-core/issues/112)
+   * Original representation (embedded PDF) wird bei der nächsten Telco besprochen
+   * Coverage wird durch Walter und Juerg bearbeitet, bei Inputs bitte an sie wenden
+
+* CH EMED
+   * Issues vom informativen Ballot werden aufgearbeitet
+
+* CH VACD
+   * Issues vom informativen Ballot werden aufgearbeitet
+   * Sollte Mitte/Ende Mai bereinigt sein
+
+* AOB
+   * Next ballot cycle for HL7, beginning July to end of Projectathon, candidates:    
+     CH EMED, CH VACD, CH ORF, CH RAD-Order, CH LAB-Order, CH eTOC, CH AllergyIntolerance, CH EPR mHealth
+   * Am TC Meeting werden diese IG's vorgestellt
+
+**Participants:**   
+Nikola Cihoric, Oliver Egger, Pero Grgic, Marcel Hanselmann, Gabriel Hess, Patrick Jolo, Jürgen Link, Roeland Luykx, Michaela Ziegler   
+
+
+***
 
 **Wed, 21.04.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM**
 
