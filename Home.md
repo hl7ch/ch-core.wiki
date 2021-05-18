@@ -11,6 +11,7 @@ Agenda:
    * Coverage
 
 * CH EMED
+   * Present PADV for changing the strucutred dosage, according to [Issue 33 from ballot](https://github.com/ehealthsuisse/ch-emed/issues/33)
    * ...
 
 * CH VACD
