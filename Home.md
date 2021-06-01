@@ -6,18 +6,18 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 Agenda:
 * CH Core STU3 roadmap
-   * Issues
-   * Original representation (embedded PDF)
-   * Coverage
+   * [Issues](https://github.com/hl7ch/ch-core/issues)
+   * [Coverage](https://github.com/hl7ch/ch-core/issues/116)
 
 * CH EMED
    * Present PADV for changing the strucutred dosage, according to [Issue 33 from ballot](https://github.com/ehealthsuisse/ch-emed/issues/33)
-   * ...
+   * Original representation (embedded PDF)
 
 * CH VACD
-   * ...
+   * open
 
 * Next Telco: 
+   * 14.7, 14.00 - 15.00 Uhr (22.6 HL7 TC see below)
 
 * AOB
   * Next ballot cycle for HL7, beginning July to end of Projectathon, candidates:    
