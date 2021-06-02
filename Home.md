@@ -14,7 +14,8 @@ Agenda:
    * Original representation (embedded PDF)
 
 * CH VACD
-   * open
+   * Ballot issues are done.
+   * CodeSystem/ValueSet translation is in queue @eHealth-Suisse
 
 * Next Telco: 
    * 14.7, 14.00 - 15.00 Uhr (22.6 HL7 TC see below)
