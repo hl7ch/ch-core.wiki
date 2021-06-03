@@ -2,31 +2,28 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-**Wed, 02.06.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM**
+### Wed, 14.07.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
 Agenda:
 * CH Core STU3 roadmap
    * [Issues](https://github.com/hl7ch/ch-core/issues)
-   * [Coverage](https://github.com/hl7ch/ch-core/issues/116)
+   * ...
 
 * CH EMED
-   * Present PADV for changing the strucutred dosage, according to [Issue 33 from ballot](https://github.com/ehealthsuisse/ch-emed/issues/33)
-   * Original representation (embedded PDF)
+   * ...
 
 * CH VACD
-   * Ballot issues are done.
-   * CodeSystem/ValueSet translation is in queue @eHealth-Suisse
+   * ...
 
 * Next Telco: 
-   * 14.7, 14.00 - 15.00 Uhr (22.6 HL7 TC see below)
+   * Wed, xx.xx.2021, 2:00 PM - 3:00 PM
 
 * AOB
   * Next ballot cycle for HL7, beginning July to end of Projectathon, candidates:    
     CH EMED, CH VACD, CH ORF, CH RAD-Order, CH LAB-Order, CH eTOC, CH AllergyIntolerance, CH EPR mHealth
-      * Presentation of the IG's at the TC Meeting
   
 Next events:
-* [TC Meeting, online](https://www.hl7.ch/aktuell/veranstaltungen/hl7-tc-meeting-22-06-2021/): Tue, 22.06.2021, 14.00 - 17.00
+* [TC Meeting, online](https://www.hl7.ch/aktuell/veranstaltungen/hl7-tc-meeting-22-06-2021/): Tue, 22.06.2021, 2:00 PM - 5:00 PM
    * Registration [here](https://forms.gle/p21Tko4JmoHCgrPs5)
    * See also on Zulip [#switzerland](https://chat.fhir.org/#narrow/stream/214781-switzerland/topic/TC.20Meeting.2022.2E.20Juni.2C.20von.2014.3A00.20bis.2017.3A00.20Uhr)
 
@@ -40,7 +37,35 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 
 ## History:
 
-**Wed, 12.05.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM**
+### Wed, 02.06.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
+
+Agenda:
+* CH Core STU3 roadmap
+   * [Issues](https://github.com/hl7ch/ch-core/issues)
+   * [Coverage.subscriberId](https://github.com/hl7ch/ch-core/issues/104): closed
+   * [Coverage](https://github.com/hl7ch/ch-core/issues/116)
+
+* CH EMED
+   * Present PADV for changing the structured dosage, according to [Issue 33 from ballot](https://github.com/ehealthsuisse/ch-emed/issues/33)
+   * Original representation (embedded PDF)
+
+* CH VACD
+   * Ballot issues are done
+   * CodeSystem/ValueSet translation is in queue @eHealth Suisse
+
+* Next Telco: 
+   * 14.07.2021, 2:00 PM - 3:00 PM
+
+* AOB
+   * Input Best Practice: Own profiles in an implementation guide should only be created if something additional is defined compared to the derived profile (differential).
+   * New profiles are currently being defined or extended (e.g. in the CH ORF), which have a general scope and would fit into the CH Core. As these profiles are to go through the upcoming ballot round and the CH Core is not balloted there, they currently remain in the derived IGs. At the next CH Core ballot, these profiles can be moved if appropriate. 
+
+**Participants:**   
+Juerg Bleuer, Oliver Egger, Emmanuel Eschmann, Pero Grgic, Marcel Hanselmann, Gabriel Hess, Patrick Jolo, Roeland Luykx, Daniel Ratschiller, Walter Wellauer, Michaela Ziegler 
+
+***
+
+### Wed, 12.05.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
 Agenda:
 * CH Core STU3 roadmap
