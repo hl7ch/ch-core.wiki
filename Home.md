@@ -5,10 +5,9 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 ### Wed, 14.07.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
 Agenda:
-* Registration for ballot
+* [Registration for ballot](https://docs.google.com/forms/d/e/1FAIpQLSc9oO2YgBXWpMyS-h6cY32iEiUHW36Vj9nc0Dom64wQwBdWdQ/viewform) till July 31st
 * CH Core STU3 roadmap
    * [Issues](https://github.com/hl7ch/ch-core/issues)
-
 * CH EMED
 * CH VACD
 
