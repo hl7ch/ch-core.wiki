@@ -6,23 +6,22 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 Agenda:
 * [Registration for ballot](https://docs.google.com/forms/d/e/1FAIpQLSc9oO2YgBXWpMyS-h6cY32iEiUHW36Vj9nc0Dom64wQwBdWdQ/viewform) till July 31st
+  Next ballot cycle for HL7, beginning July to end of Projectathon, candidates:    
+    CH EMED, CH VACD, CH ORF, CH RAD-Order, CH LAB-Order, CH eTOC, CH AllergyIntolerance, CH EPR mHealth
+ 
 * CH Core STU3 roadmap
    * [Issues](https://github.com/hl7ch/ch-core/issues)
 * CH EMED
 * CH VACD
 
-* Next Telco: 
+* Next Telcos: 
    * Wed,  1.9.2021, 2:00 PM - 3:00 PM
    * Wed, 15.9.2021, 2:00 PM - 3:00 PM
 
 * AOB
-  * Next ballot cycle for HL7, beginning July to end of Projectathon, candidates:    
-    CH EMED, CH VACD, CH ORF, CH RAD-Order, CH LAB-Order, CH eTOC, CH AllergyIntolerance, CH EPR mHealth
   
 Next events:
-* [TC Meeting, online](https://www.hl7.ch/aktuell/veranstaltungen/hl7-tc-meeting-22-06-2021/): Tue, 22.06.2021, 2:00 PM - 5:00 PM
-   * Registration [here](https://forms.gle/p21Tko4JmoHCgrPs5)
-   * See also on Zulip [#switzerland](https://chat.fhir.org/#narrow/stream/214781-switzerland/topic/TC.20Meeting.2022.2E.20Juni.2C.20von.2014.3A00.20bis.2017.3A00.20Uhr)
+* TC Meeting: Tue, 23.11.2021, 2:00 PM - 5:00 PM
 
 
 _**Google Meet:**_   
