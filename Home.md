@@ -2,26 +2,20 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-### Wed, 14.07.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
+### Wed, 01.09.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
 Agenda:
-* [Registration for ballot](https://docs.google.com/forms/d/e/1FAIpQLSc9oO2YgBXWpMyS-h6cY32iEiUHW36Vj9nc0Dom64wQwBdWdQ/viewform) till July 31st
-  Next ballot cycle for HL7, beginning July to end of Projectathon, candidates:    
-    CH EMED, CH VACD, CH ORF, CH RAD-Order, CH LAB-Order, CH eTOC, CH AllergyIntolerance, CH EPR mHealth
- 
-* CH Core STU3 roadmap
-   * [Issues](https://github.com/hl7ch/ch-core/issues)
-* CH EMED
-* CH VACD
+
+* ...
 
 * Next Telcos: 
-   * Wed,  1.9.2021, 2:00 PM - 3:00 PM
-   * Wed, 15.9.2021, 2:00 PM - 3:00 PM
+   * Wed, 15.09.2021, 2:00 PM - 3:00 PM
 
 * AOB
   
 Next events:
-* TC Meeting: Tue, 23.11.2021, 2:00 PM - 5:00 PM
+* [EPD Projectathon](https://www.e-health-suisse.ch/technik-semantik/epd-projectathon/epd-projectathon-2021.html): 20.-24.09.2021
+* [HL7.ch TC Meeting](https://www.hl7.ch/aktuell/veranstaltungen/hl7-tc-meeting-23-11-2021/): Tue, 23.11.2021, 2:00 PM - 5:00 PM
 
 
 _**Google Meet:**_   
@@ -32,6 +26,27 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 ***
 
 ## History:
+
+### Wed, 14.07.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
+
+* [Registration for ballot](https://docs.google.com/forms/d/e/1FAIpQLSc9oO2YgBXWpMyS-h6cY32iEiUHW36Vj9nc0Dom64wQwBdWdQ/viewform) till July 31st
+  Next ballot cycle for HL7, beginning July to end of Projectathon, candidates:    
+    CH EMED, CH VACD, CH ORF, CH RAD-Order, CH LAB-Order, CH eTOC, CH AllergyIntolerance, CH EPR mHealth
+
+* CH Core STU3 roadmap
+   * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
+
+* CH EMED
+   * eMedication in the EPD: [Results of the hearing on the on the architecture concept](https://www.e-health-suisse.ch/fileadmin/user_upload/Dokumente/D/anhoerungsbericht-emedikation-architektur.pdf)
+
+* AOB
+   * IHE services adapts the Validator to the recently published IGs.
+   * The FHIR DevDays in November will not take place. The next DevDays will take place next June in America. From next year onwards, there will be one hybrid event per year, alternating between America and Europe.
+
+**Participants:**   
+Oliver Egger, Annatina Foppa, Pero Grgic, Marcel Hanselmann, Daniel Ratschiller, François von Kaenel, Walter Wellauer, Michaela Ziegler 
+
+***
 
 ### Wed, 02.06.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
