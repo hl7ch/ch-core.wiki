@@ -6,7 +6,11 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 Agenda:
 
-* ...
+* Ballot
+   * Please vote till September 24th, you should have received an e-mail, if not contact us.
+
+* CH Core STU3 roadmap
+   * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
 
 * Next Telcos: 
    * Wed, 15.09.2021, 2:00 PM - 3:00 PM
