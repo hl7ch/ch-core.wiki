@@ -9,6 +9,9 @@ Agenda:
 * Ballot
    * Please vote till September 24th, you should have received an e-mail, if not contact us.
 
+* Projectathon
+   * Tests for the exchange formats have been defined, see [Tests List (you can filter by Integration Profile)](https://ehealthsuisse.ihe-europe.net/gazelle/testing/testsDefinition/testsList.seam?testType=2&testStatus=1)
+
 * CH Core STU3 roadmap
    * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
 
