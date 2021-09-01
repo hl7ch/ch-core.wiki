@@ -2,25 +2,25 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-### Wed, 01.09.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
+### Wed, 15.09.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
-Agenda:
+**Agenda:**
 
 * Ballot
    * Please vote till September 24th, you should have received an e-mail, if not contact us.
 
-* Projectathon
-   * Tests for the exchange formats have been defined, see [Tests List (you can filter by Integration Profile)](https://ehealthsuisse.ihe-europe.net/gazelle/testing/testsDefinition/testsList.seam?testType=2&testStatus=1)
+* Projectathon   
+   * ...
 
-* CH Core STU3 roadmap
+* CH Core STU3 Roadmap
    * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
 
 * Next Telcos: 
-   * Wed, 15.09.2021, 2:00 PM - 3:00 PM
+   * Wed, xx.xx.2021, 2:00 PM - 3:00 PM
 
 * AOB
   
-Next events:
+**Next events:**
 * [EPD Projectathon](https://www.e-health-suisse.ch/technik-semantik/epd-projectathon/epd-projectathon-2021.html): 20.-24.09.2021
 * [HL7.ch TC Meeting](https://www.hl7.ch/aktuell/veranstaltungen/hl7-tc-meeting-23-11-2021/): Tue, 23.11.2021, 2:00 PM - 5:00 PM
 
@@ -33,6 +33,30 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 ***
 
 ## History:
+
+
+### Wed, 01.09.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 2:30 PM
+
+* Ballot
+   * Please vote till September 24th, you should have received an e-mail, if not contact us.
+   * Even if you have not registered for the ballot, you can give feedback via the 'propose a change'-link in the footer of the IG.
+
+* Projectathon
+   * Tests for the exchange formats have been defined, see [Tests List (you can filter by Integration Profile)](https://ehealthsuisse.ihe-europe.net/gazelle/testing/testsDefinition/testsList.seam?testType=2&testStatus=1)
+
+* CH Core STU3 roadmap
+   * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
+
+* AOB
+   * Discussion about Consent resource (Consent.provision.actor.reference)
+
+* Next Telcos: 
+   * Wed, 15.09.2021, 2:00 PM - 3:00 PM (already in two, instead of three weeks, because of the projectathon)
+
+**Participants:**   
+Oliver Egger, Emmanuel Eschmann, Gabriel Hess, Patrick Jolo, Roeland Luykx, Daniel Ratschiller, Dmytro Rud, Michaela Ziegler 
+
+***
 
 ### Wed, 14.07.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
