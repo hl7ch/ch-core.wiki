@@ -49,6 +49,7 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 
 * AOB
    * Discussion about Consent resource (Consent.provision.actor.reference)
+      * See also submitted [change request](https://chat.fhir.org/#narrow/stream/179166-implementers/topic/Actor.20reference.20in.20Consent/near/251881412)
 
 * Next Telcos: 
    * Wed, 15.09.2021, 2:00 PM - 3:00 PM (already in two, instead of three weeks, because of the projectathon)
