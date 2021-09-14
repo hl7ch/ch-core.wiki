@@ -2,15 +2,12 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-### Wed, 15.09.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
+### Wed, 29.09.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
 * Ballot
-   * Please vote till September 24th, you should have received an e-mail, if not contact us.
-
-* Projectathon   
-   * ...
+   * Overview Results
 
 * CH Core STU3 Roadmap
    * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
@@ -34,6 +31,7 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 
 ## History:
 
+### Wed, 15.09.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 2:30 PM, canceled
 
 ### Wed, 01.09.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 2:30 PM
 
