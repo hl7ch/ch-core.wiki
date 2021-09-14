@@ -7,13 +7,13 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 **Agenda:**
 
 * Ballot
-   * Overview Results
+   * Coarse Overview (de
 
 * CH Core STU3 Roadmap
    * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
 
 * Next Telcos: 
-   * Wed, xx.xx.2021, 2:00 PM - 3:00 PM
+   * Wed, 20.10.2021, 2:00 PM - 3:00 PM
 
 * AOB
   
