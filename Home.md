@@ -7,7 +7,7 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 **Agenda:**
 
 * Ballot
-   * Coarse Overview (de
+   * Coarse Overview (first resultats will be published October 15th)
 
 * CH Core STU3 Roadmap
    * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
@@ -18,7 +18,6 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 * AOB
   
 **Next events:**
-* [EPD Projectathon](https://www.e-health-suisse.ch/technik-semantik/epd-projectathon/epd-projectathon-2021.html): 20.-24.09.2021
 * [HL7.ch TC Meeting](https://www.hl7.ch/aktuell/veranstaltungen/hl7-tc-meeting-23-11-2021/): Tue, 23.11.2021, 2:00 PM - 5:00 PM
 
 
