@@ -2,18 +2,25 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-### Wed, 29.09.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
+### Wed, 20.10.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
 * Ballot
-   * Coarse Overview (first resultats will be published October 15th)
+   * Presentation of a summary of the results for each IG
 
 * CH Core STU3 Roadmap
    * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
 
-* Next Telcos: 
-   * Wed, 20.10.2021, 2:00 PM - 3:00 PM
+* Ongoing discussions
+   * From which maturity level are other profiles (e.g. CH EMED) transferred to the CH Core?
+   * Discuss/define meaning of the flag [mustSupport](https://www.hl7.org/fhir/profiling.html#mustsupport)
+      * See also the [CH Core Issue](https://github.com/hl7ch/ch-core/issues/99)
+      * Possibly national common consensus and then more specific meaning in the derived IG's
+      * Best practice: Describe meaning in each IG
+
+* Next Telcos
+   * Based on the ballot results presented, it will be discussed at which intervals the telcos will be carried out
 
 * AOB
   
@@ -30,7 +37,35 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 
 ## History:
 
+### Wed, 29.09.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
+
+* Ballot
+   * Coarse Overview (first results will be published October 15th)
+      * Next telco: The results will be presented briefly (as a summary, no resolutions necessary until then)
+   * Request for the next Ballot: Extend voting period by one week after Projectathon
+
+* CH Core STU3 Roadmap
+   * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
+
+* Ongoing discussions
+   * From which maturity level are other profiles (e.g. CH EMED) transferred to the CH Core?
+   * Discuss/define meaning of the flag [mustSupport](https://www.hl7.org/fhir/profiling.html#mustsupport)
+      * See also the [CH Core Issue](https://github.com/hl7ch/ch-core/issues/99)
+      * Possibly national common consensus and then more specific meaning in the derived IG's
+      * Best practice: Describe meaning in each IG
+
+* Next Telcos: 
+   * Wed, 20.10.2021, 2:00 PM - 3:00 PM
+   * Based on the ballot results presented, the next time it will be discussed at which intervals the telcos will be carried out.
+
+**Participants:**   
+Oliver Egger, Emmanuel Eschmann, Annatina Foppa, Pero Grgic, Marcel Hanselmann, Beat Heggli, Roeland Luykx, Walter Wellauer, Michaela Ziegler 
+
+***
+
 ### Wed, 15.09.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 2:30 PM, canceled
+
+***
 
 ### Wed, 01.09.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 2:30 PM
 
