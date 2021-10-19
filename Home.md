@@ -10,8 +10,8 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
    * Presentation of a summary of the results for each IG
       * STU Ballot: CH ORF, Pero Grgic
       * STU Ballot: CH LAB Order, Pero Grgic
-      * STU Ballot: CH RAD Order, Pero Grgic
-      * STU Ballot: CH eTOC, Patrick Jolo
+      * STU Ballot: CH RAD Order, Juerg Bleuer
+      * STU Ballot: CH eTOC, Juerg Bleuer
       * STU Ballot: CH AllergyIntolerance, Pero Grgic
       * STU Ballot: CH EMED, Patrick Jolo
       * STU Ballot: CH VACD, Roeland Luykx
