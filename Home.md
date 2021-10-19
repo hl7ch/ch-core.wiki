@@ -12,9 +12,9 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
       * STU Ballot: CH LAB Order, Pero Grgic
       * STU Ballot: CH RAD Order, Pero Grgic
       * STU Ballot: CH eTOC, Patrick Jolo
-      * STU Ballot: CH AllergyIntolerance, Annatina Foppa
+      * STU Ballot: CH AllergyIntolerance, Pero Grgic
       * STU Ballot: CH EMED, Patrick Jolo
-      * STU Ballot: CH VACD, Annatina Foppa
+      * STU Ballot: CH VACD, Roeland Luykx
       * Informative Ballot: CH EPR mHealth, Oliver Egger
    * Timetable
       * 15.10.2021 Publication of interim result of voting procedure to participants
