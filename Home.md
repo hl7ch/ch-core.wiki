@@ -6,8 +6,25 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 **Agenda:**
 
-* Ballot
+* Ballots
    * Presentation of a summary of the results for each IG
+      * STU Ballot: CH ORF, Pero Grgic
+      * STU Ballot: CH LAB Order, Pero Grgic
+      * STU Ballot: CH RAD Order, Pero Grgic
+      * STU Ballot: CH eTOC, Patrick Jolo
+      * STU Ballot: CH AllergyIntolerance, Annatina Foppa
+      * STU Ballot: CH EMED, Patrick Jolo
+      * STU Ballot: CH VACD, Annatina Foppa
+      * Informative Ballot: CH EPR mHealth, Oliver Egger
+   * Timetable
+      * 15.10.2021 Publication of interim result of voting procedure to participants
+      * 30.11.2021 Publication of result of voting procedure, start of objection period
+      * 14.12.2021 End of objection period, publication afterwards
+   * Process for resolving the issues
+      * Categorization of the issues
+      * Discussion and proposal for resolution in the respective IG working groups
+      * Consultation with the issue creator
+      * Presentation of the solutions to HL7.ch Telco
 
 * CH Core STU3 Roadmap
    * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
