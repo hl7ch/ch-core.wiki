@@ -2,9 +2,38 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-### Wed, 20.10.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
+### Wed, 03.11.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
 **Agenda:**
+
+* Ballots
+   * Original timetable
+      * 30.11.2021 Publication of result of voting procedure, start of objection period
+      * 14.12.2021 End of objection period, publication afterwards
+
+* CH Core STU3 Roadmap
+   * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
+   * Summary of how MustSupport is used in swiss IGs to date (see Issue [#99](https://github.com/hl7ch/ch-core/issues/99))
+
+* Next Telcos
+   * Every two weeks until the end of the year (17.11., 01.12., 15.12.)
+
+* AOB
+  
+**Next events:**
+* [HL7.ch TC Meeting](https://www.hl7.ch/aktuell/veranstaltungen/hl7-tc-meeting-23-11-2021/): Tue, 23.11.2021, 2:00 PM - 5:00 PM
+
+
+_**Google Meet:**_   
+_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
+_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
+_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+
+***
+
+## History:
+
+### Wed, 20.10.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
 * Ballots
    * Presentation of a summary of the results for each IG
@@ -24,35 +53,31 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
       * Categorization of the issues
       * Discussion and proposal for resolution in the respective IG working groups
       * Consultation with the issue creator
-      * Presentation of the solutions to HL7.ch Telco
+      * Presentation of specific solutions to HL7.ch Telco
 
 * CH Core STU3 Roadmap
    * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
 
 * Ongoing discussions
    * From which maturity level are other profiles (e.g. CH EMED) transferred to the CH Core?
+      * Discussion paused until stable versions of the individual profiles are available after the ballots at the end of 2021, see Issue [#119](https://github.com/hl7ch/ch-core/issues/119)
    * Discuss/define meaning of the flag [mustSupport](https://www.hl7.org/fhir/profiling.html#mustsupport)
       * See also the [CH Core Issue](https://github.com/hl7ch/ch-core/issues/99)
       * Possibly national common consensus and then more specific meaning in the derived IG's
       * Best practice: Describe meaning in each IG
+      * MustSupport not yet defined in CH Core. Are there generally accepted commonalities for this in all swiss IGs?
+       * There are different opinions about the concept MustSupport. But it is simply what FHIR makes available to us and we should see how we can use that on a common basis.
+      * Maybe as a description as part of best practice guidelines about how to author a Swiss IG (see Issue [#120](https://github.com/hl7ch/ch-core/issues/120))
+      * ToDo for next telco: Summary of how MustSupport is used in swiss IGs to date.
 
 * Next Telcos
    * Based on the ballot results presented, it will be discussed at which intervals the telcos will be carried out
+      * Every two weeks until the end of the year (03.11., 17.11., 01.12., 15.12.)
 
-* AOB
-  
-**Next events:**
-* [HL7.ch TC Meeting](https://www.hl7.ch/aktuell/veranstaltungen/hl7-tc-meeting-23-11-2021/): Tue, 23.11.2021, 2:00 PM - 5:00 PM
-
-
-_**Google Meet:**_   
-_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
-_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
-_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+**Participants:**   
+Juerg Bleuer, Oliver Egger, Emmanuel Eschmann, Pero Grgic, Marcel Hanselmann, Gabriel Hess, Patrick Jolo, Roeland Luykx, Daniel Ratschiller, Dmytro Rud, François von Kaenel, Michaela Ziegler 
 
 ***
-
-## History:
 
 ### Wed, 29.09.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
