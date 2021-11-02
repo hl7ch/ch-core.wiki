@@ -10,6 +10,9 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
    * Original timetable
       * 30.11.2021 Publication of result of voting procedure, start of objection period
       * 14.12.2021 End of objection period, publication afterwards
+   * CH VACD Discussion
+      * Reduction Number of Document types ([Issue 92](https://github.com/ehealthsuisse/ch-vacd/issues/92))
+      * Which Resource to use for CDSS Request/Response in place of Bundle<type document> ([Issue 93](https://github.com/ehealthsuisse/ch-vacd/issues/93))
 
 * CH Core STU3 Roadmap
    * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
