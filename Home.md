@@ -2,7 +2,9 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-### Wed, 03.11.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
+### Wed, 17.11.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
+
+_Note: Agenda items from participants are very welcome and can be communicated in advance to Oliver Egger, Technical Manager HL7.ch (oliver.egger@ahdis.ch)._
 
 **Agenda:**
 
@@ -10,16 +12,12 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
    * Original timetable
       * 30.11.2021 Publication of result of voting procedure, start of objection period
       * 14.12.2021 End of objection period, publication afterwards
-   * CH VACD Discussion
-      * Reduction Number of Document types ([Issue 92](https://github.com/ehealthsuisse/ch-vacd/issues/92))
-      * Which Resource to use for CDSS Request/Response in place of Bundle<type document> ([Issue 93](https://github.com/ehealthsuisse/ch-vacd/issues/93))
 
 * CH Core STU3 Roadmap
    * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
-   * Summary of how MustSupport is used in swiss IGs to date (see Issue [#99](https://github.com/hl7ch/ch-core/issues/99))
 
 * Next Telcos
-   * Every two weeks until the end of the year (17.11., 01.12., 15.12.)
+   * Every two weeks until the end of the year (01.12., 15.12.)
 
 * AOB
   
@@ -35,6 +33,32 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 ***
 
 ## History:
+
+### Wed, 03.11.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
+
+* Ballots
+   * Work on the resolutions to the ballot are in progress. The original timetable cannot be kept for all IGs, because a lot of feedback has come in.
+   * Original timetable
+      * 30.11.2021 Publication of result of voting procedure, start of objection period
+      * 14.12.2021 End of objection period, publication afterwards
+   * CH VACD Discussion
+      * Reduction Number of Document types ([Issue 92](https://github.com/ehealthsuisse/ch-vacd/issues/92))
+      * Which Resource to use for CDSS Request/Response in place of Bundle `<type document>` ([Issue 93](https://github.com/ehealthsuisse/ch-vacd/issues/93))
+
+* CH Core STU3 Roadmap
+   * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
+   * Summary of how MustSupport is used in swiss IGs to date (see Issue [#99](https://github.com/hl7ch/ch-core/issues/99))
+
+* AOB
+   * If the participants have any open agenda items for the next Telco, they can be communicated to Oliver Egger (oliver.egger@ahdis.ch) in advance.
+
+* Next Telcos
+   * Every two weeks until the end of the year (17.11., 01.12., 15.12.)
+
+**Participants:**   
+Juerg Bleuer, Oliver Egger, Emmanuel Eschmann, Annatina Foppa, Pero Grgic, Marcel Hanselmann, Gabriel Hess, Patrick Jolo, Roeland Luykx, Daniel Ratschiller, Dmytro Rud, François von Kaenel, Walter Wellauer, Michaela Ziegler 
+
+***
 
 ### Wed, 20.10.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
