@@ -9,11 +9,15 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 **Agenda:**
 
 * Ballots
-   * Original timetable
+   * Original timetable for 2nd Ballot 2021
       * 30.11.2021 Publication of result of voting procedure, start of objection period
       * 14.12.2021 End of objection period, publication afterwards
+    * Ballot resolution will lead to delay.
+    * any open issues to discuss?
 
-* CH Core STU3 Roadmap
+
+* Ballot Planing 2021
+   * CH Core STU3 for summer/autumn 2021
    * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
 
 * Next Telcos
