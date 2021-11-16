@@ -4,6 +4,7 @@ Current proposal to describe the usage of 'Must Support' in Swiss dependent IG's
 - If a Minimal Data Set is provided by IPAG or IPS, those elements should be also defined as 'Must Support' in Swiss IG's.
 - The behaviour should be considered from IHE with the use of R2 as defined in [Appendix Z](https://profiles.ihe.net/ITI/TF/Volume2/ch-Z.html#z.10-profiling-conventions-for-constraints-on-fhir):
 R2 Required if known. If the sending application has data for the element, it is required to populate the element with a non-empty value. If the value is not known, the element may be omitted. A receiving application may ignore the information conveyed by the element. A receiving application shall not raise an error solely due to the presence or absence of the element. 
+
 [Issue #99](https://github.com/hl7ch/ch-core/issues/99)
 
 ### Reference to CH Core and/or CH EPR Core profiles?
