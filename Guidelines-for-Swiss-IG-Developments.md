@@ -11,6 +11,9 @@ R2 Required if known. If the sending application has data for the element, it is
 [Issue #99](https://github.com/hl7ch/ch-core/issues/99)
 
 ### Reference to CH Core and/or CH EPR Core profiles?
+
+All references which are not defined as a datatype the relationship to CH Core has to be profiled or it has to be made explicit if there is a reason. [Reference](https://github.com/hl7ch/ch-core/pull/108#issuecomment-814906508)
+
 CH EPR Core profiles are additional constraints on the [CH Core profiles](http://fhir.ch/ig/ch-core/profiles.html) if the resources are used within the document exchange formats in the context of the Swiss Electronic Patient Record (EPR). In EPR exchange documents (bundles) the **Composition** resource should refer to EPR core profiles for e.g. [EPR PractitionerRole](http://fhir.ch/ig/ch-core/StructureDefinition-ch-core-practitionerrole-epr.html), [EPR Practitioner](http://fhir.ch/ig/ch-core/StructureDefinition-ch-core-practitioner-epr.html), [EPR Patient](http://fhir.ch/ig/ch-core/StructureDefinition-ch-core-practitionerrole-epr.html), [EPR Organization](http://fhir.ch/ig/ch-core/StructureDefinition-ch-core-organization-epr.html) etc. In all other profiled resources, even if used within the exchange formats, references to CH core profiles should be used as a target profile (not using the EPR constraints), in that way they can be reused within CH Core or dependent implementation guides. 
 
 (Reference Wed, 21.04.2021 Telco HL7.ch)
