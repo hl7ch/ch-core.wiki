@@ -1,5 +1,5 @@
 ### IG Template for HL7 Switzerland based ig's
-use the hl7 switzerland ig template for IG Publisher as outlined [here](https://github.com/hl7ch/ig-template)
+Use the hl7 switzerland ig template for IG Publisher as outlined [here](https://github.com/hl7ch/ig-template)
 
 ### Use of 'Must Support'
 
