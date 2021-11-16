@@ -13,6 +13,9 @@ _Note: Agenda items from participants are very welcome and can be communicated i
       * 30.11.2021 Publication of result of voting procedure, start of objection period
       * 14.12.2021 End of objection period, publication afterwards
     * Ballot resolution will lead to delay.
+    * CH AllergyIntolerance
+       * https://github.com/hl7ch/ch-allergyintolerance/issues/27
+       * https://github.com/hl7ch/ch-allergyintolerance/issues/38
     * any open issues to discuss?
 
 
