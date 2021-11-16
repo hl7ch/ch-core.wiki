@@ -1,2 +1,12 @@
+### Use of 'Must Support'
+
+Current proposal to describe the usage of 'Must Support' in Swiss dependent IG's if a more specific 'Must Support' usages is not defined:
+- If a Minimal Data Set is provided by IPAG or IPS, those elements should be also defined as 'Must Support' in Swiss IG's.
+- The behaviour should be considered from IHE with the use of R2 as defined in [Appendix Z](https://profiles.ihe.net/ITI/TF/Volume2/ch-Z.html#z.10-profiling-conventions-for-constraints-on-fhir):
+R2 Required if known. If the sending application has data for the element, it is required to populate the element with a non-empty value. If the value is not known, the element may be omitted. A receiving application may ignore the information conveyed by the element. A receiving application shall not raise an error solely due to the presence or absence of the element. 
+[Issue #99](https://github.com/hl7ch/ch-core/issues/99)
+
 ### Reference to CH Core and/or CH EPR Core profiles?
 CH EPR Core profiles are additional constraints on the [CH Core profiles](http://fhir.ch/ig/ch-core/profiles.html) if the resources are used within the document exchange formats in the context of the Swiss Electronic Patient Record (EPR). In EPR exchange documents (bundles) the **Composition** resource should refer to EPR core profiles for e.g. [EPR PractitionerRole](http://fhir.ch/ig/ch-core/StructureDefinition-ch-core-practitionerrole-epr.html), [EPR Practitioner](http://fhir.ch/ig/ch-core/StructureDefinition-ch-core-practitioner-epr.html), [EPR Patient](http://fhir.ch/ig/ch-core/StructureDefinition-ch-core-practitionerrole-epr.html), [EPR Organization](http://fhir.ch/ig/ch-core/StructureDefinition-ch-core-organization-epr.html) etc. In all other profiled resources, even if used within the exchange formats, references to CH core profiles should be used as a target profile (not using the EPR constraints), in that way they can be reused within CH Core or dependent implementation guides. 
+
+(Reference Wed, 21.04.2021 Telco HL7.ch)
