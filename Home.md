@@ -2,25 +2,21 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-### Wed, 17.11.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
+### Wed, 01.12.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
 _Note: Agenda items from participants are very welcome and can be communicated in advance to Oliver Egger, Technical Manager HL7.ch (oliver.egger@ahdis.ch)._
 
 **Agenda:**
 
 * Ballots
-   * Original timetable for 2nd Ballot 2021
-      * 30.11.2021 Publication of result of voting procedure, start of objection period
-      * 14.12.2021 End of objection period, publication afterwards
-    * Ballot resolution will lead to delay.
-    * CH AllergyIntolerance
-       * https://github.com/hl7ch/ch-allergyintolerance/issues/27
-       * https://github.com/hl7ch/ch-allergyintolerance/issues/38
+   * Revised timetable for 2nd Ballot 2021
+      * 31.12.2021 publication CH EPR mHealth (only informative ballot)
+      * 15.01.2022 publication of result of voting procedure, start of objection period for CH EMED, VACD and AllergyIntolerance
+      * 31.01.2021 publication of result of voting procedure, start of objection period for CH ORF, RAD Order, LAB Order and eTOC
     * any open issues to discuss?
 
 
-* Ballot Planing 2022
-   * CH Core STU3 for summer/autumn 2022
+* CH Core STU3
    * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
 
 * Next Telcos
@@ -28,10 +24,6 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 * AOB
    * [Guidelines for IG's](https://github.com/hl7ch/ch-core/wiki/Guidelines-for-Swiss-IG-Developments)
-  
-**Next events:**
-* [HL7.ch TC Meeting](https://www.hl7.ch/aktuell/veranstaltungen/hl7-tc-meeting-23-11-2021/): Tue, 23.11.2021, 2:00 PM - 5:00 PM
-
 
 _**Google Meet:**_   
 _[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
@@ -41,6 +33,38 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 ***
 
 ## History:
+
+### Wed, 17.11.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+* Ballots
+   * Original timetable for 2nd Ballot 2021
+      * 30.11.2021 Publication of result of voting procedure, start of objection period
+      * 14.12.2021 End of objection period, publication afterwards
+   * Revised timetable for 2nd Ballot 2021 (due to outstanding reviews of ValueSets and open issues which still need to be resolved)
+      * 31.12.2021 publication CH EPR mHealth (only informative ballot)
+      * 15.01.2022 publication of result of voting procedure, start of objection period for CH EMED, VACD and AllergyIntolerance
+      * 31.01.2021 publication of result of voting procedure, start of objection period for CH ORF, RAD Order, LAB Order and eTOC
+    * CH AllergyIntolerance
+       * https://github.com/hl7ch/ch-allergyintolerance/issues/27
+       * https://github.com/hl7ch/ch-allergyintolerance/issues/38
+
+* Ballot Planing 2022
+   * CH Core STU3 and other IG's for summer/autumn 2022
+   * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
+
+* Next Telcos
+   * Every two weeks until the end of the year (15.12.)
+
+* AOB
+   * [Guidelines for IG's](https://github.com/hl7ch/ch-core/wiki/Guidelines-for-Swiss-IG-Developments)
+   * Discussion if voting for a ballot requires implementation involvement: provide guidance before the next ballot review phase how to review an implementation guide, but not requiring implementing it.
+  
+**Next events:**
+* [HL7.ch TC Meeting](https://www.hl7.ch/aktuell/veranstaltungen/hl7-tc-meeting-23-11-2021/): Tue, 23.11.2021, 2:00 PM - 5:00 PM
+
+Participants: Pero Grgic, Beat Heggli, Patrick Jolo, Oliver Egger, Emmanuel Eschmann, Marcel Hanselmann, Daniel Ratschiller, Annatina Foppa, Gabriel Hess, Roeland Luykx, Walter Wellauer, François von Kaenel, Juerg Bleuer, Mike
 
 ### Wed, 03.11.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
