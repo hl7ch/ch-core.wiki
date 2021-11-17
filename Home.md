@@ -19,8 +19,8 @@ _Note: Agenda items from participants are very welcome and can be communicated i
     * any open issues to discuss?
 
 
-* Ballot Planing 2021
-   * CH Core STU3 for summer/autumn 2021
+* Ballot Planing 2022
+   * CH Core STU3 for summer/autumn 2022
    * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
 
 * Next Telcos
