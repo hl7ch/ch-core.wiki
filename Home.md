@@ -27,6 +27,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * Every two weeks until the end of the year (01.12., 15.12.)
 
 * AOB
+   * [Guidelines for IG's](https://github.com/hl7ch/ch-core/wiki/Guidelines-for-Swiss-IG-Developments)
   
 **Next events:**
 * [HL7.ch TC Meeting](https://www.hl7.ch/aktuell/veranstaltungen/hl7-tc-meeting-23-11-2021/): Tue, 23.11.2021, 2:00 PM - 5:00 PM
