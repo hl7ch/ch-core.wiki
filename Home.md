@@ -12,15 +12,15 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * Revised timetable for 2nd Ballot 2021
       * 31.12.2021 publication CH EPR mHealth (only informative ballot)
       * 15.01.2022 publication of result of voting procedure, start of objection period for CH EMED, VACD and AllergyIntolerance
-      * 31.01.2021 publication of result of voting procedure, start of objection period for CH ORF, RAD Order, LAB Order and eTOC
-    * any open issues to discuss?
-
+      * 31.01.2022 publication of result of voting procedure, start of objection period for CH ORF, RAD-Order, LAB-Order and eTOC
+    * Any open issues to discuss?
 
 * CH Core STU3
    * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
 
 * Next Telcos
-   * Every two weeks until the end of the year (01.12., 15.12.)
+   * Wed, 15.12.2021, 2:00 PM - 3:00 PM
+   * 2022?
 
 * AOB
    * [Guidelines for IG's](https://github.com/hl7ch/ch-core/wiki/Guidelines-for-Swiss-IG-Developments)
@@ -64,7 +64,10 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 **Next events:**
 * [HL7.ch TC Meeting](https://www.hl7.ch/aktuell/veranstaltungen/hl7-tc-meeting-23-11-2021/): Tue, 23.11.2021, 2:00 PM - 5:00 PM
 
-Participants: Pero Grgic, Beat Heggli, Patrick Jolo, Oliver Egger, Emmanuel Eschmann, Marcel Hanselmann, Daniel Ratschiller, Annatina Foppa, Gabriel Hess, Roeland Luykx, Walter Wellauer, François von Kaenel, Juerg Bleuer, Mike
+**Participants:**   
+Pero Grgic, Beat Heggli, Patrick Jolo, Oliver Egger, Emmanuel Eschmann, Marcel Hanselmann, Daniel Ratschiller, Annatina Foppa, Gabriel Hess, Roeland Luykx, Walter Wellauer, François von Kaenel, Juerg Bleuer, Mike
+
+***
 
 ### Wed, 03.11.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
