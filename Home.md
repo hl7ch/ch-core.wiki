@@ -17,6 +17,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 * CH Core STU3
    * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
+   * [CH Core Composition EPR Custodian Cardinality](https://github.com/hl7ch/ch-core/issues/121)
 
 * Next Telcos
    * Wed, 15.12.2021, 2:00 PM - 3:00 PM
