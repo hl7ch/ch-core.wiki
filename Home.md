@@ -18,6 +18,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 * CH Core STU3
    * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
+   * Suggest to include Swiss consent code in CH Core and not in HL7 ValueSet. [#39](https://github.com/hl7ch/ch-core/issues/39)
 
 * Next Telcos
    * Wed, xx.01.2022, 2:00 PM - 3:00 PM
@@ -26,7 +27,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 * AOB
    * ...
 
-_**Google Meet:**_   
+_* I *Google Meet:**_   
 _[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
 _Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
 _Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
