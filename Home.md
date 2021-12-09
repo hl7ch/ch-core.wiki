@@ -14,7 +14,11 @@ _Note: Agenda items from participants are very welcome and can be communicated i
       * 15.01.2022 publication of result of voting procedure, start of objection period for CH EMED, VACD and AllergyIntolerance
       * 31.01.2022 publication of result of voting procedure, start of objection period for CH ORF, RAD-Order, LAB-Order and eTOC
    * The ci-build is used for the objection period.
-   * Any open issues to discuss?
+   * CH ORF (CH eTOC)
+      * Fundamental question: Do all attributes from the Quesionnaire have to be mapped into Resources?
+         * [CH ORF Issue #83](https://github.com/hl7ch/ch-orf/issues/83)
+         * [CH eTOC Issue #10](https://github.com/hl7ch/ch-etoc/issues/10)
+   * Any other open issues to discuss?
 
 * CH Core STU3
    * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
@@ -27,7 +31,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 * AOB
    * ...
 
-_* I *Google Meet:**_   
+_**Google Meet:**_   
 _[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
 _Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
 _Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
