@@ -25,11 +25,15 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * Suggest to include Swiss consent code in CH Core and not in HL7 ValueSet. [#39](https://github.com/hl7ch/ch-core/issues/39)
 
 * Next Telcos
-   * Wed, xx.01.2022, 2:00 PM - 3:00 PM
+   * Wed, 5.01.2022, 2:00 PM - 3:00 PM
+   * Wed, 19.01.2022, 2:00 PM - 3:00 PM
+   * Wed, 2.2.2022, 2:00 PM - 3:00 PM
+   * Wed, 16.2.2022, 2:00 PM - 3:00 PM
+   * TC Meeting Save the Date 21.6.2022
 
 
 * AOB
-   * ...
+   * 
 
 _**Google Meet:**_   
 _[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
