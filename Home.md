@@ -16,8 +16,8 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * The ci-build is used for the objection period.
    * CH ORF (CH eTOC)
       * Fundamental question: Do all attributes from the Quesionnaire have to be mapped into Resources?
-         * [CH ORF Issue #83](https://github.com/hl7ch/ch-orf/issues/83)
-         * [CH eTOC Issue #10](https://github.com/hl7ch/ch-etoc/issues/10)
+         * [CH eTOC Issue #10](https://github.com/hl7ch/ch-etoc/issues/10) and [CH ORF Issue #83](https://github.com/hl7ch/ch-orf/issues/83)
+         * Discussion for a motion to reaffirm that the sender/filler is responsible for providing the data according to the IPS as it is defined in the eTOC Implementation Guide
    * Any other open issues to discuss?
 
 * CH Core STU3
