@@ -23,7 +23,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 * CH Core STU3
    * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
    * Suggest to include Swiss consent code in CH Core and not in HL7 ValueSet. [#39](https://github.com/hl7ch/ch-core/issues/39)
-   * Fixed value for Status of Composition -- CH Core Composition Profile EPR (Annatina Foppa, eHealth Suisse) [#122](https://github.com/hl7ch/ch-core/issues/122)
+   * Fixed value for Status of Composition -- CH Core Composition Profile EPR [#122](https://github.com/hl7ch/ch-core/issues/122)
 
 * Next Telcos
    * Wed, 5.01.2022, 2:00 PM - 3:00 PM
