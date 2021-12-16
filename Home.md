@@ -2,11 +2,44 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-### Wed, 15.12.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
+### Wed, 05.01.2022 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
 _Note: Agenda items from participants are very welcome and can be communicated in advance to Oliver Egger, Technical Manager HL7.ch (oliver.egger@ahdis.ch)._
 
 **Agenda:**
+
+* Ballots
+   * Publication CH EPR mHealt
+   * Revised timetable for 2nd Ballot 2021
+      * 15.01.2022 publication of result of voting procedure, start of objection period for CH EMED, VACD and AllergyIntolerance
+      * 31.01.2022 publication of result of voting procedure, start of objection period for CH ORF, RAD-Order, LAB-Order and eTOC
+   * The ci-build is used for the objection period.
+   * Any open issues to discuss?
+
+* CH Core STU3
+   * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
+   * Suggest to include Swiss consent code in CH Core and not in HL7 ValueSet [#39](https://github.com/hl7ch/ch-core/issues/39)
+   * Fixed value for Status of Composition - CH Core Composition Profile EPR [#122](https://github.com/hl7ch/ch-core/issues/122)
+
+* Next Telcos/Events
+   * Wed, 19.01.2022, 2:00 PM - 3:00 PM
+   * Wed, 02.02.2022, 2:00 PM - 3:00 PM
+   * Wed, 16.02.2022, 2:00 PM - 3:00 PM
+   * TC Meeting: Tue, 21.06.2022, 2:00 PM - 5:00 PM
+
+* AOB
+   * ...
+
+_**Google Meet:**_   
+_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
+_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
+_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+
+***
+
+## History:
+
+### Wed, 15.12.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
 * Ballots
    * Revised timetable for 2nd Ballot 2021
@@ -18,33 +51,20 @@ _Note: Agenda items from participants are very welcome and can be communicated i
       * Fundamental question: Do all attributes from the Quesionnaire have to be mapped into Resources?
          * [CH eTOC Issue #10](https://github.com/hl7ch/ch-etoc/issues/10) and [CH ORF Issue #83](https://github.com/hl7ch/ch-orf/issues/83)
          * Discussion for a [motion](https://github.com/hl7ch/ch-etoc/issues/10#issuecomment-992195187) to reaffirm that the sender/filler is responsible for providing the data according to the IPS as it is defined in the eTOC Implementation Guide
-         * Open for different mapping approaches, see also [issue 82](https://github.com/hl7ch/ch-orf/issues/82)
-   * Any other open issues to discuss?
+         * Open for different mapping approaches, see also [CH ORF Issue #82](https://github.com/hl7ch/ch-orf/issues/82)
+      * [_Discussed at telco of Dec 15h in FHIR working group call but we did not come yet to a common agreement / understanding of this issue or a way how to proceed._](https://github.com/hl7ch/ch-etoc/issues/10#issuecomment-994912879)
 
-* CH Core STU3
-   * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
-   * Suggest to include Swiss consent code in CH Core and not in HL7 ValueSet. [#39](https://github.com/hl7ch/ch-core/issues/39)
-   * Fixed value for Status of Composition -- CH Core Composition Profile EPR [#122](https://github.com/hl7ch/ch-core/issues/122)
-
-* Next Telcos
-   * Wed, 5.01.2022, 2:00 PM - 3:00 PM
+* Next Telcos/Events
+   * Wed, 05.01.2022, 2:00 PM - 3:00 PM
    * Wed, 19.01.2022, 2:00 PM - 3:00 PM
-   * Wed, 2.2.2022, 2:00 PM - 3:00 PM
-   * Wed, 16.2.2022, 2:00 PM - 3:00 PM
-   * TC Meeting Save the Date 21.6.2022
+   * Wed, 02.02.2022, 2:00 PM - 3:00 PM
+   * Wed, 16.02.2022, 2:00 PM - 3:00 PM
+   * TC Meeting - Save the date: Tue, 21.06.2022, 2:00 PM - 5:00 PM
 
-
-* AOB
-   * 
-
-_**Google Meet:**_   
-_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
-_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
-_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+**Participants:**   
+Annatina Foppa, Beat Heggli, Daniel Ratschiller, Emmanuel Eschmann, Fabian Schwarzer, François von Kaenel, Gabriel Hess, Juerg Bleuer, Marcel Hanselmann, Michaela Ziegler, Oliver Egger, Patrick Jolo, Pero Grgic, Roeland Luykx, Walter Wellauer
 
 ***
-
-## History:
 
 ### Wed, 01.12.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
