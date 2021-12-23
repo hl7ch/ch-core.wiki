@@ -8,18 +8,20 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 **Agenda:**
 
+* CH Core STU3
+   * Suggest to include Swiss consent code in CH Core and not in HL7 ValueSet [#39](https://github.com/hl7ch/ch-core/issues/39)
+   * Fixed value for Status of Composition - CH Core Composition Profile EPR [#122](https://github.com/hl7ch/ch-core/issues/122)
+   * Relax Practitioner Name requirements [#124](https://github.com/hl7ch/ch-core/issues/124)
+   * Add GLN requirements [#123](https://github.com/hl7ch/ch-core/issues/123)
+   * [Issues](https://github.com/hl7ch/ch-core/issues)
+
 * Ballots
-   * Publication CH EPR mHealt
+   * CH EPR mHealth is [published](http://fhir.ch/ig/ch-epr-mhealth/index.html)
    * Revised timetable for 2nd Ballot 2021
       * 15.01.2022 publication of result of voting procedure, start of objection period for CH EMED, VACD and AllergyIntolerance
       * 31.01.2022 publication of result of voting procedure, start of objection period for CH ORF, RAD-Order, LAB-Order and eTOC
    * The ci-build is used for the objection period.
    * Any open issues to discuss?
-
-* CH Core STU3
-   * Overview [Issues](https://github.com/hl7ch/ch-core/issues)
-   * Suggest to include Swiss consent code in CH Core and not in HL7 ValueSet [#39](https://github.com/hl7ch/ch-core/issues/39)
-   * Fixed value for Status of Composition - CH Core Composition Profile EPR [#122](https://github.com/hl7ch/ch-core/issues/122)
 
 * Next Telcos/Events
    * Wed, 19.01.2022, 2:00 PM - 3:00 PM
