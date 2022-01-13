@@ -1,5 +1,12 @@
-### IG Template for HL7 Switzerland based ig's
-Use the hl7 switzerland ig template for IG Publisher as outlined [here](https://github.com/hl7ch/ig-template)
+### IG Template for HL7 Switzerland based IG's
+Use the HL7 Switzerland IG template for IG Publisher as outlined [here](https://github.com/hl7ch/ig-template).   
+
+If you publish an IG that has been **balloted by HL7 Switzerland**, please note the following requirements:
+* Add a 'STU Note' box on the index.html page (see example [here](http://build.fhir.org/ig/hl7ch/ch-emed/branches/master/index.html)).
+* Provide a 'Change Log' with all the significant changes, open and closed issues from the ballot, linked in the STU Note box (see example [here](http://build.fhir.org/ig/hl7ch/ch-emed/branches/master/changelog.html)).
+* Add the 'HL7 Switzerland' and 'FHIR' logo to the IG, see [note](https://github.com/hl7ch/ig-template/blob/master/README.md#note-on-hl7fhir-logos).
+* The IG repository is hosted under https://github.com/hl7ch.
+* On http://fhir.ch the IG is linked in the section 'Swiss Implementation Guides _by [HL7 Switzerland](https://www.hl7.ch/)_'.
 
 ### Use of 'Must Support'
 
