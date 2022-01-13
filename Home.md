@@ -347,7 +347,7 @@ Nikola Cihoric, Oliver Egger, Pero Grgic, Marcel Hanselmann, Gabriel Hess, Patri
 
 ***
 
-**Wed, 21.04.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM**
+### Wed, 21.04.2021 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
 Agenda:
 * CH Core STU 2
