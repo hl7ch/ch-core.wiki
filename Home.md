@@ -13,7 +13,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 * Ballots
    * Revised timetable for 2nd Ballot 2021
-      * 15.01.2022 publication of result of voting procedure, start of **objection period** for [CH EMED](http://build.fhir.org/ig/ehealthsuisse/ch-emed/index.html), [CH VACD](http://build.fhir.org/ig/ehealthsuisse/ch-vacd/index.html) and [CH AllergyIntolerance](http://build.fhir.org/ig/hl7ch/ch-allergyintolerance/branches/master/index.html)
+      * Wednesday 19.01.2022: publication of result of voting procedure, start of **objection period** for [CH EMED](http://build.fhir.org/ig/ehealthsuisse/ch-emed/index.html), [CH VACD](http://build.fhir.org/ig/ehealthsuisse/ch-vacd/index.html) and [CH AllergyIntolerance](http://build.fhir.org/ig/hl7ch/ch-allergyintolerance/branches/master/index.html)
       * 31.01.2022 publication of result of voting procedure, start of objection period for CH ORF, CH RAD-Order, CH LAB-Order and CH eTOC
    * The ci-build is used for the objection period. (For the dependencies on other IGs in the objection period, refer to its current version.)
    * Any open issues to discuss?
@@ -24,7 +24,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * TC Meeting: Tue, 21.06.2022, 2:00 PM - 5:00 PM
 
 * AOB
-   * ...
+   * FHIR Connectathon IPS mustSupport discussion ongoing
 
 _**Google Meet:**_   
 _[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
