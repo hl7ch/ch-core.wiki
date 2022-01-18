@@ -14,6 +14,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 * Ballots
    * Revised timetable for 2nd Ballot 2021
       * Wednesday 19.01.2022: publication of result of voting procedure, start of **objection period** for [CH EMED](http://build.fhir.org/ig/hl7ch/ch-emed/index.html), [CH VACD](http://build.fhir.org/ig/hl7ch/ch-vacd/index.html) and [CH AllergyIntolerance](http://build.fhir.org/ig/hl7ch/ch-allergyintolerance/index.html)
+         * **Please note: Links for CI builds in the e-mail are outdated, the repositories are now under hl7ch (no longer ehealthsuisse).**
       * 31.01.2022 publication of result of voting procedure, start of objection period for CH ORF, CH RAD-Order, CH LAB-Order and CH eTOC
    * The ci-build is used for the objection period. (For the dependencies on other IGs in the objection period, refer to its current version.)
    * Any open issues to discuss?
