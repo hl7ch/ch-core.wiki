@@ -2,7 +2,7 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 ## Upcoming Meetings:
 
-### Wed, 19.01.2022 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
+### Wed, 02.02.2022 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
 _Note: Agenda items from participants are very welcome and can be communicated in advance to Oliver Egger, Technical Manager HL7.ch (oliver.egger@ahdis.ch)._
 
@@ -13,19 +13,16 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 * Ballots
    * Revised timetable for 2nd Ballot 2021
-      * Wednesday 19.01.2022: publication of result of voting procedure, start of **objection period** for [CH EMED](http://build.fhir.org/ig/hl7ch/ch-emed/index.html), [CH VACD](http://build.fhir.org/ig/hl7ch/ch-vacd/index.html) and [CH AllergyIntolerance](http://build.fhir.org/ig/hl7ch/ch-allergyintolerance/index.html)
-         * **Please note: Links for CI builds in the e-mail are outdated, the repositories are now under hl7ch (no longer ehealthsuisse).**
-      * 31.01.2022 publication of result of voting procedure, start of objection period for CH ORF, CH RAD-Order, CH LAB-Order and CH eTOC
+      * Wednesday, 19.01.2022: publication of result of voting procedure, start of **objection period** for [CH EMED](http://build.fhir.org/ig/hl7ch/ch-emed/index.html), [CH VACD](http://build.fhir.org/ig/hl7ch/ch-vacd/index.html) and [CH AllergyIntolerance](http://build.fhir.org/ig/hl7ch/ch-allergyintolerance/index.html)
+      * Monday, 31.01.2022: publication of result of voting procedure, start of **objection period** for CH ORF, CH RAD-Order, CH LAB-Order and CH eTOC
    * The ci-build is used for the objection period. (For the dependencies on other IGs in the objection period, refer to its current version.)
-   * Any open issues to discuss?
 
 * Next Telcos/Events
-   * Wed, 02.02.2022, 2:00 PM - 3:00 PM
    * Wed, 16.02.2022, 2:00 PM - 3:00 PM
    * TC Meeting: Tue, 21.06.2022, 2:00 PM - 5:00 PM
 
 * AOB
-   * FHIR Connectathon IPS mustSupport discussion ongoing
+   * ...
 
 _**Google Meet:**_   
 _[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
@@ -35,6 +32,29 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 ***
 
 ## History:
+
+### Wed, 19.01.2022 Telco HL7.ch FHIR Work Group, 2:00 PM - 2:45 PM
+
+* CH Core STU3
+   * [Issues](https://github.com/hl7ch/ch-core/issues)
+   * Added  [Issue #126 CH Core Practitioner und NIF?](https://github.com/hl7ch/ch-core/issues/126)
+
+* Ballots
+   * Revised timetable for 2nd Ballot 2021
+      * Wednesday 19.01.2022: publication of result of voting procedure, start of **objection period** for [CH EMED](http://build.fhir.org/ig/hl7ch/ch-emed/index.html), [CH VACD](http://build.fhir.org/ig/hl7ch/ch-vacd/index.html) and [CH AllergyIntolerance](http://build.fhir.org/ig/hl7ch/ch-allergyintolerance/index.html)
+         * **Please note: Links for CI builds in the e-mail are outdated, the repositories are now under hl7ch (no longer ehealthsuisse).**
+      * 31.01.2022 publication of result of voting procedure, start of objection period for CH ORF, CH RAD-Order, CH LAB-Order and CH eTOC
+   * The ci-build is used for the objection period. (For the dependencies on other IGs in the objection period, refer to its current version.)
+
+* AOB
+   * FHIR Connectathon: IPS mustSupport discussion ongoing.
+   * Discussion about the further development of eTOC.
+
+
+**Participants (17):**   
+Annatina Foppa, Daniel Ratschiller, Dmytro Rud, Emmanuel Eschmann, François von Kaenel, Gabriel Hess, Jürg Hutter, Marcel Hanselmann, Michaela Ziegler, Oliver Egger, Patrick Jolo, Pero Grgic, Peter Janes, Roeland Luykx, Rolf Oberholzer, Simon Walther, Walter Wellauer
+
+***
 
 ### Wed, 05.01.2022 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
