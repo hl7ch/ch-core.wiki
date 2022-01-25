@@ -18,7 +18,8 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * The ci-build is used for the objection period. (For the dependencies on other IGs in the objection period, refer to its current version.)
 
 * Next Telcos/Events
-   * Wed, 16.02.2022, 2:00 PM - 3:00 PM
+   * ~~Wed, 16.02.2022, 2:00 PM - 3:00 PM cancelled ~~
+   * Wed, 02.03.2022, 2:00 PM - 3:00 PM
    * TC Meeting: Tue, 21.06.2022, 2:00 PM - 5:00 PM
 
 * AOB
