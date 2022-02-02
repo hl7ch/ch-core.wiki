@@ -1,20 +1,44 @@
 See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?#!forum/hl7ch-fhir) and on [fhir zulip switzerland channel](https://chat.fhir.org/#narrow/stream/214781-switzerland).
 
+_Note: Agenda items from participants are very welcome and can be communicated in advance to Oliver Egger, Technical Manager HL7.ch (oliver.egger@ahdis.ch)._
+
 ## Upcoming Meetings:
 
-### Wed, 02.02.2022 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
-
-_Note: Agenda items from participants are very welcome and can be communicated in advance to Oliver Egger, Technical Manager HL7.ch (oliver.egger@ahdis.ch)._
+### Wed, 02.03.2022 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
 * CH Core STU3
    * [Issues](https://github.com/hl7ch/ch-core/issues)
 
+* Survey for IG Interest / mini connectathon participants (consumer, producer)
+
+* Ballots
+
+* Meeting
+   * Wed, 16.03.2022, 2:00 PM - 3:00 PM
+   * Apr, 7.4.2022, HL7.ch annual assembly
+   * TC Meeting: Tue, 21.06.2022, 2:00 PM - 5:00 PM
+
+
+_**Google Meet:**_   
+_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
+_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
+_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+
+***
+
+## History:
+
+### Wed, 02.02.2022 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
+
+* CH Core STU3
+   * [Issues](https://github.com/hl7ch/ch-core/issues)
+
 * Ballots
    * Revised timetable for 2nd Ballot 2021
-      * Wednesday, 2.02.2022: end of **objection period** for [CH EMED](http://build.fhir.org/ig/hl7ch/ch-emed/index.html), [CH VACD](http://build.fhir.org/ig/hl7ch/ch-vacd/index.html) and [CH AllergyIntolerance](http://build.fhir.org/ig/hl7ch/ch-allergyintolerance/index.html)
-      * Wednesday, 2.02.2022: start of start of **objection period** for CH ORF, CH RAD-Order, CH LAB-Order and CH eTOC till 16.2.2022
+      * Wednesday, 2.02.2022: end of **objection period** for [CH EMED](http://build.fhir.org/ig/hl7ch/ch-emed/index.html), [CH VACD](http://build.fhir.org/ig/hl7ch/ch-vacd/index.html) and [CH AllergyIntolerance](http://build.fhir.org/ig/hl7ch/ch-allergyintolerance/index.html), publication planned by Thursday 10th
+      * Wednesday, 2.02.2022: start of start of **objection period** for CH ORF, CH RAD-Order, CH LAB-Order and CH eTOC till 16.2.2022 if ci-build is ready
    * The ci-build is used for the objection period. (For the dependencies on other IGs in the objection period, refer to its current version.)
 
 * Next Telcos/Events
@@ -25,15 +49,10 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 * AOB
    * Apr, 7.4.2022, mini connectathon around swiss fhir exchange formats in the morning?
+     * a survey will be planned to ask for interested testing partners (consumer, producer) for the morning
 
-_**Google Meet:**_   
-_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
-_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
-_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
-
-***
-
-## History:
+**Participants (15):**   
+Annatina Foppa, Beat Heggli, Dick Driessen, Daniel Ratschiller, Dmytro Rud, Emmanuel Eschmann, François von Kaenel, Gabriel Hess,  Marcel Hanselmann,  Oliver Egger, Patrick Jolo,  Roeland Luykx,  Simon Walther, Walter Wellauer, Juerg Bleuer
 
 ### Wed, 19.01.2022 Telco HL7.ch FHIR Work Group, 2:00 PM - 2:45 PM
 
@@ -56,7 +75,9 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 **Participants (17):**   
 Annatina Foppa, Daniel Ratschiller, Dmytro Rud, Emmanuel Eschmann, François von Kaenel, Gabriel Hess, Jürg Hutter, Marcel Hanselmann, Michaela Ziegler, Oliver Egger, Patrick Jolo, Pero Grgic, Peter Janes, Roeland Luykx, Rolf Oberholzer, Simon Walther, Walter Wellauer
 
+
 ***
+
 
 ### Wed, 05.01.2022 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
