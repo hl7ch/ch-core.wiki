@@ -11,13 +11,13 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 * CH Core STU3
    * [Issues](https://github.com/hl7ch/ch-core/issues)
 
-* Survey for IG Interest / mini connectathon participants (consumer, producer)
+* Survey for IG interest / mini connectathon participants (consumer, producer)
 
 * Ballots
 
-* Meeting
-   * Wed, 16.03.2022, 2:00 PM - 3:00 PM
-   * Apr, 7.4.2022, HL7.ch annual assembly
+* Meetings
+   * Telco: Wed, 16.03.2022, 2:00 PM - 3:00 PM
+   * HL7.ch annual assembly: Thu, 07.04.2022 
    * TC Meeting: Tue, 21.06.2022, 2:00 PM - 5:00 PM
 
 
@@ -53,6 +53,8 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 
 **Participants (15):**   
 Annatina Foppa, Beat Heggli, Dick Driessen, Daniel Ratschiller, Dmytro Rud, Emmanuel Eschmann, François von Kaenel, Gabriel Hess,  Marcel Hanselmann,  Oliver Egger, Patrick Jolo,  Roeland Luykx,  Simon Walther, Walter Wellauer, Juerg Bleuer
+
+***
 
 ### Wed, 19.01.2022 Telco HL7.ch FHIR Work Group, 2:00 PM - 2:45 PM
 
