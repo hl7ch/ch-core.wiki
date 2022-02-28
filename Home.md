@@ -16,6 +16,8 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
    * An objection has been received to the ballot of the eTOC guide. At the TC meeting on 7.4, a decision will be made on the effectiveness of the objection and whether eTOC still needs to be adapted before publication.
 
+* Terminologieserver-Arbeiten eHealth Suisse, Pero Grgic
+
 * Meetings
    * Telco: Wed, 16.03.2022, 2:00 PM - 3:00 PM
    * HL7.ch annual assembly and TC Meeting: Thu, 07.04.2022 
