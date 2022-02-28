@@ -11,13 +11,14 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 * CH Core STU3
    * [Issues](https://github.com/hl7ch/ch-core/issues)
 
-* Survey for IG interest / mini connectathon participants (consumer, producer)
-
 * Ballots
+   * Last year's ballots for the implementation guidelines CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH LAB-Order and CH-RAD Order were successfully completed and the implementation guidelines have been published on [fhir.ch](fhir.ch).
+
+   * An objection has been received to the ballot of the eTOC guide. At the TC meeting on 7.4, a decision will be made on the effectiveness of the objection and whether eTOC still needs to be adapted before publication.
 
 * Meetings
    * Telco: Wed, 16.03.2022, 2:00 PM - 3:00 PM
-   * HL7.ch annual assembly: Thu, 07.04.2022 
+   * HL7.ch annual assembly and TC Meeting: Thu, 07.04.2022 
    * TC Meeting: Tue, 21.06.2022, 2:00 PM - 5:00 PM
 
 
