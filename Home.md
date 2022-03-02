@@ -4,6 +4,33 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## Upcoming Meetings:
 
+### Wed, 16.03.2022 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+* CH Core STU3
+   * [Issues](https://github.com/hl7ch/ch-core/issues)
+
+* Ballots
+   * objection of the eTOC guide. At the TC meeting on 7.4, a decision will be made on the effectiveness of the objection and whether eTOC still needs to be adapted before publication.
+
+* Terminologieserver-Arbeiten eHealth Suisse, Pero Grgic
+
+* Meetings
+   * Telco: Wed, 30.03.2022, 2:00 PM - 3:00 PM
+   * HL7.ch annual assembly and TC Meeting: Thu, 07.04.2022 
+   * TC Meeting: Tue, 21.06.2022, 2:00 PM - 5:00 PM
+
+
+_**Google Meet:**_   
+_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
+_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
+_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+
+***
+
+## History:
+
 ### Wed, 02.03.2022 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
 **Agenda:**
@@ -23,15 +50,11 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * HL7.ch annual assembly and TC Meeting: Thu, 07.04.2022 
    * TC Meeting: Tue, 21.06.2022, 2:00 PM - 5:00 PM
 
+* AOB
+   * Info von Piet: [1. Ordentliche Sitzung des INTEROP COUNCIL](https://www.ina.gematik.de/mitwirken/expertengremium/oeffentliche-sitzungen)
 
-_**Google Meet:**_   
-_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
-_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
-_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
-
-***
-
-## History:
+**Participants (13):**   
+Annatina Foppa, Daniel Ratschiller, Dmytro Rud, Emmanuel Eschmann, Gabriel Hess, Hans de Bruijn, Patrick Jolo, Pero Grgic, Peter Janes, Roeland Luykx, Rolf Oberholzer, Simon Walther, Oliver Egger
 
 ### Wed, 02.02.2022 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
