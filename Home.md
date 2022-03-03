@@ -53,8 +53,10 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 * AOB
    * Info von Piet: [1. Ordentliche Sitzung des INTEROP COUNCIL](https://www.ina.gematik.de/mitwirken/expertengremium/oeffentliche-sitzungen)
 
-**Participants (13):**   
+**Participants (14):**   
 Annatina Foppa, Daniel Ratschiller, Dmytro Rud, Emmanuel Eschmann, Gabriel Hess, Hans de Bruijn, Marcel Hanselmann, Patrick Jolo, Pero Grgic, Peter Janes, Roeland Luykx, Rolf Oberholzer, Simon Walther, Oliver Egger
+
+***
 
 ### Wed, 02.02.2022 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
