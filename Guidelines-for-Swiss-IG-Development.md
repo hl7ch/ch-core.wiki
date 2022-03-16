@@ -3,12 +3,29 @@
 Use the HL7 Switzerland IG template for IG Publisher as outlined [here](https://github.com/hl7ch/ig-template).   
 
 ### Publication on fhir.ch
-If you publish an IG that has been **balloted by HL7 Switzerland**, please note the following requirements:
-* Add a 'STU Note' box on the index.html page (see example [here](http://build.fhir.org/ig/hl7ch/ch-emed/branches/master/index.html)).
+If you want to publish an IG on [fhir.ch](http://fhir.ch/), please contact Oliver Egger, technical manager of HL7.ch (oliver.egger@ahdis.ch). 
+HL7.ch will perform the publication process, for which the following requirements apply:
+
+* The IG is available on a public GitHub repository.
+   * For compatibility with the publication pipeline, your default branch must be named **`master`**, not `main`.
+* The CI build of the IG works.
+   * Webhook: https://github.com/FHIR/auto-ig-builder#fhir-implementation-guide-auto-builder
+* The QA has no errors. If errors cannot be resolved, for example due to dependencies, this should be documented in the repository by an issue.
 * Provide a 'Change Log' with all the significant changes, open and closed issues from the ballot, linked in the STU Note box (see example [here](http://build.fhir.org/ig/hl7ch/ch-emed/branches/master/changelog.html)).
+* Providing the information that will be listed on fhir.ch, see also the existing examples:
+   * Short description of the IG
+   * Link to the published IG (if possible/reasonable use same structure as other IGs: http://fhir.ch/ig/ch-xyz)
+   * Link to CI build (http://build.fhir.org/ig/repository/ch-xyz)
+   * Link to source (GitHub repository)
+   * Contact (email)
+* The published IG will be listed on [fhir.ch](http://fhir.ch/) in the corresponding section of the publisher.
+* The IG is also published in the official [FHIR package registry](https://registry.fhir.org/).
+
+If you publish an IG that has been **balloted by HL7 Switzerland**, please note the additional requirements:
+* Add a 'STU Note' box on the index.html page (see example [here](http://build.fhir.org/ig/hl7ch/ch-emed/branches/master/index.html)).
 * Add the 'HL7 Switzerland' and 'FHIR' logo to the IG, see [note](https://github.com/hl7ch/ig-template/blob/master/README.md#note-on-hl7fhir-logos).
 * The IG repository is hosted under https://github.com/hl7ch.
-* On http://fhir.ch the IG is linked in the section 'Swiss Implementation Guides _by [HL7 Switzerland](https://www.hl7.ch/)_'.
+* On [fhir.ch](http://fhir.ch/) the IG is linked in the section 'Swiss Implementation Guides _by [HL7 Switzerland](https://www.hl7.ch/)_'.
 
 ## 2. Use of 'Must Support'
 
