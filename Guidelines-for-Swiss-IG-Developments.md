@@ -1,6 +1,8 @@
-### IG Template for HL7 Switzerland based IG's
+## 1. Swiss IG's
+### IG Template
 Use the HL7 Switzerland IG template for IG Publisher as outlined [here](https://github.com/hl7ch/ig-template).   
 
+### Publication on fhir.ch
 If you publish an IG that has been **balloted by HL7 Switzerland**, please note the following requirements:
 * Add a 'STU Note' box on the index.html page (see example [here](http://build.fhir.org/ig/hl7ch/ch-emed/branches/master/index.html)).
 * Provide a 'Change Log' with all the significant changes, open and closed issues from the ballot, linked in the STU Note box (see example [here](http://build.fhir.org/ig/hl7ch/ch-emed/branches/master/changelog.html)).
@@ -8,7 +10,7 @@ If you publish an IG that has been **balloted by HL7 Switzerland**, please note 
 * The IG repository is hosted under https://github.com/hl7ch.
 * On http://fhir.ch the IG is linked in the section 'Swiss Implementation Guides _by [HL7 Switzerland](https://www.hl7.ch/)_'.
 
-### Use of 'Must Support'
+## 2. Use of 'Must Support'
 
 Current proposal to describe the usage of 'Must Support' in Swiss dependent IG's if a more specific 'Must Support' usages is not defined:
 - If a Minimal Data Set is provided by IPAG or IPS, those elements should be also defined as 'Must Support' in Swiss IG's.
@@ -17,7 +19,7 @@ R2 Required if known. If the sending application has data for the element, it is
 
 [Issue #99](https://github.com/hl7ch/ch-core/issues/99)
 
-### Reference to CH Core and/or CH EPR Core profiles?
+## 3. Reference to CH Core and/or CH EPR Core profiles?
 
 All references which are not defined as a datatype the relationship to CH Core has to be profiled or it has to be made explicit if there is a reason. [Reference](https://github.com/hl7ch/ch-core/pull/108#issuecomment-814906508)
 
