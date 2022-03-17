@@ -3,9 +3,11 @@
 Use the HL7 Switzerland IG template for IG Publisher as outlined [here](https://github.com/hl7ch/ig-template).   
 
 ### Publication on fhir.ch
+
 If you want to publish an IG on [fhir.ch](http://fhir.ch/), please contact Oliver Egger, technical manager of HL7.ch (oliver.egger@ahdis.ch). 
 HL7.ch will perform the publication process, for which the following requirements apply:
 
+* You need to be member of HL7 Switzerland that an IG will be published under fhir.ch. For IG's which are under the governance of HL7.ch the publication is according to the ballot process (ig for ballot will be published and if after ballot a new version will be published).
 * The IG is available on a public GitHub repository.
    * For compatibility with the publication pipeline, your default branch must be named **`master`**, not `main`.
 * The CI build of the IG works.
