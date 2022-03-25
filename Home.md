@@ -4,7 +4,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## Upcoming Meetings:
 
-### Wed, 30.03.2022 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
+### Wed, 13.04.2022 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
@@ -12,8 +12,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * [Issues](https://github.com/hl7ch/ch-core/issues)
 
 * Meetings
-   * HL7.ch annual assembly and TC Meeting: Thu, 07.04.2022 
-   * Telco: Wed, 13.04.2022, 2:00 PM - 3:00 PM
+   * Telco: Wed, 27.04.2022, 2:00 PM - 3:00 PM
    * TC Meeting: Tue, 21.06.2022, 2:00 PM - 5:00 PM
 
 
@@ -25,6 +24,16 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 ***
 
 ## History:
+
+### Wed, 30.03.2022 Telco HL7.ch FHIR Work Group, CANCELLED
+Cancelled due to lack of new agenda items and absence due to vacations.
+
+* Next Meetings
+   * HL7.ch annual assembly and TC Meeting: Thu, 07.04.2022 
+   * Telco: Wed, 13.04.2022, 2:00 PM - 3:00 PM
+   * TC Meeting: Tue, 21.06.2022, 2:00 PM - 5:00 PM
+
+***
 
 ### Wed, 02.03.2022 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
