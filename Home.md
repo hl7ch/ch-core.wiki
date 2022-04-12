@@ -13,8 +13,9 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 * Meetings
    * Telco: Wed, 27.04.2022, 2:00 PM - 3:00 PM
-   * TC Meeting: Tue, 21.06.2022, 2:00 PM - 5:00 PM
-
+   * Telco: Wed, 25.05.2022, 2:00 PM - 3:00 PM
+   * Telco: Wed, 22.06.2022, 2:00 PM - 3:00 PM
+   * TC Meeting blocker: Tue, 21.06.2022, 2:00 PM - 5:00 PM
 
 _**Google Meet:**_   
 _[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
