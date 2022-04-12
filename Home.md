@@ -21,9 +21,11 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 * CH Core STU3
    * [Summary of issues which can be incorporated](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220325_StandIG_ChCore.pdf)
-   * [Issues](https://github.com/hl7ch/ch-core/issues)
+   * [changelog](http://build.fhir.org/ig/hl7ch/ch-core/changelog.html)
+   * check digits for gln and epr-spid [Issue #123](https://github.com/hl7ch/ch-core/issues/123)
    * add missing slice definition [issue #129](https://github.com/hl7ch/ch-core/issues/129)
    * typo [issue #127](https://github.com/hl7ch/ch-core/issues/127)
+   * [Issues](https://github.com/hl7ch/ch-core/issues)
      
 * Meetings
    * Telco: Wed, 27.04.2022, 2:00 PM - 3:00 PM
