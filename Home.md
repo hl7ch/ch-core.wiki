@@ -9,8 +9,19 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 **Agenda:**
 
 * CH Core STU3
+   * [Summary of issues which can be incorporated](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220325_StandIG_ChCore.pdf)
    * [Issues](https://github.com/hl7ch/ch-core/issues)
 
+* Ballot 2021
+   * CH eTOC will be published with [accepted objection](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220407_TCMeeting_Protokoll_Slides.pdf)
+
+* Ballot 2022 proposal [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
+   * Informative Ballot CH EPR mHealth, CH PPQm
+   * Normative Ballot CH Core 
+   * STU Ballot CH EMED, CH VACD, CH ORF, CH RAD-Order, CH-LAB Order, CH eTOC
+   * Ballot end of June till end of September 2022
+   * Comment resolution end of november, target publication end of year
+     
 * Meetings
    * Telco: Wed, 27.04.2022, 2:00 PM - 3:00 PM
    * Telco: Wed, 25.05.2022, 2:00 PM - 3:00 PM
