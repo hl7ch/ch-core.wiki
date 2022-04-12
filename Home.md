@@ -22,8 +22,8 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 * CH Core STU3
    * [Summary of issues which can be incorporated](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220325_StandIG_ChCore.pdf)
    * [Issues](https://github.com/hl7ch/ch-core/issues)
-   * add missing slice definition (issue #129)
-   * typo (issue #127)
+   * add missing slice definition [issue #129](https://github.com/hl7ch/ch-core/issues/129)
+   * typo [issue #127](https://github.com/hl7ch/ch-core/issues/127)
      
 * Meetings
    * Telco: Wed, 27.04.2022, 2:00 PM - 3:00 PM
