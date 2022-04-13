@@ -4,34 +4,22 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## Upcoming Meetings:
 
-### Wed, 13.04.2022 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
+### Telco: Wed, 27.04.2022, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
-* Ballot 2021
-   * CH eTOC will be published with [accepted objection](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220407_TCMeeting_Protokoll_Slides.pdf)
-
-* Ballot 2022 proposal [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
-   * Informative Ballot CH EPR mHealth, CH PPQm
-   * Normative Ballot or STU Ballot CH Core 
-   * STU Ballot CH EMED, CH VACD, CH ORF, CH RAD-Order, CH-LAB Order, CH eTOC
-   * Ballot end of June till end of September 2022
-   * Comment resolution end of november, target publication end of year
-
-
 * CH Core STU3
-   * [Summary of issues which can be incorporated](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220325_StandIG_ChCore.pdf)
-   * [changelog](http://build.fhir.org/ig/hl7ch/ch-core/changelog.html)
-   * check digits for gln and epr-spid [Issue #123](https://github.com/hl7ch/ch-core/issues/123)
-   * add missing slice definition [issue #129](https://github.com/hl7ch/ch-core/issues/129)
-   * typo [issue #127](https://github.com/hl7ch/ch-core/issues/127)
    * [Issues](https://github.com/hl7ch/ch-core/issues)
+
+* Ballot 2022 preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
      
 * Meetings
    * Telco: Wed, 27.04.2022, 2:00 PM - 3:00 PM
    * Telco: Wed, 25.05.2022, 2:00 PM - 3:00 PM
    * Telco: Wed, 22.06.2022, 2:00 PM - 3:00 PM
    * TC Meeting blocker: Tue, 21.06.2022, 2:00 PM - 5:00 PM
+
+* AOB
 
 _**Google Meet:**_   
 _[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
@@ -42,6 +30,32 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 
 ## History:
 
+### Wed, 13.04.2022 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
+
+* Ballot 2021
+   * CH eTOC is [published](http://fhir.ch/ig/ch-etoc/index.html) with [accepted objection](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220407_TCMeeting_Protokoll_Slides.pdf)
+
+* Ballot 2022 proposal [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
+   * Informative Ballot CH EPR mHealth, CH PPQm
+   * Normative Ballot or STU Ballot CH Core 
+   * STU Ballot CH EMED, CH VACD, CH ORF, CH RAD-Order, CH-LAB Order, CH eTOC
+   * Ballot end of June till end of September 2022
+   * Comment resolution end of november, target publication end of year
+
+* CH Core STU3
+   * [Summary of issues which can be incorporated](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220325_StandIG_ChCore.pdf)
+   * [changelog](http://build.fhir.org/ig/hl7ch/ch-core/changelog.html)
+   * check digits for gln and epr-spid [Issue #123](https://github.com/hl7ch/ch-core/issues/123) -> add also rules for ahvn
+   * add missing slice definition [issue #129](https://github.com/hl7ch/ch-core/issues/129) -> ok
+   * typo [issue #127](https://github.com/hl7ch/ch-core/issues/127) -> ok
+
+* AOB
+  * Question from Walter about in which work group the different ballots for 2022 are developed an how participants can participate.
+
+**Participants (10):** 
+Daniel Ratschiller, Dmytro Rud, François von Kaenel, Gabriel Hess, Michaela Ziegler, Oliver Egger, Patrick Jolo, Peter Janes, Simon Walther, Walter Wellauer
+
+
 ### Wed, 30.03.2022 Telco HL7.ch FHIR Work Group, CANCELLED
 Cancelled due to lack of new agenda items and absence due to vacations.
 
@@ -49,8 +63,6 @@ Cancelled due to lack of new agenda items and absence due to vacations.
    * HL7.ch annual assembly and TC Meeting: Thu, 07.04.2022 
    * Telco: Wed, 13.04.2022, 2:00 PM - 3:00 PM
    * TC Meeting: Tue, 21.06.2022, 2:00 PM - 5:00 PM
-
-***
 
 ### Wed, 02.03.2022 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
