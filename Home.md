@@ -4,7 +4,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## Upcoming Meetings:
 
-### Telco: Wed, 27.04.2022, 2:00 PM - 3:00 PM
+### Telco: Wed, 25.05.2022, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
@@ -14,7 +14,6 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 * Ballot 2022 preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
      
 * Meetings
-   * Telco: Wed, 25.05.2022, 2:00 PM - 3:00 PM
    * Telco: Wed, 22.06.2022, 2:00 PM - 3:00 PM
    * TC Meeting blocker: Tue, 21.06.2022, 2:00 PM - 5:00 PM
 
