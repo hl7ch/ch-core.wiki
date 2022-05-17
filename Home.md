@@ -15,7 +15,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
      
 * Meetings
    * Telco: Wed, 22.06.2022, 2:00 PM - 3:00 PM
-   * TC Meeting blocker: Tue, 21.06.2022, 2:00 PM - 5:00 PM
+   * [HL7.ch TC Meeting](https://www.hl7.ch/aktuell/veranstaltungen/hl7-ch-tc-meeting/) blocker: Tue, 21.06.2022, 2:00 PM - 5:00 PM
 
 * AOB
 
