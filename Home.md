@@ -9,7 +9,8 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 **Agenda:**
 
 * CH Core STU3
-   * [Issues](https://github.com/hl7ch/ch-core/issues)
+   * Overview open [issues](https://github.com/hl7ch/ch-core/issues)
+   * Fixed & ready for telco: [#132](https://github.com/hl7ch/ch-core/issues/132)
 
 * Ballot 2022 preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
      
