@@ -2,9 +2,9 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 _Note: Agenda items from participants are very welcome and can be communicated in advance to Oliver Egger, Technical Manager HL7.ch (oliver.egger@ahdis.ch)._
 
-## Upcoming Meetings:
+## HL7.ch FHIR Telco
 
-### Telco: Wed, 25.05.2022, 2:00 PM - 3:00 PM
+### Wed, 25.05.2022, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
@@ -15,9 +15,10 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 * Ballot 2022 preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
      
-* Meetings
-   * Telco: Wed, 22.06.2022, 2:00 PM - 3:00 PM
-   * [HL7.ch TC Meeting](https://www.hl7.ch/aktuell/veranstaltungen/hl7-ch-tc-meeting/) blocker: Tue, 21.06.2022, 2:00 PM - 5:00 PM
+* Meetings/Events
+   * [HL7 DevDays](https://www.devdays.com/): 06.-09.06.2022
+   * [HL7.ch TC Meeting](https://www.hl7.ch/aktuell/veranstaltungen/hl7-ch-tc-meeting/): Tue, 21.06.2022, 2:00 PM - 5:00 PM
+   * **HL7.ch FHIR Telco: Wed, 22.06.2022, 2:00 PM - 3:00 PM**
 
 * AOB
 
