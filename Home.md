@@ -9,13 +9,26 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 **Agenda:**
 
 * CH Core STU3
-   * Overview open [issues](https://github.com/hl7ch/ch-core/issues)
    * [#132 link ConceptMap](https://github.com/hl7ch/ch-core/issues/132)
    * [#135 AHVN13 check](https://github.com/hl7ch/ch-core/issues/135)
       * Open question: In which format is the AHV number exchanged? With and/or without dots between the digits?
    * [#137 incorrect GLN validation](https://github.com/hl7ch/ch-core/issues/137)
+   * Overview open [issues](https://github.com/hl7ch/ch-core/issues)
 
 * Ballot 2022 preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
+   * STU Ballots: CH Core, CH ORF, CH LAB Order, CH LAB Order, CH eTOC, CH EMED, CH VACD
+   * Informative Ballots: CH EPR mHealth, CH EPR PPQm
+   * 21.6.2021 Announcement of voting procedure, ballot, TC Meeting, Newsletter
+   * 24.6.2021 IG delivery 
+   * 30.6.2021 Publication of FHIR IG's
+   *  7.8.2022 End of registration for Voting
+   *  8.8.2022 Start of ballot
+   * 30.9.2022 End of voting procedure
+   * 17.10.2022 Publication of interim result of voting procedure to participants
+   * 30.11.2022 Publication of result of voting procedure, start of objection period
+   * 16.12.2022 End of objection period
+   * End of year: Publication
+
      
 * Meetings/Events
    * [HL7 DevDays](https://www.devdays.com/): 06.-09.06.2022
