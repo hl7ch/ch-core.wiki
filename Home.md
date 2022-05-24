@@ -10,6 +10,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 * CH Core STU3
    * Overview open [issues](https://github.com/hl7ch/ch-core/issues)
+      * Question to [#135](https://github.com/hl7ch/ch-core/issues/135): In which format is the AHV number exchanged? With and/or without dots between the digits?
    * Fixed & ready for telco: [#132](https://github.com/hl7ch/ch-core/issues/132)
 
 * Ballot 2022 preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
