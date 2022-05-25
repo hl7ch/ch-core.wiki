@@ -18,16 +18,16 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 * Ballot 2022 preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
    * STU Ballots: CH Core, CH ORF, CH LAB Order, CH LAB Order, CH eTOC, CH EMED, CH VACD
    * Informative Ballots: CH EPR mHealth, CH EPR PPQm
-   * Tue, 21.06.2022 Announcement of voting procedure, ballot, TC Meeting, Newsletter
-   * Fri, 24.06.2022 IG delivery 
-   * Thu, 30.06.2022 Publication of FHIR IG's
-   * Sun, 07.08.2022 End of registration for voting
-   * Mon, 08.08.2022 Start of ballot
-   * Fri, 30.09.2022 End of voting procedure
-   * Mon, 17.10.2022 Publication of interim result of voting procedure to participants
-   * Wed, 30.11.2022 Publication of result of voting procedure, start of objection period
-   * Fri, 16.12.2022 End of objection period
-   * End of year: Publication
+   * 21.06.2022 - Announcement of voting procedure, ballot, TC Meeting, Newsletter
+   * 24.06.2022 - IG delivery 
+   * 30.06.2022 - Publication of FHIR IG's
+   * 07.08.2022 - End of registration for voting
+   * 08.08.2022 - Start of ballot
+   * 30.09.2022 - End of voting procedure
+   * 17.10.2022 - Publication of interim result of voting procedure to participants
+   * 30.11.2022 - Publication of result of voting procedure, start of objection period
+   * 16.12.2022 - End of objection period
+   * End of year - Publication
 
      
 * Meetings/Events
