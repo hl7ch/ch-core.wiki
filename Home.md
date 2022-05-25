@@ -4,20 +4,15 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 25.05.2022, 2:00 PM - 3:00 PM
+### Wed, 22.06.2022, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
 * CH Core STU3
-   * [#132 link ConceptMap](https://github.com/hl7ch/ch-core/issues/132)
-   * [#135 AHVN13 check](https://github.com/hl7ch/ch-core/issues/135)
-      * Open question: In which format is the AHV number exchanged? With and/or without dots between the digits?
-   * [#137 incorrect GLN validation](https://github.com/hl7ch/ch-core/issues/137)
-   * [#140 incorrect EPR-SPID validation](https://github.com/hl7ch/ch-core/issues/140)
    * Overview open [issues](https://github.com/hl7ch/ch-core/issues)
 
 * Ballot 2022 preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
-   * STU Ballots: CH Core, CH ORF, CH LAB Order, CH LAB Order, CH eTOC, CH EMED, CH VACD
+   * STU Ballots: CH Core, CH ORF, CH LAB Order, CH RAD Order, CH eTOC, CH EMED, CH VACD
    * Informative Ballots: CH EPR mHealth, CH EPR PPQm
    * 21.06.2022 - Announcement of voting procedure, ballot, TC Meeting, Newsletter
    * 24.06.2022 - IG delivery 
@@ -46,6 +41,43 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 ***
 
 ## History:
+
+### Wed, 25.05.2022, 2:00 PM - 3:00 PM
+
+* CH Core STU3
+   * [#132 link ConceptMap](https://github.com/hl7ch/ch-core/issues/132)
+   * [#135 AHVN13 check](https://github.com/hl7ch/ch-core/issues/135)
+      * Open question: In which format is the AHV number exchanged? With and/or without dots between the digits?
+   * [#137 incorrect GLN validation](https://github.com/hl7ch/ch-core/issues/137)
+   * [#140 incorrect EPR-SPID validation](https://github.com/hl7ch/ch-core/issues/140)
+   * Overview open [issues](https://github.com/hl7ch/ch-core/issues)
+
+* Ballot 2022 preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
+   * STU Ballots: CH Core, CH ORF, CH LAB Order, CH RAD Order, CH eTOC, CH EMED, CH VACD
+   * Informative Ballots: CH EPR mHealth, CH EPR PPQm
+   * 21.06.2022 - Announcement of voting procedure, ballot, TC Meeting, Newsletter
+   * 24.06.2022 - IG delivery 
+   * 30.06.2022 - Publication of FHIR IG's
+   * 07.08.2022 - End of registration for voting
+   * 08.08.2022 - Start of ballot
+   * 30.09.2022 - End of voting procedure
+   * 17.10.2022 - Publication of interim result of voting procedure to participants
+   * 30.11.2022 - Publication of result of voting procedure, start of objection period
+   * 16.12.2022 - End of objection period
+   * End of year - Publication
+
+* Meetings/Events
+   * [HL7 DevDays](https://www.devdays.com/): 06.-09.06.2022
+   * [HL7.ch TC Meeting](https://www.hl7.ch/aktuell/veranstaltungen/hl7-ch-tc-meeting/): Tue, 21.06.2022, 2:00 PM - 5:00 PM
+   * **HL7.ch FHIR Telco: Wed, 22.06.2022, 2:00 PM - 3:00 PM**
+
+* AOB
+   * Playing with FHIR: Hacking and Securing FHIR APIs: https://approov.io/for/fhir-webinar/watch/
+
+**Participants (14):**   
+Daniel Ratschiller, Dmytro Rud, Emmanuel Eschmann, François von Kaenel, Gabriel Hess, Juerg Bleuer, Litzler Marco, Marcel Hanselmann, Marko Miletic, Michaela Ziegler, Oliver Egger, Patrick Jolo, Roeland Luykx, Rolf Oberholzer
+
+*** 
 
 ### Wed, 13.04.2022 Telco HL7.ch FHIR Work Group, 2:00 PM - 3:00 PM
 
