@@ -13,6 +13,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * [#135 AHVN13 check](https://github.com/hl7ch/ch-core/issues/135)
       * Open question: In which format is the AHV number exchanged? With and/or without dots between the digits?
    * [#137 incorrect GLN validation](https://github.com/hl7ch/ch-core/issues/137)
+   * [#140 incorrect EPR-SPID validation](https://github.com/hl7ch/ch-core/issues/140)
    * Overview open [issues](https://github.com/hl7ch/ch-core/issues)
 
 * Ballot 2022 preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
