@@ -9,6 +9,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 **Agenda:**
 
 * CH Core STU3
+   * [#145](https://github.com/hl7ch/ch-core/issues/145): updated title of the profiles
    * [#142](https://github.com/hl7ch/ch-core/issues/142): fixed typo
    * Overview open [issues](https://github.com/hl7ch/ch-core/issues)
 
@@ -28,7 +29,6 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
      
 * Meetings/Events
-   * [HL7 DevDays](https://www.devdays.com/): 06.-09.06.2022
    * [HL7.ch TC Meeting](https://www.hl7.ch/aktuell/veranstaltungen/hl7-ch-tc-meeting/): Tue, 21.06.2022, 2:00 PM - 5:00 PM
    * **HL7.ch FHIR Telco: Wed, 22.06.2022, 2:00 PM - 3:00 PM**
 
