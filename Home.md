@@ -10,12 +10,14 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 * CH Core STU3
    * [#145](https://github.com/hl7ch/ch-core/issues/145): updated title of the profiles
+   * [#144](https://github.com/hl7ch/ch-core/issues/144): improve slicing
    * [#142](https://github.com/hl7ch/ch-core/issues/142): fixed typo
    * Overview open [issues](https://github.com/hl7ch/ch-core/issues)
 
 * Ballot 2022 preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
-   * STU Ballots: CH Core, CH ORF, CH LAB Order, CH RAD Order, CH eTOC, CH EMED, CH VACD
-   * Informative Ballots: CH EPR mHealth, CH EPR PPQm
+   * **STU Ballots**: CH Core, CH EMED, CH VACD
+      * No Ballots for CH ORF, CH LAB-Order, CH RAD-Order, CH eTOC
+   * **Informative Ballots**: CH EPR mHealth, CH EPR PPQm
    * 21.06.2022 - Announcement of voting procedure, ballot, TC Meeting, Newsletter
    * 24.06.2022 - IG delivery 
    * 30.06.2022 - Publication of FHIR IG's
