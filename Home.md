@@ -13,6 +13,8 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * [#145](https://github.com/hl7ch/ch-core/issues/145): updated title of the profiles
    * [#144](https://github.com/hl7ch/ch-core/issues/144): improve slicing
    * [#142](https://github.com/hl7ch/ch-core/issues/142): fixed typo
+   * [#124](https://github.com/hl7ch/ch-core/issues/124): Fix description for a least one given/family HumanName if provided.
+
    * Overview open [issues](https://github.com/hl7ch/ch-core/issues)
 
 * Ballot 2022 preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
