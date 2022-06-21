@@ -16,7 +16,6 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 * Ballot 2022 preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
    * **STU Ballots**: CH Core, CH EMED, CH VACD
-      * No Ballots for CH ORF, CH LAB-Order, CH RAD-Order, CH eTOC
    * **Informative Ballots**: CH EPR mHealth, CH EPR PPQm
    * 21.06.2022 - Announcement of voting procedure, ballot, TC Meeting, Newsletter
    * 24.06.2022 - IG delivery 
@@ -31,8 +30,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
      
 * Meetings/Events
-   * [HL7.ch TC Meeting](https://www.hl7.ch/aktuell/veranstaltungen/hl7-ch-tc-meeting/): Tue, 21.06.2022, 2:00 PM - 5:00 PM
-   * **HL7.ch FHIR Telco: Wed, 22.06.2022, 2:00 PM - 3:00 PM**
+   * **HL7.ch FHIR Telco: Wed, xx.xx.2022, 2:00 PM - 3:00 PM**
 
 * AOB
 
