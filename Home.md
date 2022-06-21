@@ -9,6 +9,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 **Agenda:**
 
 * CH Core STU3
+   * [#135](https://github.com/hl7ch/ch-core/issues/135): ahv check
    * [#145](https://github.com/hl7ch/ch-core/issues/145): updated title of the profiles
    * [#144](https://github.com/hl7ch/ch-core/issues/144): improve slicing
    * [#142](https://github.com/hl7ch/ch-core/issues/142): fixed typo
@@ -30,7 +31,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
      
 * Meetings/Events
-   * **HL7.ch FHIR Telco: Wed, xx.xx.2022, 2:00 PM - 3:00 PM**
+   * **HL7.ch FHIR Telco: Wed, 17.08.2022, 2:00 PM - 3:00 PM**
 
 * AOB
 
