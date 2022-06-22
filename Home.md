@@ -4,18 +4,11 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 22.06.2022, 2:00 PM - 3:00 PM
+### Wed, 17.08.2022, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
 * CH Core STU3
-   * [#135](https://github.com/hl7ch/ch-core/issues/135): ahv check
-   * [#145](https://github.com/hl7ch/ch-core/issues/145): updated title of the profiles
-   * [#144](https://github.com/hl7ch/ch-core/issues/144): improve slicing
-   * [#142](https://github.com/hl7ch/ch-core/issues/142): fixed typo
-   * [#124](https://github.com/hl7ch/ch-core/issues/124): Fix description for a least one given/family HumanName if provided.
-
-   * Overview open [issues](https://github.com/hl7ch/ch-core/issues)
 
 * Ballot 2022 preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
    * **STU Ballots**: CH Core, CH EMED, CH VACD
@@ -33,7 +26,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
      
 * Meetings/Events
-   * **HL7.ch FHIR Telco: Wed, 17.08.2022, 2:00 PM - 3:00 PM**
+   * HL7.ch FHIR Telco: Wed, xx.xx.2022, 2:00 PM - 3:00 PM
 
 * AOB
 
@@ -45,6 +38,45 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 ***
 
 ## History:
+
+### Wed, 22.06.2022, 2:00 PM - 3:00 PM
+
+* CH Core STU3
+   * [#135](https://github.com/hl7ch/ch-core/issues/135): ahv check
+      * https://www.ahv-iv.ch/en/Social-insurances/Old-age-and-survivorss-insurance-OASI
+   * [#145](https://github.com/hl7ch/ch-core/issues/145): updated title of the profiles
+   * [#144](https://github.com/hl7ch/ch-core/issues/144): improve slicing
+   * [#142](https://github.com/hl7ch/ch-core/issues/142): fixed typo
+   * [#124](https://github.com/hl7ch/ch-core/issues/124): fix description for a least one given/family HumanName if provided.
+   * Overview open [issues](https://github.com/hl7ch/ch-core/issues)
+      * [#39](https://github.com/hl7ch/ch-core/issues/39): teilname epd (https://build.fhir.org/ig/HL7/UTG/CodeSystem-consentpolicycodes.html)
+
+* Ballot 2022 preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
+   * **STU Ballots**: CH Core, CH EMED, CH VACD
+   * **Informative Ballots**: CH EPR mHealth, CH EPR PPQm
+   * 21.06.2022 - Announcement of voting procedure, ballot, TC Meeting, Newsletter
+   * 24.06.2022 - IG delivery 
+   * 30.06.2022 - Publication of FHIR IG's
+   * 07.08.2022 - End of registration for voting
+   * 08.08.2022 - Start of ballot
+   * 30.09.2022 - End of voting procedure
+   * 17.10.2022 - Publication of interim result of voting procedure to participants
+   * 30.11.2022 - Publication of result of voting procedure, start of objection period
+   * 16.12.2022 - End of objection period
+   * End of year - Publication
+
+* Meetings/Events
+   * **HL7.ch FHIR Telco: Wed, 17.08.2022, 2:00 PM - 3:00 PM**
+
+* AOB
+   * [Swissnoso Implementation Guide](http://fhir.ch/ig/swissnoso/index.html)
+   * Job opportunity @ Cistec: [Clinical Data Modeler](https://www.cistec.com/clinical-data-modeler/)
+
+
+**Participants (12):**   
+Daniel Ratschiller, Emmanuel Eschmann, François von Kaenel, Gabriel Hess, Juerg Bleuer, Marcel Hanselmann, Marko Miletic, Marco Litzler, Michaela Ziegler, Oliver Egger, Patrick Jolo, Rolf Oberholzer
+
+***
 
 ### Wed, 25.05.2022, 2:00 PM - 3:00 PM
 
