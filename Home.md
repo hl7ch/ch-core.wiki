@@ -4,7 +4,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 17.08.2022, 2:00 PM - 3:00 PM
+### Wed, 28.09.2022, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
