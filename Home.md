@@ -10,7 +10,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 * CH Core STU3
    * Teilnahme am elektronischen Patientendossier [#39](https://github.com/hl7ch/ch-core/issues/39)
-   * 
+   * Extension EPR Time: Expand context (Michaela Ziegler, ahdis ag) [#150](https://github.com/hl7ch/ch-core/issues/150)
 
 * Ballot 2022 [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
    * **STU Ballots**: CH Core, CH EMED, CH VACD
