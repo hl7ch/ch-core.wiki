@@ -9,24 +9,21 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 **Agenda:**
 
 * CH Core STU3
+   * Teilnahme am elektronischen Patientendossier [#39](https://github.com/hl7ch/ch-core/issues/39)
+   * 
 
-* Ballot 2022 preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
+* Ballot 2022 [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
    * **STU Ballots**: CH Core, CH EMED, CH VACD
    * **Informative Ballots**: CH EPR mHealth, CH EPR PPQm
-   * 21.06.2022 - Announcement of voting procedure, ballot, TC Meeting, Newsletter
-   * 24.06.2022 - IG delivery 
-   * 30.06.2022 - Publication of FHIR IG's
-   * 07.08.2022 - End of registration for voting
-   * 08.08.2022 - Start of ballot
-   * 30.09.2022 - End of voting procedure
+   * 29.09.2022 - End of voting procedure
    * 17.10.2022 - Publication of interim result of voting procedure to participants
    * 30.11.2022 - Publication of result of voting procedure, start of objection period
    * 16.12.2022 - End of objection period
    * End of year - Publication
-
      
 * Meetings/Events
-   * HL7.ch FHIR Telco: Wed, xx.xx.2022, 2:00 PM - 3:00 PM
+   * HL7.ch FHIR Telco: Wed, 12.10.2022, 2:00 PM - 3:00 PM
+   * HL7.ch FHIR Telco: Wed, 26.10.2022, 2:00 PM - 3:00 PM
    * [HL7.ch TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/): Tue, 15.11.2022, 2:00 PM - 5:00 PM
 
 * AOB
