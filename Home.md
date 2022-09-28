@@ -4,16 +4,15 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 28.09.2022, 2:00 PM - 3:00 PM
+### Wed, 12.10.2022, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
 * CH Core STU3
-   * Teilnahme am elektronischen Patientendossier [#39](https://github.com/hl7ch/ch-core/issues/39)
-   * Extension EPR Time: Expand context (Michaela Ziegler, ahdis ag) [#150](https://github.com/hl7ch/ch-core/issues/150)
+   * ...
 
 * Ballot 2022 [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
-   * **STU Ballots**: CH Core, CH EMED, CH VACD
+   * **STU Ballots**: CH Core (discussed during HL7.ch FHIR Telco), CH EMED, CH VACD
    * **Informative Ballots**: CH EPR mHealth, CH EPR PPQm
    * 29.09.2022 - End of voting procedure
    * 17.10.2022 - Publication of interim result of voting procedure to participants
@@ -22,8 +21,8 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * End of year - Publication
      
 * Meetings/Events
-   * HL7.ch FHIR Telco: Wed, 12.10.2022, 2:00 PM - 3:00 PM
    * HL7.ch FHIR Telco: Wed, 26.10.2022, 2:00 PM - 3:00 PM
+   * HL7.ch FHIR Telco: Wed, 09.11.2022, 2:00 PM - 3:00 PM
    * [HL7.ch TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/): Tue, 15.11.2022, 2:00 PM - 5:00 PM
 
 * AOB
@@ -36,6 +35,33 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 ***
 
 ## History:
+
+### Wed, 28.09.2022, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+* CH Core STU3
+   * Teilnahme am elektronischen Patientendossier [#39](https://github.com/hl7ch/ch-core/issues/39)
+   * Extension EPR Time: Expand context (Michaela Ziegler, ahdis ag) [#150](https://github.com/hl7ch/ch-core/issues/150)
+
+* Ballot 2022 [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
+   * **STU Ballots**: CH Core (discussed during HL7.ch FHIR Telco), CH EMED, CH VACD
+   * **Informative Ballots**: CH EPR mHealth, CH EPR PPQm
+   * 29.09.2022 - End of voting procedure
+   * 17.10.2022 - Publication of interim result of voting procedure to participants
+   * 30.11.2022 - Publication of result of voting procedure, start of objection period
+   * 16.12.2022 - End of objection period
+   * End of year - Publication
+
+* AOB
+   * Narrative text
+      * IG publisher creates a narrative (if there is none), but not for Bundles with Composition (using liquid templates)
+      * [Narrative Text Generation](http://fhir.ch/ig/ch-vacd/generatenarrativetext.html) in CH VACD
+
+**Participants (12):**   
+Dmytro Rud, François von Kaenel, Gabriel Hess, Marcel Hanselmann, Michaela Ziegler, Oliver Egger, Patrick Jolo, Roeland Luykx, Rolf Oberholzer, Sébastien Treyvaud, Simon Walther, Walter Wellauer
+
+***
 
 ### Wed, 22.06.2022, 2:00 PM - 3:00 PM
 
