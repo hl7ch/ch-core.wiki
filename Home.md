@@ -9,7 +9,16 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 **Agenda:**
 
 * CH Core STU3
-   * ...
+   * Block voting (see issues on GitHub with [label 'block vote 12.10.2022'](https://github.com/hl7ch/ch-core/issues?q=is%3Aopen+is%3Aissue+label%3A%22block+vote+12.10.2022%22)):
+      * Profiling without impact on spec: [#152](https://github.com/hl7ch/ch-core/issues/152), [#159](https://github.com/hl7ch/ch-core/issues/159), [#176](https://github.com/hl7ch/ch-core/issues/176), [#173](https://github.com/hl7ch/ch-core/issues/173), [#170](https://github.com/hl7ch/ch-core/issues/170), [#161](https://github.com/hl7ch/ch-core/issues/161), [#160](https://github.com/hl7ch/ch-core/issues/160)
+      * Typos, dead links etc.: [#157](https://github.com/hl7ch/ch-core/issues/157), [#163](https://github.com/hl7ch/ch-core/issues/163), [#167](https://github.com/hl7ch/ch-core/issues/167)
+      * Research/clarification: [#174](https://github.com/hl7ch/ch-core/issues/174), [#156](https://github.com/hl7ch/ch-core/issues/156)
+      * Update examples and documentation: [#162](https://github.com/hl7ch/ch-core/issues/162), [#154](https://github.com/hl7ch/ch-core/issues/154), [#153](https://github.com/hl7ch/ch-core/issues/153)
+   * **Please be prepared for the block voting.** We would like to vote on the approval of these resolved issues (grouped by topic) at the telco without going into each of them individually, as they are issues that do not have a decisive impact on the Implementation Guide, but are merely improvements.
+      * To prepare yourself, you can look at the issue itself, the comments, the commits. At the end of each issue there is a short summary. The changes are published on a branch as CI build: http://build.fhir.org/ig/hl7ch/ch-core/branches/stu3-ballot_resolution/index.html.
+   * Issues to discuss @ telco:
+      * [#175](https://github.com/hl7ch/ch-core/issues/175) EPR in Title: why (Roeland Luykx (RALY GmbH)) 
+      * more will follow...
 
 * Ballot 2022 [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
    * **STU Ballots**: CH Core (discussed during HL7.ch FHIR Telco), CH EMED, CH VACD
