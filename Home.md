@@ -14,8 +14,13 @@ _Note: Agenda items from participants are very welcome and can be communicated i
       * Typos, dead links etc.: [#157](https://github.com/hl7ch/ch-core/issues/157), [#163](https://github.com/hl7ch/ch-core/issues/163), [#167](https://github.com/hl7ch/ch-core/issues/167)
       * Research/clarification: [#174](https://github.com/hl7ch/ch-core/issues/174), [#156](https://github.com/hl7ch/ch-core/issues/156)
       * Update examples and documentation: [#162](https://github.com/hl7ch/ch-core/issues/162), [#154](https://github.com/hl7ch/ch-core/issues/154), [#153](https://github.com/hl7ch/ch-core/issues/153)
+
    * **Please be prepared for the block voting.** We would like to vote on the approval of these resolved issues (grouped by topic) at the telco without going into each of them individually, as they are issues that do not have a decisive impact on the Implementation Guide, but are merely improvements.
       * To prepare yourself, you can look at the issue itself, the comments, the commits. At the end of each issue there is a short summary. The changes are published on a branch as CI build: http://build.fhir.org/ig/hl7ch/ch-core/branches/stu3-ballot_resolution/index.html.
+
+   * Feedback during the preparation phase:
+      * Patrick Jolo, 07.10.: Cannot participate in the telco. Concerning block voting agree with all adjustments.
+
    * Issues to discuss @ telco:
       * [#175](https://github.com/hl7ch/ch-core/issues/175) EPR in Title: why (Roeland Luykx (RALY GmbH)) 
       * more will follow...
