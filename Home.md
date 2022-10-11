@@ -20,6 +20,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
    * Feedback during the preparation phase:
       * Patrick Jolo, 07.10.: Cannot participate in the telco. Concerning block voting agree with all adjustments.
+      * Gabriel Hess, 10.10.: Agree with block vote, but typos to correct: [comment to #173](https://github.com/hl7ch/ch-core/issues/173#issuecomment-1274215248), [comment to #154](https://github.com/hl7ch/ch-core/issues/154#issuecomment-1274216611)
 
    * Issues to discuss @ telco:
       * [#175](https://github.com/hl7ch/ch-core/issues/175) EPR in Title: why (Roeland Luykx (RALY GmbH)) 
