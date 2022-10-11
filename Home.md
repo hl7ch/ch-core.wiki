@@ -23,9 +23,9 @@ _Note: Agenda items from participants are very welcome and can be communicated i
       * Gabriel Hess, 10.10.: Agree with block vote, but typos to correct: [comment to #173](https://github.com/hl7ch/ch-core/issues/173#issuecomment-1274215248), [comment to #154](https://github.com/hl7ch/ch-core/issues/154#issuecomment-1274216611)
 
    * Issues to [discuss @ telco](https://github.com/hl7ch/ch-core/issues?q=is%3Aopen+is%3Aissue+label%3A%22ready+for+telco%22):
-      * [#175](https://github.com/hl7ch/ch-core/issues/175) EPR in Title: why (Roeland Luykx (RALY GmbH)) 
-      * [#158](https://github.com/hl7ch/ch-core/issues/158) FHIR-Release, auf welches CH Core basiert (Emmanuel Eschmann)
       * [#172](https://github.com/hl7ch/ch-core/issues/172) Extension for Author (Roeland Luykx (RALY GmbH))
+      * [#158](https://github.com/hl7ch/ch-core/issues/158) FHIR-Release, auf welches CH Core basiert (Emmanuel Eschmann)
+      * [#175](https://github.com/hl7ch/ch-core/issues/175) EPR in Title: why (Roeland Luykx (RALY GmbH)) 
 
 * Ballot 2022 [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
    * **STU Ballots**: CH Core (discussed during HL7.ch FHIR Telco), CH EMED, CH VACD
