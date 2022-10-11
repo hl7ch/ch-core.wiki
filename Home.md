@@ -24,7 +24,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
    * Issues to discuss @ telco:
       * [#175](https://github.com/hl7ch/ch-core/issues/175) EPR in Title: why (Roeland Luykx (RALY GmbH)) 
-      * more will follow...
+      * [#158](https://github.com/hl7ch/ch-core/issues/158) FHIR-Release, auf welches CH Core basiert (Emmanuel Eschmann)
 
 * Ballot 2022 [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
    * **STU Ballots**: CH Core (discussed during HL7.ch FHIR Telco), CH EMED, CH VACD
