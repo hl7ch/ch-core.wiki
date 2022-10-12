@@ -4,40 +4,24 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 12.10.2022, 2:00 PM - 3:00 PM
+### Wed, 26.10.2022, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
 * CH Core STU3
-   * Block voting (see issues on GitHub with [label 'block vote 12.10.2022'](https://github.com/hl7ch/ch-core/issues?q=is%3Aopen+is%3Aissue+label%3A%22block+vote+12.10.2022%22)):
-      * Profiling without impact on spec: [#152](https://github.com/hl7ch/ch-core/issues/152), [#159](https://github.com/hl7ch/ch-core/issues/159), [#176](https://github.com/hl7ch/ch-core/issues/176), [#173](https://github.com/hl7ch/ch-core/issues/173), [#170](https://github.com/hl7ch/ch-core/issues/170), [#161](https://github.com/hl7ch/ch-core/issues/161), [#160](https://github.com/hl7ch/ch-core/issues/160)
-      * Typos, dead links etc.: [#157](https://github.com/hl7ch/ch-core/issues/157), [#163](https://github.com/hl7ch/ch-core/issues/163), [#167](https://github.com/hl7ch/ch-core/issues/167)
-      * Research/clarification: [#174](https://github.com/hl7ch/ch-core/issues/174), [#156](https://github.com/hl7ch/ch-core/issues/156)
-      * Update examples and documentation: [#162](https://github.com/hl7ch/ch-core/issues/162), [#154](https://github.com/hl7ch/ch-core/issues/154), [#153](https://github.com/hl7ch/ch-core/issues/153)
-
-   * **Please be prepared for the block voting.** We would like to vote on the approval of these resolved issues (grouped by topic) at the telco without going into each of them individually, as they are issues that do not have a decisive impact on the Implementation Guide, but are merely improvements.
-      * To prepare yourself, you can look at the issue itself, the comments, the commits. At the end of each issue there is a short summary. The changes are published on a branch as CI build: http://build.fhir.org/ig/hl7ch/ch-core/branches/stu3-ballot_resolution/index.html.
-
-   * Feedback during the preparation phase:
-      * Patrick Jolo, 07.10.: Cannot participate in the telco. Concerning block voting agree with all adjustments.
-      * Gabriel Hess, 10.10.: Agree with block vote, but typos to correct: [comment to #173](https://github.com/hl7ch/ch-core/issues/173#issuecomment-1274215248), [comment to #154](https://github.com/hl7ch/ch-core/issues/154#issuecomment-1274216611)
 
    * Issues to [discuss @ telco](https://github.com/hl7ch/ch-core/issues?q=is%3Aopen+is%3Aissue+label%3A%22ready+for+telco%22):
-      * [#172](https://github.com/hl7ch/ch-core/issues/172) Extension for Author (Roeland Luykx (RALY GmbH))
       * [#158](https://github.com/hl7ch/ch-core/issues/158) FHIR-Release, auf welches CH Core basiert (Emmanuel Eschmann)
       * [#175](https://github.com/hl7ch/ch-core/issues/175) EPR in Title: why (Roeland Luykx (RALY GmbH)) 
 
 * Ballot 2022 [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
    * **STU Ballots**: CH Core (discussed during HL7.ch FHIR Telco), CH EMED, CH VACD
    * **Informative Ballots**: CH EPR mHealth, CH EPR PPQm
-   * 29.09.2022 - End of voting procedure
-   * 17.10.2022 - Publication of interim result of voting procedure to participants
    * 30.11.2022 - Publication of result of voting procedure, start of objection period
    * 16.12.2022 - End of objection period
    * End of year - Publication
      
 * Meetings/Events
-   * HL7.ch FHIR Telco: Wed, 26.10.2022, 2:00 PM - 3:00 PM
    * HL7.ch FHIR Telco: Wed, 09.11.2022, 2:00 PM - 3:00 PM
    * [HL7.ch TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/): Tue, 15.11.2022, 2:00 PM - 5:00 PM
 
@@ -51,6 +35,32 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 ***
 
 ## History:
+
+### Wed, 12.10.2022, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+* CH Core STU3
+   * Block voting (see issues on GitHub with [label 'block vote 12.10.2022'](https://github.com/hl7ch/ch-core/issues?q=is%3Aopen+is%3Aissue+label%3A%22block+vote+12.10.2022%22)):
+      * Profiling without impact on spec: [#152](https://github.com/hl7ch/ch-core/issues/152), [#159](https://github.com/hl7ch/ch-core/issues/159), [#176](https://github.com/hl7ch/ch-core/issues/176), [#173](https://github.com/hl7ch/ch-core/issues/173), [#170](https://github.com/hl7ch/ch-core/issues/170), [#161](https://github.com/hl7ch/ch-core/issues/161), [#160](https://github.com/hl7ch/ch-core/issues/160)
+      * Typos, dead links etc.: [#157](https://github.com/hl7ch/ch-core/issues/157), [#163](https://github.com/hl7ch/ch-core/issues/163), [#167](https://github.com/hl7ch/ch-core/issues/167)
+      * Research/clarification: [#174](https://github.com/hl7ch/ch-core/issues/174), [#156](https://github.com/hl7ch/ch-core/issues/156)
+      * Update examples and documentation: [#162](https://github.com/hl7ch/ch-core/issues/162), [#154](https://github.com/hl7ch/ch-core/issues/154), [#153](https://github.com/hl7ch/ch-core/issues/153)
+   * Feedback during the preparation phase:
+      * Patrick Jolo, 07.10.: Cannot participate in the telco. Concerning block voting agree with all adjustments.
+      * Gabriel Hess, 10.10.: Agree with block vote, but typos to correct: [comment to #173](https://github.com/hl7ch/ch-core/issues/173#issuecomment-1274215248), [comment to #154](https://github.com/hl7ch/ch-core/issues/154#issuecomment-1274216611)
+
+   Block Vote 12.10.22: OK to resolve: Yes: 7 Abstain 0  No 0
+
+   * Issues to [discuss @ telco](https://github.com/hl7ch/ch-core/issues?q=is%3Aopen+is%3Aissue+label%3A%22ready+for+telco%22):
+      * [#172](https://github.com/hl7ch/ch-core/issues/172) Extension for Author (Roeland Luykx (RALY GmbH))
+        Yes 7, Abstain 0, No 0  
+
+
+* Participants (7)
+  
+Daniel Ratschiller, Gabriel Hess, Juerg Bleuer, Marcel Hanselmann, Michaela Ziegler, Oliver Egger, Miletic Marko
+
 
 ### Wed, 28.09.2022, 2:00 PM - 3:00 PM
 
