@@ -50,17 +50,17 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
       * Patrick Jolo, 07.10.: Cannot participate in the telco. Concerning block voting agree with all adjustments.
       * Gabriel Hess, 10.10.: Agree with block vote, but typos to correct: [comment to #173](https://github.com/hl7ch/ch-core/issues/173#issuecomment-1274215248), [comment to #154](https://github.com/hl7ch/ch-core/issues/154#issuecomment-1274216611)
 
-   Block Vote 12.10.22: OK to resolve: Yes: 7 Abstain 0  No 0
+   Block Vote 12.10.22: OK to resolve: Yes: 7 - Abstain: 0 - No: 0
 
    * Issues to [discuss @ telco](https://github.com/hl7ch/ch-core/issues?q=is%3Aopen+is%3Aissue+label%3A%22ready+for+telco%22):
       * [#172](https://github.com/hl7ch/ch-core/issues/172) Extension for Author (Roeland Luykx (RALY GmbH))
         Yes 7, Abstain 0, No 0  
 
 
-* Participants (7)
-  
+**Participants (7):**   
 Daniel Ratschiller, Gabriel Hess, Juerg Bleuer, Marcel Hanselmann, Michaela Ziegler, Oliver Egger, Miletic Marko
 
+***
 
 ### Wed, 28.09.2022, 2:00 PM - 3:00 PM
 
