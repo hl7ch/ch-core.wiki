@@ -9,12 +9,9 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 **Agenda:**
 
 * CH Core STU3
+   * ...
 
-   * Issues to [discuss @ telco](https://github.com/hl7ch/ch-core/issues?q=is%3Aopen+is%3Aissue+label%3A%22ready+for+telco%22):
-      * [#158](https://github.com/hl7ch/ch-core/issues/158) FHIR-Release, auf welches CH Core basiert (Emmanuel Eschmann)
-      * [#175](https://github.com/hl7ch/ch-core/issues/175) EPR in Title: why (Roeland Luykx (RALY GmbH)) 
-
-* Ballot 2022 [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
+* Ballot 2022 ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
    * **STU Ballots**: CH Core (discussed during HL7.ch FHIR Telco), CH EMED, CH VACD
    * **Informative Ballots**: CH EPR mHealth, CH EPR PPQm
    * 30.11.2022 - Publication of result of voting procedure, start of objection period
@@ -22,8 +19,8 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * End of year - Publication
      
 * Meetings/Events
-   * HL7.ch FHIR Telco: Wed, 09.11.2022, 2:00 PM - 3:00 PM
-   * [HL7.ch TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/): Tue, 15.11.2022, 2:00 PM - 5:00 PM
+   * [HL7.ch TC Meeting, online](https://www.hl7.ch/de/aktuell/veranstaltungen/): Tue, 15.11.2022, 2:00 PM - 5:00 PM
+   * HL7.ch FHIR Telco: Wed, 23.11.2022, 2:00 PM - 3:00 PM
 
 * AOB
 
@@ -35,6 +32,29 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 ***
 
 ## History:
+
+### Wed, 26.10.2022, 2:00 PM - 3:00 PM
+
+* CH Core STU3
+   * Issues to [discuss @ telco](https://github.com/hl7ch/ch-core/issues?q=is%3Aopen+is%3Aissue+label%3A%22ready+for+telco%22):
+      * [#158](https://github.com/hl7ch/ch-core/issues/158) FHIR-Release, auf welches CH Core basiert (Emmanuel Eschmann)
+      * [#175](https://github.com/hl7ch/ch-core/issues/175) EPR in Title: why (Roeland Luykx (RALY GmbH)) 
+
+* Ballot 2022 [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
+   * **STU Ballots**: CH Core (discussed during HL7.ch FHIR Telco), CH EMED, CH VACD
+   * **Informative Ballots**: CH EPR mHealth, CH EPR PPQm
+   * 30.11.2022 - Publication of result of voting procedure, start of objection period
+   * 16.12.2022 - End of objection period
+   * End of year - Publication
+
+* Meetings/Events
+   * ~HL7.ch FHIR Telco: Wed, 09.11.2022, 2:00 PM - 3:00 PM~ CANCELED
+   * [HL7.ch TC Meeting, online](https://www.hl7.ch/de/aktuell/veranstaltungen/): Tue, 15.11.2022, 2:00 PM - 5:00 PM
+
+**Participants (10):**   
+Juerg Bleuer, Oliver Egger, Emmanuel Eschmann, Marcel Hanselmann, Gabriel Hess, Daniel Ratschiller, Dmytro Rud, Fabian Schwarzer, Walter Wellauer, Michaela Ziegler
+
+***
 
 ### Wed, 12.10.2022, 2:00 PM - 3:00 PM
 
