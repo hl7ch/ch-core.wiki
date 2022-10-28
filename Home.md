@@ -4,7 +4,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 26.10.2022, 2:00 PM - 3:00 PM
+### Wed, 23.11.2022, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
@@ -19,8 +19,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * End of year - Publication
      
 * Meetings/Events
-   * [HL7.ch TC Meeting, online](https://www.hl7.ch/de/aktuell/veranstaltungen/): Tue, 15.11.2022, 2:00 PM - 5:00 PM
-   * HL7.ch FHIR Telco: Wed, 23.11.2022, 2:00 PM - 3:00 PM
+   * HL7.ch FHIR Telco: Wed, 7.12.2022, 2:00 PM - 3:00 PM
 
 * AOB
 
