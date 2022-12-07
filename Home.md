@@ -4,7 +4,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 7.12.2022, 2:00 PM - 3:00 PM, 2:00 PM - 3:00 PM
+### Wed, 21.12.2022, 2:00 PM - 3:00 PM, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
@@ -12,14 +12,12 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * ...
 
 * Ballot 2022 ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
-   * **STU Ballots**: CH Core (discussed during HL7.ch FHIR Telco), CH EMED, CH VACD
-   * **Informative Ballots**: CH EPR mHealth, CH EPR PPQm
    * 30.11.2022 - Publication of result of voting procedure, start of objection period
    * 16.12.2022 - End of objection period
    * End of year - Publication
      
 * Meetings/Events
-   * HL7.ch FHIR Telco: Wed, 21.12.2022, 2:00 PM - 3:00 PM
+   * HL7.ch FHIR Telco: Wed, 18.1.2023, 2:00 PM - 3:00 PM
 
 * AOB
 
