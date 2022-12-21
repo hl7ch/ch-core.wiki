@@ -1,6 +1,6 @@
 See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?#!forum/hl7ch-fhir) and on [fhir zulip switzerland channel](https://chat.fhir.org/#narrow/stream/214781-switzerland).
 
-_Note: Agenda items from participants are very welcome and can be communicated in advance to Oliver Egger, Technical Manager HL7.ch (oliver.egger@ahdis.ch)._
+_Note: Agenda items from participants are very welcome and can be communicated in advance to Oliver Egger, project manager FHIR working group (oliver.egger@ahdis.ch)._
 
 ## HL7.ch FHIR Telco
 
