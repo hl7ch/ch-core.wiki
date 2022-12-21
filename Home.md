@@ -4,18 +4,14 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 21.12.2022, 2:00 PM - 3:00 PM, 2:00 PM - 3:00 PM
+### Wed, 18.01.2023, 2:00 PM - 3:00 PM, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
-* CH Core STU3
-   * Publication [CH Core STU3](http://fhir.ch/ig/ch-core/index.html) and new version [CH EPR Term](https://fhir.ch/ig/ch-epr-term/index.html)
-
-* Ballot 2022 ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
-   * Ballot finished, no objections, CH EMED STU3 & CH VACD STU3 will also be published on fhir.ch today
+* CH Core
      
 * Meetings/Events
-   * HL7.ch FHIR Telco: Wed, 18.1.2023, 2:00 PM - 3:00 PM
+   * HL7.ch FHIR Telco: Wed, 01.02.2023, 2:00 PM - 3:00 PM
 
 * AOB
 
@@ -28,6 +24,25 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 ***
 
 ## History:
+### Wed, 21.12.2022, 2:00 PM - 3:00 PM, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+* CH Core STU3
+   * Publication [CH Core STU3](http://fhir.ch/ig/ch-core/index.html) and new version [CH EPR Term](https://fhir.ch/ig/ch-epr-term/index.html)
+
+* Ballot 2022 ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
+   * Ballot finished, no objections, [CH EMED STU3](http://fhir.ch/ig/ch-emed/index.html) & [CH VACD STU3](http://fhir.ch/ig/ch-vacd/index.html) will also be published on fhir.ch today
+     
+* Meetings/Events
+   * HL7.ch FHIR Telco: Wed, 18.1.2023, 2:00 PM - 3:00 PM
+
+* AOB
+
+**Participants (10):**   
+Daniel Ratschiller, Dmytro Rud, Emmanuel Eschmann, Fabian Schwarzer, François von Kaenel, Gabriel Hess, Marcel Hanselmann, Michaela Ziegler, Oliver Egger, Walter Wellauer
+
+***
 
 ### Wed, 26.10.2022, 2:00 PM - 3:00 PM
 
