@@ -9,17 +9,16 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 **Agenda:**
 
 * CH Core STU3
-   * ...
+   * Publication [CH Core STU3](http://fhir.ch/ig/ch-core/index.html) and new version [CH EPR Term](https://fhir.ch/ig/ch-epr-term/index.html)
 
 * Ballot 2022 ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
-   * 30.11.2022 - Publication of result of voting procedure, start of objection period
-   * 16.12.2022 - End of objection period
-   * End of year - Publication
+   * Ballot finished, no objections, CH EMED STU3 & CH VACD STU3 will also be published on fhir.ch today
      
 * Meetings/Events
    * HL7.ch FHIR Telco: Wed, 18.1.2023, 2:00 PM - 3:00 PM
 
 * AOB
+
 
 _**Google Meet:**_   
 _[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
