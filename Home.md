@@ -22,23 +22,23 @@ _Note: Agenda items from participants are very welcome and can be communicated i
   Ballots: CH Core, CH EMED, CH VACD, open for other ballots
   Informative Ballots: CH EPR mHealth?
   
-  21.06.2022 - Announcement of voting procedure, ballot, TC Meeting, Newsletter
+  21.06.2023 - Announcement of voting procedure, ballot, TC Meeting, Newsletter
   
-  23.06.2022 - IG delivery
+  23.06.2023 - IG delivery
 
-  30.06.2022 - Publication of FHIR IG's
+  30.06.2023 - Publication of FHIR IG's
 
-  06.08.2022 - End of registration for voting
+  06.08.2023 - End of registration for voting
 
-  07.08.2022 - Start of ballot
+  07.08.2023 - Start of ballot
 
-  30.09.2022 - End of voting procedure
+  30.09.2023 - End of voting procedure
 
-  16.10.2022 - Publication of interim result of voting procedure to participants
+  16.10.2023 - Publication of interim result of voting procedure to participants
 
-  30.11.2022 - Publication of result of voting procedure, start of objection period
+  30.11.2023 - Publication of result of voting procedure, start of objection period
 
-  15.12.2022 - End of objection period
+  15.12.2023 - End of objection period
 
   End of year - Publication
      
