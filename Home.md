@@ -4,46 +4,37 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 18.01.2023, 2:00 PM - 3:00 PM, 2:00 PM - 3:00 PM
+### Wed, 01.02.2023, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
 * Introduction
 
-* CH Core
-  * New version STU3 3.0.0 published http://fhir.ch/ig/ch-core/index.html, see [history](http://fhir.ch/ig/ch-core/history.html), also new version of [CH EPR Term 2.0.8](http://fhir.ch/ig/ch-epr-term/index.html)
-  * Work on next version, open issues: [issues](https://github.com/hl7ch/ch-core/issues), please put an issue on the agenda for our calls (send an e-mail before) if you want to have an issue discussed during the call 
-     * CH Core Composition EPR: Relax information recipient cardinality [#188](https://github.com/hl7ch/ch-core/issues/188)
-     * Erweiterung der line um die iso21090-ADXP-streetName [#195](https://github.com/hl7ch/ch-core/issues/195)
+* CH Core - Work on next version
+   * ([Open issues](https://github.com/hl7ch/ch-core/issues)) - Please put an issue on the agenda for our calls (send an e-mail before) if you want to have an issue discussed during the call. 
+   * 
 
 
-* Ballot 2023 preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf)
-
-  Ballots: CH Core, CH EMED, CH VACD, open for other ballots
-  Informative Ballots: CH EPR mHealth?
-  
-  21.06.2023 - Announcement of voting procedure, ballot, TC Meeting, Newsletter
-  
-  23.06.2023 - IG delivery
-
-  30.06.2023 - Publication of FHIR IG's
-
-  06.08.2023 - End of registration for voting
-
-  07.08.2023 - Start of ballot
-
-  30.09.2023 - End of voting procedure
-
-  16.10.2023 - Publication of interim result of voting procedure to participants
-
-  30.11.2023 - Publication of result of voting procedure, start of objection period
-
-  15.12.2023 - End of objection period
-
-  End of year - Publication
+* Ballot 2023 (preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
+   * Ballots: CH Core, CH EMED, CH VACD, open for other ballots
+   * Informative Ballots: CH EPR mHealth?
+   * Timetable
+     21.06.2023 - Announcement of voting procedure, ballot, TC Meeting, Newsletter   
+     23.06.2023 - IG delivery   
+     30.06.2023 - Publication of FHIR IG's   
+     06.08.2023 - End of registration for voting   
+     07.08.2023 - Start of ballot   
+     30.09.2023 - End of voting procedure    
+     16.10.2023 - Publication of interim result of voting procedure to participants   
+     30.11.2023 - Publication of result of voting procedure, start of objection period   
+     15.12.2023 - End of objection period   
+     End of year - Publication   
      
 * Meetings/Events
-   * HL7.ch FHIR Telco: Wed, 01.02.2023, 2:00 PM - 3:00 PM
+   * HL7.ch FHIR Telco: Wed, 01.03.2023, 2:00 PM - 3:00 PM
+   * HL7 FHIR Connectathon: May 6, 2023 to May 7, 2023 (New Orleans, Louisiana)
+   * HL7 Working Group Meeting: May 8, 2023 to May 12, 2023 (New Orleans, Louisiana)
+   * [HL7 FHIR DevDays](https://www.devdays.com/): Jun 6, 2023 to Jun 9, 2023 (Amsterdam | Hybrid Edition)
 
 * AOB
 
@@ -56,9 +47,43 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 ***
 
 ## History:
-### Wed, 21.12.2022, 2:00 PM - 3:00 PM, 2:00 PM - 3:00 PM
 
-**Agenda:**
+### Wed, 18.01.2023, 2:00 PM - 3:00 PM
+
+* CH Core
+  * New version STU3 3.0.0 published http://fhir.ch/ig/ch-core/index.html, see [history](http://fhir.ch/ig/ch-core/history.html), also new version of [CH EPR Term 2.0.8](http://fhir.ch/ig/ch-epr-term/index.html)
+  * Work on next version, open issues: [issues](https://github.com/hl7ch/ch-core/issues), please put an issue on the agenda for our calls (send an e-mail before) if you want to have an issue discussed during the call 
+     * CH Core Composition EPR: Relax information recipient cardinality [#188](https://github.com/hl7ch/ch-core/issues/188)
+     * Erweiterung der line um die iso21090-ADXP-streetName [#195](https://github.com/hl7ch/ch-core/issues/195)
+
+
+* Ballot 2023 (preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
+   * Ballots: CH Core, CH EMED, CH VACD, open for other ballots
+   * Informative Ballots: CH EPR mHealth?
+   * Draft timetable (not yet confirmed with HL7 board)   
+  21.06.2023 - Announcement of voting procedure, ballot, TC Meeting, Newsletter   
+  23.06.2023 - IG delivery   
+  30.06.2023 - Publication of FHIR IG's   
+  06.08.2023 - End of registration for voting   
+  07.08.2023 - Start of ballot   
+  30.09.2023 - End of voting procedure    
+  16.10.2023 - Publication of interim result of voting procedure to participants   
+  30.11.2023 - Publication of result of voting procedure, start of objection period   
+  15.12.2023 - End of objection period   
+  End of year - Publication   
+     
+* Meetings/Events
+   * HL7.ch FHIR Telco: Wed, 01.02.2023, 2:00 PM - 3:00 PM
+
+* AOB
+
+**Participants (10):**   
+Dmytro Rud, Emmanuel Eschmann, Fabian Schwarzer, Gabriel Hess, Marko Miletic, Michaela Ziegler, Oliver Egger, Patrick Jolo, Rolf Oberholzer, Walter Wellauer   
+_Entschuldigt: François von Kaenel_
+
+***
+
+### Wed, 21.12.2022, 2:00 PM - 3:00 PM, 2:00 PM - 3:00 PM
 
 * CH Core STU3
    * Publication [CH Core STU3](http://fhir.ch/ig/ch-core/index.html) and new version [CH EPR Term](https://fhir.ch/ig/ch-epr-term/index.html)
