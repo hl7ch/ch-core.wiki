@@ -9,6 +9,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 **Agenda:**
 
 * Introduction
+   * National Implementation Guides [Overview](https://confluence.hl7.org/display/IC/National+IG+Implementations), present and fill out field for Swiss IG
 
 * CH Core - Work on next version
    * ([Open issues](https://github.com/hl7ch/ch-core/issues)) - Please put an issue on the agenda for our calls (send an e-mail before) if you want to have an issue discussed during the call. 
