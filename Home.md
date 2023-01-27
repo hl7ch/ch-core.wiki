@@ -14,6 +14,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 * CH Core - Work on next version
    * ([Open issues](https://github.com/hl7ch/ch-core/issues)) - Please put an issue on the agenda for our calls (send an e-mail before) if you want to have an issue discussed during the call. 
    * [#200](https://github.com/hl7ch/ch-core/issues/200): no 'fixedValues' for display values to avoid warnings in validation
+   * [#194](https://github.com/hl7ch/ch-core/issues/194): relax cardinality of Composition.attester:legalAuthenticator.time
 
 
 * Ballot 2023 (preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
