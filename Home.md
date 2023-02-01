@@ -8,6 +8,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 **Agenda:**
 
+
 * Introduction
    * National Implementation Guides [Overview](https://confluence.hl7.org/display/IC/National+IG+Implementations), present and fill out field for Swiss IG
 
@@ -40,6 +41,11 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * [HL7 FHIR DevDays](https://www.devdays.com/): Jun 6, 2023 to Jun 9, 2023 (Amsterdam | Hybrid Edition)
 
 * AOB
+
+**Participants (10):**   
+Beat Heggli, Daniel Ratschiller, Dmytro Rud, Emmanuel Eschmann, Gabriel Hess, Lucas Antelo, Marcel Hanselmann, Miletic Marco, 
+Patrick Jolo, Roeland Luykx, Walter Wellauer
+_Entschuldigt: François von Kaenel_
 
 
 _**Google Meet:**_   
