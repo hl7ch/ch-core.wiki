@@ -42,8 +42,8 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 * AOB
 
-**Participants (10):**   
-Beat Heggli, Daniel Ratschiller, Dmytro Rud, Emmanuel Eschmann, Gabriel Hess, Lucas Antelo, Marcel Hanselmann, Miletic Marco, 
+**Participants (12):**   
+Beat Heggli, Daniel Ratschiller, Dmytro Rud, Emmanuel Eschmann, Oliver Egger, Gabriel Hess, Lucas Antelo, Marcel Hanselmann, Miletic Marco, 
 Patrick Jolo, Roeland Luykx, Walter Wellauer
 _Entschuldigt: François von Kaenel_
 
