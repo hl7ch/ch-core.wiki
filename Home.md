@@ -4,10 +4,49 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 01.02.2023, 2:00 PM - 3:00 PM
+### Wed, 01.03.2023, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
+* CH Core - Work on next version
+   * [Open issues](https://github.com/hl7ch/ch-core/issues) - Please put an issue on the agenda for our calls (send an e-mail before) if you want to have an issue discussed during the call. 
+
+
+* Ballot 2023 (preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
+   * Ballots: CH Core, CH EMED, CH VACD, open for other ballots
+   * Informative Ballots: CH EPR mHealth?
+   * Timetable   
+     21.06.2023 - Announcement of voting procedure, ballot, TC Meeting, Newsletter   
+     23.06.2023 - IG delivery   
+     30.06.2023 - Publication of FHIR IG's   
+     06.08.2023 - End of registration for voting   
+     07.08.2023 - Start of ballot   
+     30.09.2023 - End of voting procedure    
+     16.10.2023 - Publication of interim result of voting procedure to participants   
+     30.11.2023 - Publication of result of voting procedure, start of objection period   
+     15.12.2023 - End of objection period   
+     End of year - Publication   
+     
+* Meetings/Events
+   * **HL7.ch FHIR Telco**: Wed, 15.03.2023, 2:00 PM - 3:00 PM
+   * HL7 FHIR Connectathon: May 6, 2023 to May 7, 2023 (New Orleans, Louisiana)
+   * HL7 Working Group Meeting: May 8, 2023 to May 12, 2023 (New Orleans, Louisiana)
+   * [HL7 FHIR DevDays](https://www.devdays.com/): Jun 6, 2023 to Jun 9, 2023 (Amsterdam | Hybrid Edition)
+
+* AOB
+
+
+
+_**Google Meet:**_   
+_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
+_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
+_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+
+***
+
+## History:
+
+### Wed, 01.02.2023, 2:00 PM - 3:00 PM
 
 * Introduction
    * National Implementation Guides [Overview](https://confluence.hl7.org/display/IC/National+IG+Implementations), present and fill out field for Swiss IG
@@ -44,18 +83,10 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 **Participants (12):**   
 Beat Heggli, Daniel Ratschiller, Dmytro Rud, Emmanuel Eschmann, Oliver Egger, Gabriel Hess, Lucas Antelo, Marcel Hanselmann, Miletic Marco, 
-Patrick Jolo, Roeland Luykx, Walter Wellauer
+Patrick Jolo, Roeland Luykx, Walter Wellauer   
 _Entschuldigt: François von Kaenel_
 
-
-_**Google Meet:**_   
-_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
-_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
-_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
-
 ***
-
-## History:
 
 ### Wed, 18.01.2023, 2:00 PM - 3:00 PM
 
