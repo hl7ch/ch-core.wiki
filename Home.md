@@ -12,7 +12,8 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * [Open issues](https://github.com/hl7ch/ch-core/issues) - Please put an issue on the agenda for our calls (send an e-mail before) if you want to have an issue discussed during the call. 
    * [#31](https://github.com/hl7ch/ch-core/issues/31): Duplicated identifier elements in the snapshot table
    * [#193](https://github.com/hl7ch/ch-core/issues/193): Remove CDA elements
-
+   * [Improve acronyms definition #206](https://github.com/hl7ch/ch-core/issues/206)
+   * [Patient: cardinality of EPR-SPID and AHVN13 #191](https://github.com/hl7ch/ch-core/issues/191)
 
 * Ballot 2023 (preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
    * Ballots: CH Core, CH EMED, CH VACD, open for other ballots
