@@ -16,7 +16,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * [Patient: cardinality of EPR-SPID and AHVN13 #191](https://github.com/hl7ch/ch-core/issues/191)
 
 * Ballot 2023 (preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
-   * Ballots: CH Core, CH EMED, CH VACD, open for other ballots
+   * Ballots: CH Core, CH EMED, CH VACD open for other ballots
    * Informative Ballots: CH EPR mHealth?
    * Timetable   
      21.06.2023 - Announcement of voting procedure, ballot, TC Meeting, Newsletter   
