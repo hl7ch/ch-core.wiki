@@ -12,7 +12,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * [Open issues](https://github.com/hl7ch/ch-core/issues) - Please put an issue on the agenda for our calls (send an e-mail before) if you want to have an issue discussed during the call. 
 
 * Ballot 2023 (preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
-   * Ballots planned for: CH Core, CH EMED, CH VACD, CH ORF, CH LAB-Order, CH RAD-Order, CH eTOC  open for other ballots
+   * Ballots planned for: CH Core, CH EMED, CH VACD, CH ORF, CH LAB-Order, CH RAD-Order, CH eTOC open for other ballots
    * Informative Ballots: CH EPR mHealth?
    * Timetable   
      21.06.2023 - Announcement of voting procedure, ballot, TC Meeting, Newsletter   
@@ -80,9 +80,12 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
    * [HL7 FHIR DevDays](https://www.devdays.com/): Jun 6, 2023 to Jun 9, 2023 (Amsterdam | Hybrid Edition)
 
 * AOB
-   * Walter: Publikation Ende Juni ist zu später, falls bis am Projectathon implementiert werden. Nach SAFE müsste es 3 Monate vorher zu sein (Ende März). Vorschlag separater Projectathon mit Austasuchformaten. 
+   * Walter: Publikation Ende Juni ist zu spät, falls bis am Projectathon implementiert werden. Nach SAFE müsste es 3 Monate vorher sein (Ende März). Vorschlag separater Projectathon mit Austauschformaten. 
 
-Participants (12): Gabriel Hess, Emmanuel Eschmann, Marcel Hanselmann, Lucas Antelo, Dmytro Rud, Marko Miletic, Daniel Ratschiller, Patrick Jolo, Fabian Schwarzer, Walter Wellauer, Valentin F, Oliver Egger
+**Participants (12):**   
+Gabriel Hess, Emmanuel Eschmann, Marcel Hanselmann, Lucas Antelo, Dmytro Rud, Marko Miletic, Daniel Ratschiller, Patrick Jolo, Fabian Schwarzer, Walter Wellauer, Valentin F, Oliver Egger
+
+***
 
 ### Wed, 01.02.2023, 2:00 PM - 3:00 PM
 
