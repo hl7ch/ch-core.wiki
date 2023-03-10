@@ -11,6 +11,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 * CH Core - Work on next version
    * [Open issues](https://github.com/hl7ch/ch-core/issues) - Please put an issue on the agenda for our calls (send an e-mail before) if you want to have an issue discussed during the call. 
    * [#205](https://github.com/hl7ch/ch-core/issues/205): CH Core Patient - HL7 v2 Mapping (Marcel Hanselmann)
+   * [#181](https://github.com/hl7ch/ch-core/issues/181): eCH updates? **=> no updates at the moment**
 
 * Ballot 2023 (preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
    * Ballots planned for: CH Core, CH EMED, CH VACD, CH ORF, CH LAB-Order, CH RAD-Order, CH eTOC open for other ballots
