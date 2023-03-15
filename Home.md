@@ -4,12 +4,54 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 15.03.2023, 2:00 PM - 3:00 PM
+### Wed, 12.04.2023, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
 * CH Core - Work on next version
    * [Open issues](https://github.com/hl7ch/ch-core/issues) - Please put an issue on the agenda for our calls (send an e-mail before) if you want to have an issue discussed during the call. 
+
+* Ballot 2023 (preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
+   * Ballots planned for: CH Core, CH EMED, CH VACD, CH ORF, CH LAB-Order, CH RAD-Order, CH eTOC open for other ballots
+   * Informative Ballots: CH EPR mHealth?
+   * Timetable   
+     21.06.2023 - Announcement of voting procedure, ballot, TC Meeting, Newsletter   
+     23.06.2023 - IG delivery   
+     30.06.2023 - Publication of FHIR IG's   
+     06.08.2023 - End of registration for voting   
+     07.08.2023 - Start of ballot   
+     30.09.2023 - End of voting procedure    
+     16.10.2023 - Publication of interim result of voting procedure to participants   
+     30.11.2023 - Publication of result of voting procedure, start of objection period   
+     15.12.2023 - End of objection period   
+     End of year - Publication   
+     
+* Meetings/Events
+   * HL7.ch 30.3 assembly: https://www.hl7.ch/de/aktuell/veranstaltungen/mitgliederversammlung-2023/
+   * **HL7.ch FHIR Telco**: Wed, 26.04.2023, 2:00 PM - 3:00 PM
+   * HL7 FHIR Connectathon: May 6, 2023 to May 7, 2023 (New Orleans, Louisiana)
+   * [HL7 Working Group Meeting](https://www.hl7.org/events/workgroupmeetings.cfm?ref=nav): May 8, 2023 to May 12, 2023 (New Orleans, Louisiana)
+   * [HL7 FHIR DevDays](https://www.devdays.com/): Jun 6, 2023 to Jun 9, 2023 (Amsterdam | Hybrid Edition)
+   * [EPR Projectathon](https://www.e-health-suisse.ch/technik-semantik/epd-projectathon/epd-projectathon-2023.html): 11.-15.09.2023 (Bern)
+
+* AOB
+
+
+
+_**Google Meet:**_   
+_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
+_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
+_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+
+***
+
+## History:
+
+### Wed, 15.03.2023, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+* CH Core - Work on next version
    * [#205](https://github.com/hl7ch/ch-core/issues/205): CH Core Patient - HL7 v2 Mapping (Marcel Hanselmann)
    * [#181](https://github.com/hl7ch/ch-core/issues/181): eCH updates? **=> no updates at the moment**
    * [#204](https://github.com/hl7ch/ch-core/issues/204): Define slices for ContactPoint according eCH-0046
@@ -30,25 +72,23 @@ _Note: Agenda items from participants are very welcome and can be communicated i
      End of year - Publication   
      
 * Meetings/Events
-   * HL7.ch 30.3 assembly: https://www.hl7.ch/de/aktuell/veranstaltungen/mitgliederversammlung-2023/
+   * HL7.ch Assembly: 30.03.2023 => https://www.hl7.ch/de/aktuell/veranstaltungen/mitgliederversammlung-2023/
    * **HL7.ch FHIR Telco**: Wed, 12.04.2023, 2:00 PM - 3:00 PM
    * HL7 FHIR Connectathon: May 6, 2023 to May 7, 2023 (New Orleans, Louisiana)
    * [HL7 Working Group Meeting](https://www.hl7.org/events/workgroupmeetings.cfm?ref=nav): May 8, 2023 to May 12, 2023 (New Orleans, Louisiana)
    * [HL7 FHIR DevDays](https://www.devdays.com/): Jun 6, 2023 to Jun 9, 2023 (Amsterdam | Hybrid Edition)
 
 * AOB
+   * Lucas: Was sind die Bemühungen um eCH mit FHIR zu kombinieren?
+      * eCH definiert diverse Standards, die nur teilweise für das Gesundheitswesen relevant sind. Daher werden nur die relevanten Elemente in CH Core abgebildet.
+      * Der eCH-Standard für das Rettungsprotokoll basiert auf FHIR.
+      * CH EMED und CH VACD werden bei eCH eingegeben.
+      * Ausschreibungen seitens Behörden können verlangen, dass die eCH-Standards berücksichtigt werden. Daher wird eCH auch in den Schweizer FHIR-Spezifikationen berücksichtigt, dass man die Möglichkeit hat, etwas entsprechendes in FHIR umzusetzen und dieser Anforderung gerecht zu werden.
 
-
-
-_**Google Meet:**_   
-_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
-_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
-_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+**Participants (9):**   
+Daniel Ratschiller, Dmytro Rud, Fabian Schwarzer, Oliver Egger, Gabriel Hess, Lucas Antelo, Marcel Hanselmann, Michaela Ziegler, Patrick Jolo 
 
 ***
-
-## History:
-
 
 ### Wed, 01.03.2023, 2:00 PM - 3:00 PM
 
