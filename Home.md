@@ -27,11 +27,11 @@ _Note: Agenda items from participants are very welcome and can be communicated i
      End of year - Publication   
      
 * Meetings/Events
-   * HL7.ch 30.3 assembly: https://www.hl7.ch/de/aktuell/veranstaltungen/mitgliederversammlung-2023/
    * **HL7.ch FHIR Telco**: Wed, 26.04.2023, 2:00 PM - 3:00 PM
    * HL7 FHIR Connectathon: May 6, 2023 to May 7, 2023 (New Orleans, Louisiana)
    * [HL7 Working Group Meeting](https://www.hl7.org/events/workgroupmeetings.cfm?ref=nav): May 8, 2023 to May 12, 2023 (New Orleans, Louisiana)
    * [HL7 FHIR DevDays](https://www.devdays.com/): Jun 6, 2023 to Jun 9, 2023 (Amsterdam | Hybrid Edition)
+   * HL7.ch TC Meeting: Tue, 27.06.2023, 2:00 PM - 5:00 PM
    * [EPR Projectathon](https://www.e-health-suisse.ch/technik-semantik/epd-projectathon/epd-projectathon-2023.html): 11.-15.09.2023 (Bern)
 
 * AOB
