@@ -13,7 +13,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * [#213](https://github.com/hl7ch/ch-core/issues/213): fixed reason for broken links in derived IGs
    * [#215](https://github.com/hl7ch/ch-core/issues/215): relax binding strength of value sets
    * [#217](https://github.com/hl7ch/ch-core/issues/217): define language in instance to be able to validate designation values
-   * [#18 CH EPR Term](https://github.com/hl7ch/ch-epr-term/issues/18): [SCT Swiss extension](https://browser.ihtsdotools.org/?perspective=full&conceptId1=2011000195101&edition=MAIN/SNOMEDCT-CH/2022-12-07&release=&languages=en,fr,de,it&latestRedirect=false) is now registered on the TX-Server. To be able to validate the translated codes, you should specify the Swiss extension in the `coding.version` element, see example [here](http://build.fhir.org/ig/hl7ch/ch-emed/branches/issue224_sct-ch-ext/Composition-2-6-Composition.json.html).
+   * [#18 CH EPR Term](https://github.com/hl7ch/ch-epr-term/issues/18): [SCT Swiss extension](https://browser.ihtsdotools.org/?perspective=full&conceptId1=2011000195101&edition=MAIN/SNOMEDCT-CH/2022-12-07&release=&languages=en,fr,de,it&latestRedirect=false) is now registered on the TX-Server. To be able to validate the Swiss and translated codes, you should specify the Swiss extension in the `coding.version` element, see example [here](http://build.fhir.org/ig/hl7ch/ch-emed/branches/issue224_sct-ch-ext/Composition-2-6-Composition.json.html).
    * FYI: IG _WentFSH_ (mixed IG) 🐟 
 
 
