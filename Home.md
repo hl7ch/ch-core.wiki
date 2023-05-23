@@ -23,9 +23,9 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 * Ballot 2023 (preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
    * Ballots planned for: CH Core, CH EMED, CH VACD, CH ORF, CH LAB-Order, CH RAD-Order, CH eTOC open for other ballots
    * Informative Ballots: CH EPR mHealth, CH EPR PPQm
-   * Timetable   
-     21.06.2023 - Announcement of voting procedure, ballot, TC Meeting, Newsletter   
+   * Timetable    
      23.06.2023 - IG delivery   
+     27.06.2023 - TC meeting: Announcement of voting procedure, ballot, newsletter     
      30.06.2023 - Publication of FHIR IG's   
      06.08.2023 - End of registration for voting   
      07.08.2023 - Start of ballot   
