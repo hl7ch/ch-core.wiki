@@ -16,6 +16,9 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * [#18 CH EPR Term](https://github.com/hl7ch/ch-epr-term/issues/18): [SCT Swiss extension](https://browser.ihtsdotools.org/?perspective=full&conceptId1=2011000195101&edition=MAIN/SNOMEDCT-CH/2022-12-07&release=&languages=en,fr,de,it&latestRedirect=false) is now registered on the TX-Server. To be able to validate the Swiss and translated codes, you should specify the Swiss extension in the `coding.version` element, see example [here](http://build.fhir.org/ig/hl7ch/ch-emed/branches/issue224_sct-ch-ext/Composition-2-6-Composition.json.html).
    * FYI: IG _WentFSH_ (mixed IG) 🐟 
 
+* CH EPR Term
+   * June version ([#20](https://github.com/hl7ch/ch-epr-term/issues/19))
+   * July version ([#19](https://github.com/hl7ch/ch-epr-term/issues/19))
 
 * Ballot 2023 (preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
    * Ballots planned for: CH Core, CH EMED, CH VACD, CH ORF, CH LAB-Order, CH RAD-Order, CH eTOC open for other ballots
@@ -33,9 +36,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
      End of year - Publication   
      
 * Meetings/Events
-   * **HL7.ch FHIR Telco**: Wed, 26.04.2023, 2:00 PM - 3:00 PM
-   * HL7 FHIR Connectathon: May 6, 2023 to May 7, 2023 (New Orleans, Louisiana)
-   * [HL7 Working Group Meeting](https://www.hl7.org/events/workgroupmeetings.cfm?ref=nav): May 8, 2023 to May 12, 2023 (New Orleans, Louisiana)
+   * **HL7.ch FHIR Telco**: Wed, 21.06.2023, 2:00 PM - 3:00 PM
    * [HL7 FHIR DevDays](https://www.devdays.com/): Jun 6, 2023 to Jun 9, 2023 (Amsterdam | Hybrid Edition)
    * HL7.ch TC Meeting: Tue, 27.06.2023, 2:00 PM - 5:00 PM
    * [EPR Projectathon](https://www.e-health-suisse.ch/technik-semantik/epd-projectathon/epd-projectathon-2023.html): 11.-15.09.2023 (Bern)
