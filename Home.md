@@ -4,21 +4,12 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 24.05.2023, 2:00 PM - 3:00 PM
+### Wed, 21.06.2023, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
 * CH Core - Work on next version
    * [Open issues](https://github.com/hl7ch/ch-core/issues) - Please put an issue on the agenda for our calls (send an e-mail before) if you want to have an issue discussed during the call. 
-   * [#213](https://github.com/hl7ch/ch-core/issues/213): fixed reason for broken links in derived IGs
-   * [#215](https://github.com/hl7ch/ch-core/issues/215): relax binding strength of value sets
-   * [#217](https://github.com/hl7ch/ch-core/issues/217): define language in instance to be able to validate designation values
-   * [#18 CH EPR Term](https://github.com/hl7ch/ch-epr-term/issues/18): [SCT Swiss extension](https://browser.ihtsdotools.org/?perspective=full&conceptId1=2011000195101&edition=MAIN/SNOMEDCT-CH/2022-12-07&release=&languages=en,fr,de,it&latestRedirect=false) is now registered on the TX-Server. To be able to validate the Swiss and translated codes, you should specify the Swiss extension in the `coding.version` element, see example [here](http://build.fhir.org/ig/hl7ch/ch-emed/branches/issue224_sct-ch-ext/Composition-2-6-Composition.json.html).
-   * FYI: IG _WentFSH_ (mixed IG) 🐟 
-
-* CH EPR Term
-   * June version ([#20](https://github.com/hl7ch/ch-epr-term/issues/19))
-   * July version ([#19](https://github.com/hl7ch/ch-epr-term/issues/19))
 
 * Ballot 2023 (preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
    * Ballots planned for: CH Core, CH EMED, CH VACD, CH ORF, CH LAB-Order, CH RAD-Order, CH eTOC open for other ballots
@@ -93,20 +84,10 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 
 * AOB
 
-Participants:
-Oliver Egger
-Beat Heggli
-Daniel Ratschiller
-Dmytro Rud
-Emmanuel Eschmann
-Fabian Schwarzer
-Juerg Bleuer
-Lucas Antelo
-Marcel Hanselmann
-Patrick Jolo
-Quentin Ligier
-Roeland Luykx
-Walter Wellauer
+Participants:   
+Oliver Egger,Beat Heggli, Daniel Ratschiller, Dmytro Rud, Emmanuel Eschmann, Fabian Schwarzer, Juerg Bleuer, Lucas Antelo, Marcel Hanselmann, Patrick Jolo, Quentin Ligier, Roeland Luykx, Walter Wellauer
+
+***
 
 ### Wed, 15.03.2023, 2:00 PM - 3:00 PM
 
