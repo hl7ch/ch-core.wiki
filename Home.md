@@ -11,9 +11,16 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 * CH Core - Work on next version
    * [Open issues](https://github.com/hl7ch/ch-core/issues) - Please put an issue on the agenda for our calls (send an e-mail before) if you want to have an issue discussed during the call. 
    * [#226](https://github.com/hl7ch/ch-core/issues/226): License of swiss ig's?
+   * [#223](https://github.com/hl7ch/ch-core/issues/223): canonical url's for tarif forum datenaustausch 
+   * [#225](https://github.com/hl7ch/ch-core/issues/225): fix FHIRPath expression
+   * [#220](https://github.com/hl7ch/ch-core/issues/220): CH Core Organization EPR: address cardinality
+   * [#221](https://github.com/hl7ch/ch-core/issues/221): CH Core Practitioner EPR: GLN identifier cardinality
+   * [#222](https://github.com/hl7ch/ch-core/issues/222): CH Core PractitionerRole EPR: code binding 
+
+* CH EPR Term, new release planned 2.0.9 with [202306.1-stable](https://ehealthsuisse.art-decor.org/ch-epr-html-20221201T141037/terminology.html)
 
 * Ballot 2023 (preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
-   * Ballots planned for: CH Core, CH EMED, CH VACD, CH ORF, CH LAB-Order, CH RAD-Order, CH eTOC open for other ballots
+   * Ballots planned for: CH Core, CH EMED, CH VACD, CH ORF, CH LAB-Order, CH RAD-Order, CH eTOC
    * Informative Ballots: CH EPR mHealth, CH ATC, CH EPR PPQm
    * Timetable    
      **23.06.2023 - IG delivery** (23.06. new release of SNOMED CT Swiss edition)   
@@ -28,9 +35,8 @@ _Note: Agenda items from participants are very welcome and can be communicated i
      End of year - Publication   
      
 * Meetings/Events
-   * **HL7.ch FHIR Telco**: Wed, 21.06.2023, 2:00 PM - 3:00 PM
-   * [HL7 FHIR DevDays](https://www.devdays.com/): Jun 6, 2023 to Jun 9, 2023 (Amsterdam | Hybrid Edition)
    * HL7.ch TC Meeting: Tue, 27.06.2023, 2:00 PM - 5:00 PM
+   * **HL7.ch FHIR Telco**: Wed, 16.08.2023, 2:00 PM - 3:00 PM
    * [EPR Projectathon](https://www.e-health-suisse.ch/technik-semantik/epd-projectathon/epd-projectathon-2023.html): 11.-15.09.2023 (Bern)
 
 * AOB
