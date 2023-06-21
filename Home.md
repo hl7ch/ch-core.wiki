@@ -4,6 +4,56 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
+### Wed, 16.08.2023, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+* CH Core
+   * [Open issues](https://github.com/hl7ch/ch-core/issues) - Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
+
+* Ballot 2023 (preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
+   * Ballots planned for: CH Core, CH EMED, CH VACD, CH ORF, CH LAB-Order, CH RAD-Order, CH eTOC
+   * Informative Ballots: CH EPR mHealth, CH ATC, CH EPR PPQm
+   * Timetable    
+     23.06.2023 - IG delivery  
+     27.06.2023 - TC meeting: Announcement of voting procedure, ballot, newsletter     
+     30.06.2023 - Publication of FHIR IG's   
+     06.08.2023 - End of registration for voting   
+     07.08.2023 - Start of ballot   
+     30.09.2023 - End of voting procedure    
+     16.10.2023 - Publication of interim result of voting procedure to participants   
+     30.11.2023 - Publication of result of voting procedure, start of objection period   
+     15.12.2023 - End of objection period   
+     End of year - Publication   
+     
+* Meetings/Events
+   * [HL7.ch TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/tc-meeting-am-27-juni-2023/): Tue, 27.06.2023, 2:00 PM - 5:00 PM
+     * Update Technisches Komitee, inkl. Vorstellung (Michaela Ziegler)    
+     * Arbeitsgruppe FHIR (Oliver Egger)    
+     * Joint Venture Arbeitsgruppe HUSKY (Roeland Luykx)    
+     * FHIR-based documentation on allergies and intolerances at HFR (Rafael Reyes & Roland Rappo)    
+     * Joint Venture Arbeitsgruppe "Austauschformate EPD" (Patrick Jolo)    
+     * Joint Venture Arbeitsgruppe eTOC (Patrick Jolo)    
+     * FHIR in Switzerland – Gathering the pieces from different sources (Jens Kristian Villadsen)    
+     * Joint Venture Arbeitsgruppe Radiologie (Juerg Bleuer)     
+     * Joint Venture Laborprojekt (Marcel Hanselmann)     
+     * AOB     
+   * **HL7.ch FHIR Telco**: Wed, 30.08.2023, 2:00 PM - 3:00 PM
+   * [EPR Projectathon](https://www.e-health-suisse.ch/technik-semantik/epd-projectathon/epd-projectathon-2023.html): 11.-15.09.2023 (Bern)
+
+* AOB
+
+
+
+_**Google Meet:**_   
+_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
+_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
+_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+
+***
+
+## History:
+
 ### Wed, 21.06.2023, 2:00 PM - 3:00 PM
 
 **Agenda:**
@@ -35,22 +85,27 @@ _Note: Agenda items from participants are very welcome and can be communicated i
      End of year - Publication   
      
 * Meetings/Events
-   * HL7.ch TC Meeting: Tue, 27.06.2023, 2:00 PM - 5:00 PM
+   * [HL7.ch TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/tc-meeting-am-27-juni-2023/): Tue, 27.06.2023, 2:00 PM - 5:00 PM
+     * Update Technisches Komitee, inkl. Vorstellung (Michaela Ziegler)    
+     * Arbeitsgruppe FHIR (Oliver Egger)    
+     * Joint Venture Arbeitsgruppe HUSKY (Roeland Luykx)    
+     * FHIR-based documentation on allergies and intolerances at HFR (Rafael Reyes & Roland Rappo)    
+     * Joint Venture Arbeitsgruppe "Austauschformate EPD" (Patrick Jolo)    
+     * Joint Venture Arbeitsgruppe eTOC (Patrick Jolo)    
+     * FHIR in Switzerland – Gathering the pieces from different sources (Jens Kristian Villadsen)    
+     * Joint Venture Arbeitsgruppe Radiologie (Juerg Bleuer)     
+     * Joint Venture Laborprojekt (Marcel Hanselmann)     
+     * AOB     
    * **HL7.ch FHIR Telco**: Wed, 16.08.2023, 2:00 PM - 3:00 PM
    * [EPR Projectathon](https://www.e-health-suisse.ch/technik-semantik/epd-projectathon/epd-projectathon-2023.html): 11.-15.09.2023 (Bern)
 
 * AOB
 
 
-
-_**Google Meet:**_   
-_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
-_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
-_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+**Participants (11):**   
+Dmytro Rud, Emmanuel Eschmann, Gabriel Hess, Juerg Bleuer, Lucas Antelo, Marcel Hanselmann, Oliver Egger, Patrick Jolo, Quentin Ligier, Walter Wellauer, Michaela Ziegler
 
 ***
-
-## History:
 
 ### Wed, 24.05.2023, 2:00 PM - 3:00 PM
 
