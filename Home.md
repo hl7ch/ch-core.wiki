@@ -4,7 +4,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 16.08.2023, 2:00 PM - 3:00 PM
+### Wed, 30.08.2023, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
@@ -12,7 +12,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * [Open issues](https://github.com/hl7ch/ch-core/issues) - Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
 
 * Ballot 2023 (preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
-   * Ballots planned for: CH Core, CH EMED, CH VACD, CH ORF, CH LAB-Order, CH RAD-Order, CH eTOC
+   * Ballots planned for: CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH LAB-Order, CH RAD-Order, CH eTOC
    * Informative Ballots: CH EPR mHealth, CH ATC, CH EPR PPQm
    * Timetable    
      23.06.2023 - IG delivery  
@@ -38,8 +38,9 @@ _Note: Agenda items from participants are very welcome and can be communicated i
      * Joint Venture Arbeitsgruppe Radiologie (Juerg Bleuer)     
      * Joint Venture Laborprojekt (Marcel Hanselmann)     
      * AOB     
-   * **HL7.ch FHIR Telco**: Wed, 30.08.2023, 2:00 PM - 3:00 PM
+   * **HL7.ch FHIR Telco**: Wed, xx.xx.2023, 2:00 PM - 3:00 PM
    * [EPR Projectathon](https://www.e-health-suisse.ch/technik-semantik/epd-projectathon/epd-projectathon-2023.html): 11.-15.09.2023 (Bern)
+   * [IHE Europe Connectathon](https://connectathon.ihe-europe.net/): 25.-29.09.2023 (Rennes)
 
 * AOB
 
