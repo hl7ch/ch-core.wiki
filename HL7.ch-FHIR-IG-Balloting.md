@@ -19,6 +19,6 @@ HL7 Switzerland board which contains the following parts:
 
 ## 3. HL7 Switzerland ballots
 The HL7 Technical Committee defines at least yearly a ballot cycle with a timeline. The ballot times will be set that a testing event for interested participants is available.   
-The responsible contacts can apply for such a ballot and need to prepare a release version for the specific date. The HL7 Technical Manager will publish the balloted version on [fhir.ch](http://fhir.ch/).   
+The responsible contacts can apply for such a ballot and need to prepare a release version for the specific date. The HL7 Technical Manager will publish the balloted version on [fhir.ch](http://fhir.ch/). See [readme.md](https://github.com/hl7ch/ig-release/blob/main/readme.md) for details.   
 After the votes end ballot reconciliation will take part, the HL7 Technical Committee schedules weekly calls to address issues, however it is up to the responsible contact to try to resolve negative comments.   
 After the ballot reconciliation process is through and the ballot is successful an official version will be published on [fhir.ch](http://fhir.ch/).
