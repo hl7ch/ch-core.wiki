@@ -26,18 +26,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
      15.12.2023 - End of objection period   
      End of year - Publication   
      
-* Meetings/Events
-   * [HL7.ch TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/tc-meeting-am-27-juni-2023/): Tue, 27.06.2023, 2:00 PM - 5:00 PM
-     * Update Technisches Komitee, inkl. Vorstellung (Michaela Ziegler)    
-     * Arbeitsgruppe FHIR (Oliver Egger)    
-     * Joint Venture Arbeitsgruppe HUSKY (Roeland Luykx)    
-     * FHIR-based documentation on allergies and intolerances at HFR (Rafael Reyes & Roland Rappo)    
-     * Joint Venture Arbeitsgruppe "Austauschformate EPD" (Patrick Jolo)    
-     * Joint Venture Arbeitsgruppe eTOC (Patrick Jolo)    
-     * FHIR in Switzerland – Gathering the pieces from different sources (Jens Kristian Villadsen)    
-     * Joint Venture Arbeitsgruppe Radiologie (Juerg Bleuer)     
-     * Joint Venture Laborprojekt (Marcel Hanselmann)     
-     * AOB     
+* Meetings/Events 
    * **HL7.ch FHIR Telco**: Wed, xx.xx.2023, 2:00 PM - 3:00 PM
    * [EPR Projectathon](https://www.e-health-suisse.ch/technik-semantik/epd-projectathon/epd-projectathon-2023.html): 11.-15.09.2023 (Bern)
    * [IHE Europe Connectathon](https://connectathon.ihe-europe.net/): 25.-29.09.2023 (Rennes)
