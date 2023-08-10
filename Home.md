@@ -10,6 +10,8 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 * CH Core
    * [Open issues](https://github.com/hl7ch/ch-core/issues) - Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
+   * [#235](https://github.com/hl7ch/ch-core/issues/235): GLN identifier: check is incorrect
+   * [#233](https://github.com/hl7ch/ch-core/issues/233): CH Core Address: Include eCH-0007 cantonAbbreviation – Kantonskürzel
 
 * Ballot 2023 (preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
    * Ballots planned for: CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH LAB-Order, CH eTOC
