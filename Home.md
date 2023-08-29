@@ -12,9 +12,11 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * [Open issues](https://github.com/hl7ch/ch-core/issues) - Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
    * [#235](https://github.com/hl7ch/ch-core/issues/235): GLN identifier: check is incorrect
    * [#233](https://github.com/hl7ch/ch-core/issues/233): CH Core Address: Include eCH-0007 cantonAbbreviation – Kantonskürzel
+   * [#238](https://github.com/hl7ch/ch-core/issues/238): Extension EPR Time - Add MedicationRequest.requester to context
+   * [#242](https://github.com/hl7ch/ch-core/issues/242): CH Core Composition EPR: Update description for type
 
 * Ballot 2023 (preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
-   * Ballots planned for: CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH LAB-Order, CH eTOC
+   * Ballots: CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH LAB-Order, CH eTOC
    * Informative Ballots: CH EPR mHealth, CH ATC, CH EPR PPQm
    * Timetable    
      23.06.2023 - IG delivery  
@@ -22,7 +24,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
      30.06.2023 - Publication of FHIR IG's   
      06.08.2023 - End of registration for voting   
      07.08.2023 - Start of ballot   
-     30.09.2023 - End of voting procedure    
+     **30.09.2023 - End of voting procedure**    
      16.10.2023 - Publication of interim result of voting procedure to participants   
      30.11.2023 - Publication of result of voting procedure, start of objection period   
      15.12.2023 - End of objection period   
