@@ -31,8 +31,8 @@ _Note: Agenda items from participants are very welcome and can be communicated i
      End of year - Publication   
      
 * Meetings/Events 
-   * **HL7.ch FHIR Telco**: Wed, 20.09.2023, 2:00 PM - 3:00 PM
    * [EPR Projectathon](https://www.e-health-suisse.ch/technik-semantik/epd-projectathon/epd-projectathon-2023.html): 11.-15.09.2023 (Bern)
+   * **HL7.ch FHIR Telco**: Wed, 20.09.2023, 2:00 PM - 3:00 PM
    * [IHE Europe Connectathon](https://connectathon.ihe-europe.net/): 25.-29.09.2023 (Rennes)
 
 * AOB
