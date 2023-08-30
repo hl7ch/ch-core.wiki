@@ -4,12 +4,52 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 30.08.2023, 2:00 PM - 3:00 PM
+### Wed, 20.09.2023, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
 * CH Core
    * [Open issues](https://github.com/hl7ch/ch-core/issues) - Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
+
+* Ballot 2023 (preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
+   * Ballots: CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH LAB-Order, CH eTOC
+   * Informative Ballots: CH EPR mHealth, CH ATC, CH EPR PPQm
+   * Timetable    
+     23.06.2023 - IG delivery  
+     27.06.2023 - TC meeting: Announcement of voting procedure, ballot, newsletter     
+     30.06.2023 - Publication of FHIR IG's   
+     06.08.2023 - End of registration for voting   
+     07.08.2023 - Start of ballot   
+     **30.09.2023 - End of voting procedure**    
+     16.10.2023 - Publication of interim result of voting procedure to participants   
+     30.11.2023 - Publication of result of voting procedure, start of objection period   
+     15.12.2023 - End of objection period   
+     End of year - Publication   
+     
+* Meetings/Events 
+   * **HL7.ch FHIR Telco**: Wed, xx.xx.2023, 2:00 PM - 3:00 PM
+   * [EPR Projectathon](https://www.e-health-suisse.ch/technik-semantik/epd-projectathon/epd-projectathon-2023.html): 11.-15.09.2023 (Bern)
+   * [IHE Europe Connectathon](https://connectathon.ihe-europe.net/): 25.-29.09.2023 (Rennes)
+
+* AOB
+
+
+
+_**Google Meet:**_   
+_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
+_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
+_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+
+***
+
+## History:
+
+### Wed, 30.08.2023, 2:00 PM - 3:00 PM
+
+**Agenda:**
+* Introduction
+
+* CH Core 
    * [#235](https://github.com/hl7ch/ch-core/issues/235): GLN identifier: check is incorrect
    * [#233](https://github.com/hl7ch/ch-core/issues/233): CH Core Address: Include eCH-0007 cantonAbbreviation – Kantonskürzel
    * [#238](https://github.com/hl7ch/ch-core/issues/238): Extension EPR Time - Add MedicationRequest.requester to context
@@ -36,17 +76,10 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * [IHE Europe Connectathon](https://connectathon.ihe-europe.net/): 25.-29.09.2023 (Rennes)
 
 * AOB
-
-
-
-_**Google Meet:**_   
-_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
-_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
-_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+   * Tool for testing against the IGs: https://test.ahdis.ch/matchboxv3/#/
+   * Work on issues during ongoing ballot: Label the issues, discuss with responsible party how the procedure is, may work on it
 
 ***
-
-## History:
 
 ### Wed, 21.06.2023, 2:00 PM - 3:00 PM
 
