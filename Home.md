@@ -79,6 +79,9 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
    * Tool for testing against the IGs: https://test.ahdis.ch/matchboxv3/#/
    * Work on issues during ongoing ballot: Label the issues, discuss with responsible party how the procedure is, may work on it
 
+**Participants (12):**   
+Michaela Ziegler (ahdis), Quentin Ligier (ahdis), Leonardo Staffolani (Swiss Post), Dmytro Rud (adesso), Emmanuel Eschmann (CISTEC), Daniel Ratschiller (CISTEC), Gabriel Hess (BFH I4MI), Lucas Antelo (CISTEC), Patrick Jolo (eHealth Suisse), Roeland Luykx (RALY), Walter Wellauer (CISTEC), Benjamin Arfa (Compassana)
+
 ***
 
 ### Wed, 21.06.2023, 2:00 PM - 3:00 PM
