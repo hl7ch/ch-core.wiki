@@ -10,7 +10,8 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 * CH Core
    * [Open issues](https://github.com/hl7ch/ch-core/issues) - Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
-   * [#233](https://github.com/hl7ch/ch-core/issues/233): cantonAbbreviation -> update
+   * [#247](https://github.com/hl7ch/ch-core/issues/247): CH Core Document: constraint ch-core-doc-1
+   * [#246](https://github.com/hl7ch/ch-core/issues/246): CH Core Document EPR: Bundle.identifier
 
 * Ballot 2023 (preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
    * Ballots: CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH LAB-Order, CH eTOC
@@ -29,7 +30,6 @@ _Note: Agenda items from participants are very welcome and can be communicated i
      
 * Meetings/Events 
    * **HL7.ch FHIR Telco**: Wed, xx.xx.2023, 2:00 PM - 3:00 PM
-   * [EPR Projectathon](https://www.e-health-suisse.ch/technik-semantik/epd-projectathon/epd-projectathon-2023.html): 11.-15.09.2023 (Bern)
    * [IHE Europe Connectathon](https://connectathon.ihe-europe.net/): 25.-29.09.2023 (Rennes)
 
 * AOB
