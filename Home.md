@@ -4,14 +4,12 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 20.09.2023, 2:00 PM - 3:00 PM
+### Wed, 11.10.2023, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
 * CH Core
    * [Open issues](https://github.com/hl7ch/ch-core/issues) - Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
-   * [#247](https://github.com/hl7ch/ch-core/issues/247): CH Core Document: constraint ch-core-doc-1
-   * [#246](https://github.com/hl7ch/ch-core/issues/246): CH Core Document EPR: Bundle.identifier
 
 * Ballot 2023 (preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
    * Ballots: CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH LAB-Order, CH eTOC
@@ -45,6 +43,47 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 ***
 
 ## History:
+
+### Wed, 20.09.2023, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+* CH Core
+   * [Open issues](https://github.com/hl7ch/ch-core/issues) - Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
+   * [#247](https://github.com/hl7ch/ch-core/issues/247): CH Core Document: constraint ch-core-doc-1
+   * [#246](https://github.com/hl7ch/ch-core/issues/246): CH Core Document EPR: Bundle.identifier
+
+* Ballot 2023 (preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
+   * Ballots: CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH LAB-Order, CH eTOC
+   * Informative Ballots: CH EPR mHealth, CH ATC, CH EPR PPQm
+   * Timetable    
+     23.06.2023 - IG delivery  
+     27.06.2023 - TC meeting: Announcement of voting procedure, ballot, newsletter     
+     30.06.2023 - Publication of FHIR IG's   
+     06.08.2023 - End of registration for voting   
+     07.08.2023 - Start of ballot   
+     **30.09.2023 - End of voting procedure**    
+     16.10.2023 - Publication of interim result of voting procedure to participants   
+     30.11.2023 - Publication of result of voting procedure, start of objection period   
+     15.12.2023 - End of objection period   
+     End of year - Publication   
+     
+* Meetings/Events 
+   * **HL7.ch FHIR Telco**: Wed, 11.10.2023, 2:00 PM - 3:00 PM
+   * **TC Meeting** Save the Date: 7.11.2023, 1:00 PM - 4:00 PM
+   * [IHE Europe Connectathon](https://connectathon.ihe-europe.net/): 25.-29.09.2023 (Rennes)
+
+* AOB
+   * CH EMED document types: LOINC & SCT is used both, because it was not possible to distinguish all doc types with codes from one system
+   * mHealth getAccessToken: based on IUA, does not the same as openIdConnect (? -> ask Martin)
+   * 2 new IGs on fhir.ch: CH LAB-Report, CH ELM
+   * Are multiple GTINs for one Medication correct? (Lucas will check on it)
+   * MOA (method of administration) not in CH EMED, because it is not in the IPAG MDS -> Issue with use case would maybe support the request (Daniel)
+
+**Participants (12):**   
+Beat Heggli, Daniel Ratschiller, Dmytro Rud, Emmanuel Eschmann, Fabian Schwarzer, Gabriel Hess, Leonardo Staffoalni, Lucas Antelo Blanco, Marcel Hanselmann, Oliver Egger, Roeland Luykx, Marcel Hanselmann
+
+***
 
 ### Wed, 30.08.2023, 2:00 PM - 3:00 PM
 
