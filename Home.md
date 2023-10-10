@@ -4,7 +4,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 11.10.2023, 2:00 PM - 3:00 PM
+### Wed, 25.10.2023, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
@@ -27,10 +27,9 @@ _Note: Agenda items from participants are very welcome and can be communicated i
      End of year - Publication   
      
 * Meetings/Events 
-   * **HL7.ch FHIR Telco**: Wed, 11.10.2023, 2:00 PM - 3:00 PM
    * **TC Meeting** Save the Date: 7.11.2023, 1:00 PM - 4:00 PM
-   * [IHE Europe Connectathon](https://connectathon.ihe-europe.net/): 25.-29.09.2023 (Rennes)
-
+   * **HL7.ch FHIR Telco**: Wed, 22.11.2023, 2:00 PM - 3:00 PM
+   
 * AOB
 
 
