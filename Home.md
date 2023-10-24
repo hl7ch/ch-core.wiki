@@ -9,25 +9,20 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 **Agenda:**
 
 * CH Core
+   * [#244](https://github.com/hl7ch/ch-core/issues/244) Add guideline how to use snomed ct swiss extension 
+   * [#126](https://github.com/hl7ch/ch-core/issues/126) CH Core Practitioner und NIF
    * [Open issues](https://github.com/hl7ch/ch-core/issues) - Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
 
 * Ballot 2023 (preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
    * Ballots: CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH LAB-Order, CH eTOC
    * Informative Ballots: CH EPR mHealth, CH ATC, CH EPR PPQm
    * Timetable    
-     23.06.2023 - IG delivery  
-     27.06.2023 - TC meeting: Announcement of voting procedure, ballot, newsletter     
-     30.06.2023 - Publication of FHIR IG's   
-     06.08.2023 - End of registration for voting   
-     07.08.2023 - Start of ballot   
-     **30.09.2023 - End of voting procedure**    
-     16.10.2023 - Publication of interim result of voting procedure to participants   
      30.11.2023 - Publication of result of voting procedure, start of objection period   
      15.12.2023 - End of objection period   
      End of year - Publication   
      
 * Meetings/Events 
-   * **TC Meeting** Save the Date: 7.11.2023, 1:00 PM - 4:00 PM
+   * **TC Meeting** 7.11.2023, 2:00 PM - 5:00 PM, Bern, more info here [here](https://www.hl7.ch/de/aktuell/veranstaltungen/tc-meeting-am-7-november-2023/)
    * **HL7.ch FHIR Telco**: Wed, 22.11.2023, 2:00 PM - 3:00 PM
    
 * AOB
