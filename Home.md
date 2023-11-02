@@ -12,6 +12,7 @@ Tue 7.11.2023, 2:00 PM - 5:00 PM, Bern, more info [here](https://www.hl7.ch/de/a
 **Agenda:**
 
 * CH Core
+   * New [extension](https://build.fhir.org/ig/hl7ch/ch-core/branches/master/StructureDefinition-ch-core-ext-entry-resource-cross-references.html) to reference entries in i.e. other documents 
    * [Open issues](https://github.com/hl7ch/ch-core/issues) - Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
 
 * Ballot 2023 (preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
