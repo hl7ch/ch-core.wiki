@@ -12,6 +12,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * New [extension](https://build.fhir.org/ig/hl7ch/ch-core/branches/master/StructureDefinition-ch-core-ext-entry-resource-cross-references.html) to reference entries in i.e. other documents 
    * [#252](https://github.com/hl7ch/ch-core/issues/252): Technical Correction of FHIRPath constraints with .value
    * [#257](https://github.com/hl7ch/ch-core/issues/257): Warning instead of errors for GLN, EPR-SPID, AHVN13 and VEKA datatype profiles
+   * [#181](https://github.com/hl7ch/ch-core/issues/181): eCH updates
    * [Open issues](https://github.com/hl7ch/ch-core/issues) - Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
 
 * Ballot 2023 (preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
