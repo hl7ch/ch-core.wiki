@@ -2,9 +2,6 @@ See also for news on google [group hl7ch-fhir](https://groups.google.com/forum/?
 
 _Note: Agenda items from participants are very welcome and can be communicated in advance to Oliver Egger, project manager FHIR working group (oliver.egger@ahdis.ch)._
 
-## TC Meeting
-Tue 7.11.2023, 2:00 PM - 5:00 PM, Bern, more info [here](https://www.hl7.ch/de/aktuell/veranstaltungen/tc-meeting-am-7-november-2023/)
-
 ## HL7.ch FHIR Telco
 
 ### Wed, 22.11.2023, 2:00 PM - 3:00 PM
@@ -27,6 +24,7 @@ Tue 7.11.2023, 2:00 PM - 5:00 PM, Bern, more info [here](https://www.hl7.ch/de/a
      
 * Meetings/Events 
    * **HL7.ch FHIR Telco**: Wed, 06.12.2023, 2:00 PM - 3:00 PM
+   * Save the date: [Annual Meeting HL7.ch & IHE Suisse](https://www.hl7.ch/de/aktuell/veranstaltungen/mitgliederversammlung-2024/): 25.04.2024, Olten
    
 * AOB
 
