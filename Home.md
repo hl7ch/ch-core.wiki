@@ -14,6 +14,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * [#257](https://github.com/hl7ch/ch-core/issues/257): Warning instead of errors for GLN, EPR-SPID, AHVN13 and VEKA datatype profiles
    * [#181](https://github.com/hl7ch/ch-core/issues/181): eCH updates
    * [#254](https://github.com/hl7ch/ch-core/issues/254): Separate data type profiles ZSR/BER/UIDB
+   * [#256](https://github.com/hl7ch/ch-core/issues/256): fix references using uuid as fullurl (new IG publisher error)
    * [Open issues](https://github.com/hl7ch/ch-core/issues) - Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
 
 * Ballot 2023 (preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
