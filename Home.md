@@ -21,7 +21,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
      End of year - Publication   
      
 * Meetings/Events 
-   * **HL7.ch FHIR Telco**: Wed, 20.12.2023, 2:00 PM - 3:00 PM
+   * **HL7.ch FHIR Telco**: Wed, 3.1.2024, 2:00 PM - 3:00 PM
    * Save the date: [Annual Meeting HL7.ch & IHE Suisse](https://www.hl7.ch/de/aktuell/veranstaltungen/mitgliederversammlung-2024/): 25.04.2024, Olten
    
 * AOB
