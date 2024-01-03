@@ -10,7 +10,9 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 * CH Core
    * EPR-Term 2.0.10 and [CH Core 4.0.1](https://fhir.ch/ig/ch-core/index.html) have been published
-   * [Open issues](https://github.com/hl7ch/ch-core/issues) - Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
+   * [#269](https://github.com/hl7ch/ch-core/issues/269) warning constraint for one gln [ PR #271](https://github.com/hl7ch/ch-core/pull/271)
+   * [Open issues](https://github.com/hl7ch/ch-core/issues) 
+   * Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
 
 * Ballot ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
    * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC published
