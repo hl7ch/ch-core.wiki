@@ -9,14 +9,16 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 **Agenda:**
 
 * CH Core
+   * EPR-Term 2.0.10 and [CH Core 4.0.1](https://fhir.ch/ig/ch-core/index.html) have been published
    * [Open issues](https://github.com/hl7ch/ch-core/issues) - Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
 
-* Ballot 2023 (preparation [rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
-   * Ballots: CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH LAB-Order, CH eTOC
-   * Informative Ballots: CH EPR mHealth, CH ATC, CH EPR PPQm
+* Ballot ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
+   * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC published
+   * CH LAB-Order still in objection period
+   * Informative Ballots will be published Q1 2024: CH EPR mHealth, CH ATC, ( CH EPR PPQm published)
      
 * Meetings/Events 
-   * **HL7.ch FHIR Telco**: Wed, 17.01.2024, 2:00 PM - 3:00 PM -> ? it is during HL7 WGM Europe
+   * **HL7.ch FHIR Telco**: Wed, 17.01.2024, 2:00 PM - 3:00 PM 
    * Save the date: [Annual Meeting HL7.ch & IHE Suisse](https://www.hl7.ch/de/aktuell/veranstaltungen/mitgliederversammlung-2024/): 25.04.2024, Olten
    
 * AOB
