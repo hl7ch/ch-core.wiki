@@ -10,6 +10,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 * CH Core
    * [#269](https://github.com/hl7ch/ch-core/issues/269) warning constraint for one gln [PR #271](https://github.com/hl7ch/ch-core/pull/271)
+   * [#272](https://github.com/hl7ch/ch-core/issues/272) Update the CHCoreDocumentReference EPR-XDS mapping [PR #273](https://github.com/hl7ch/ch-core/pull/273)
    * [Open issues](https://github.com/hl7ch/ch-core/issues) 
    * Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
 
