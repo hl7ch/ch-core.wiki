@@ -16,7 +16,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 * Ballot ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
    * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC published
-   * CH LAB-Order still in objection period
+   * CH LAB-Order: resolution of objections
    * Informative Ballots will be published Q1 2024: CH EPR mHealth, CH ATC, (CH EPR PPQm published)
      
 * Meetings/Events 
