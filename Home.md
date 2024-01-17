@@ -4,13 +4,12 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 17.01.2024, 2:00 PM - 3:00 PM
+### Wed, 31.01.2024, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
 * CH Core
    * [#269](https://github.com/hl7ch/ch-core/issues/269) warning constraint for one gln [PR #271](https://github.com/hl7ch/ch-core/pull/271)
-   * [#272](https://github.com/hl7ch/ch-core/issues/272) Update the CHCoreDocumentReference EPR-XDS mapping [PR #273](https://github.com/hl7ch/ch-core/pull/273)
    * [Open issues](https://github.com/hl7ch/ch-core/issues) 
    * Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
 
@@ -20,7 +19,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * Informative Ballots will be published Q1 2024: CH EPR mHealth, CH ATC, (CH EPR PPQm published)
      
 * Meetings/Events 
-   * **HL7.ch FHIR Telco**: Wed, 31.01.2024, 2:00 PM - 3:00 PM 
+   * **HL7.ch FHIR Telco**: Wed, 14.02.2024, 2:00 PM - 3:00 PM 
    * [Annual Meeting HL7.ch & IHE Suisse](https://www.hl7.ch/de/aktuell/veranstaltungen/mitgliederversammlung-2024/): 25.04.2024, Olten
    * Save the date: [TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/tc-meeting-am-14-mai-2024/): 14.05.2024
    
@@ -35,6 +34,33 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 ***
 
 ## History:
+
+### Wed, 17.01.2024, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+* CH Core
+   * [#269](https://github.com/hl7ch/ch-core/issues/269) warning constraint for one gln [PR #271](https://github.com/hl7ch/ch-core/pull/271)
+   * [#272](https://github.com/hl7ch/ch-core/issues/272) Update the CHCoreDocumentReference EPR-XDS mapping [PR #273](https://github.com/hl7ch/ch-core/pull/273)
+   * [Open issues](https://github.com/hl7ch/ch-core/issues) 
+   * Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
+
+* Ballot ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
+   * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC published
+   * CH LAB-Order: resolution of objections ongoing
+   * Informative Ballots will be published Q1 2024: CH EPR mHealth, CH ATC, (CH EPR PPQm published)
+     
+* Meetings/Events 
+   * **HL7.ch FHIR Telco**: Wed, 31.01.2024, 2:00 PM - 3:00 PM 
+   * [Annual Meeting HL7.ch & IHE Suisse](https://www.hl7.ch/de/aktuell/veranstaltungen/mitgliederversammlung-2024/): 25.04.2024, Olten
+   * Save the date: [TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/tc-meeting-am-14-mai-2024/): 14.05.2024
+   
+* AOB
+
+**Participants (11):**   
+Emmanuel Eschmann, Michaela Ziegler, Quentin Ligier, Sébastien Treyvaud, Walter Wellauer, Marcel Hanselmann, Patrick Jolo, Daniel Vazquez, Lucas Antelo, Benjamin Arfa, Daniel Ratschiller
+
+***
 
 ### Wed, 03.01.2024, 2:00 PM - 3:00 PM
 
