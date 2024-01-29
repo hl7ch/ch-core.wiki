@@ -13,10 +13,25 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * [Open issues](https://github.com/hl7ch/ch-core/issues) 
    * Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
 
-* Ballot ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
+* Ballot 2023 
    * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC published
    * CH LAB-Order: resolution of objections
    * Informative Ballots will be published Q1 2024: CH EPR mHealth, CH ATC, (CH EPR PPQm published)
+
+* Ballot 2024 ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
+   * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC, CH RAD-Order, CH LAB-Order, CH LAB-Report
+   * Informative: CH EPR Term, CH EPR mHealth, CH EPR PPQm, CH ATC, CH IPS
+   * Agenda   
+     10.05.2024 - IG delivery   
+     14.05.2024 - TC meeting: Announcement of voting procedure, ballot, newsletter   
+     17.05.2024 - Publication of FHIR IG's   
+     05.08.2024 - End of registration for voting   
+     06.08.2024 - Start of ballot   
+     30.09.2024 - End of voting procedure   
+     18.10.2024 - Publication of interim result of voting procedure to participants   
+     29.11.2024 - Publication of result of voting procedure, start of objection period   
+     13.12.2024 - End of objection period   
+
      
 * Meetings/Events 
    * **HL7.ch FHIR Telco**: Wed, 14.02.2024, 2:00 PM - 3:00 PM 
