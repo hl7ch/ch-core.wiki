@@ -10,6 +10,8 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 * CH Core
    * [#269](https://github.com/hl7ch/ch-core/issues/269) warning constraint for one gln [PR #271](https://github.com/hl7ch/ch-core/pull/271)
+   * Plan for 2024: Integrate Core EMED, VACD, AllergyIntolerance from exchange formats, so that they can be reused in CH IPS
+   * Centralize ValueSets in CH EPR Term? See issue: https://github.com/hl7ch/ch-epr-term/issues/23
    * [Open issues](https://github.com/hl7ch/ch-core/issues) 
    * Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
 
