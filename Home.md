@@ -21,7 +21,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * Informative Ballots will be published Q1 2024: CH EPR mHealth, (CH ATC, CH EPR PPQm published)
 
 * Ballot 2024 ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
-   * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC, CH RAD-Order, CH LAB-Order, CH LAB-Report
+   * tentative: CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC, CH RAD-Order, CH LAB-Order, CH LAB-Report
    * Informative: CH EPR Term, CH EPR mHealth, CH EPR PPQm, CH ATC, CH IPS
    * Agenda   
      10.05.2024 - IG delivery   
