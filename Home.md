@@ -14,7 +14,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
 
 * Update on the ongoing work on Swiss IGs
-   * CH EPR Term renamed to CH Term: 
+   * CH EPR Term renamed to CH Term: [ci-build](https://build.fhir.org/ig/hl7ch/ch-epr-term/index.html)
    * CH EMED terminology moved to CH Term
    * Next steps: 
       * base profiles from exchange formats in CH Core (starting with EMED)
