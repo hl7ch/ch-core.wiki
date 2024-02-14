@@ -4,7 +4,59 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 14.02.2024, 2:00 PM - 3:00 PM
+### Wed, 28.02.2024, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+* CH Core
+   * [Open issues](https://github.com/hl7ch/ch-core/issues) 
+   * Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
+
+* Update on the ongoing work on Swiss IGs
+   * CH EPR Term renamed to CH Term: [ci-build](https://build.fhir.org/ig/hl7ch/ch-epr-term/index.html)
+   * CH EMED terminology moved to CH Term
+   * Next steps: 
+      * base profiles from exchange formats in CH Core (starting with EMED)
+      * move the terminology (which can be used regardless of the use case) from the exchange formats to CH Term
+
+* Ballot 2023 
+   * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC published
+   * CH LAB-Order: resolution of objections
+   * Informative Ballots will be published Q1 2024: CH EPR mHealth, (CH ATC, CH EPR PPQm published)
+
+* Ballot 2024 ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
+   * tentative: CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC, CH RAD-Order, CH LAB-Order, CH LAB-Report
+   * Informative Ballots: CH EPR Term, CH EPR mHealth, CH EPR PPQm, CH ATC, CH IPS
+   * Agenda   
+     10.05.2024 - IG delivery   
+     14.05.2024 - TC meeting: Announcement of voting procedure, ballot, newsletter   
+     17.05.2024 - Publication of FHIR IG's   
+     05.08.2024 - End of registration for voting   
+     06.08.2024 - Start of ballot   
+     30.09.2024 - End of voting procedure   
+     18.10.2024 - Publication of interim result of voting procedure to participants   
+     29.11.2024 - Publication of result of voting procedure, start of objection period   
+     13.12.2024 - End of objection period   
+
+     
+* Meetings/Events 
+   * **HL7.ch FHIR Telco**: Wed, 27.03.2024, 2:00 PM - 3:00 PM 
+   * [Annual Meeting HL7.ch & IHE Suisse](https://www.hl7.ch/de/aktuell/veranstaltungen/mitgliederversammlung-2024/): 25.04.2024, Olten
+   * Save the date: [TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/tc-meeting-am-14-mai-2024/): 14.05.2024
+   
+* AOB
+
+
+_**Google Meet:**_   
+_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
+_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
+_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+
+***
+
+## History:
+
+### Wed, 14.02.2024, 2:00 PM - 2:15 PM
 
 **Agenda:**
 
@@ -47,15 +99,10 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    
 * AOB
 
-
-_**Google Meet:**_   
-_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
-_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
-_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+**Participants (8):**   
+Benjamin Arfa, Daniel Ratschiller, Gabriel Hess, Lucas Antelo, Marcel Hanselmann, Michaela Ziegler, Patrick Jolo, Quentin Ligier
 
 ***
-
-## History:
 
 ### Wed, 31.01.2024, 2:00 PM - 3:00 PM
 
