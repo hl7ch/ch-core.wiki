@@ -13,11 +13,13 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
 
 * Update on the ongoing work on Swiss IGs
-   * CH EPR Term renamed to CH Term: [ci-build](https://build.fhir.org/ig/hl7ch/ch-epr-term/index.html)
-   * CH EMED terminology moved to CH Term
-   * Next steps: 
-      * base profiles from exchange formats in CH Core (starting with EMED)
-      * move the terminology (which can be used regardless of the use case) from the exchange formats to CH Term
+   * CH Term ([ci-build](https://build.fhir.org/ig/hl7ch/ch-epr-term/branches/master/index.html)): move the terminology (which can be used regardless of the use case) from the exchange formats to CH Term
+      * CH EPR Term renamed to CH Term
+      * CH EMED terminology moved
+      * ongoing work
+   * CH Core ([ci-build](https://build.fhir.org/ig/hl7ch/ch-core/branches/master/index.html)): base profiles from exchange formats in CH Core
+      * EMED done
+      * ongoing work
 
 * Ballot 2023 
    * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC published
