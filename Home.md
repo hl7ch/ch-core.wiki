@@ -11,6 +11,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 * CH Core
    * [Open issues](https://github.com/hl7ch/ch-core/issues) 
    * [#277](https://github.com/hl7ch/ch-core/issues/277): Constraints ch-docref-1 and ch-docref-2
+   * [#275](https://github.com/hl7ch/ch-core/issues/275): Odd translation of Medical Center 
    * Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
 
 * Update on the ongoing work on Swiss IGs
