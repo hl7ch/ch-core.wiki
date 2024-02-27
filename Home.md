@@ -18,6 +18,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * CH Term ([ci-build](https://build.fhir.org/ig/hl7ch/ch-epr-term/branches/master/index.html)): move the terminology (which can be used regardless of the use case) from the exchange formats to CH Term
       * CH EPR Term renamed to CH Term
       * CH EMED terminology moved
+      * CH Core terminology moved
       * ongoing work
    * CH Core ([ci-build](https://build.fhir.org/ig/hl7ch/ch-core/branches/master/index.html)): base profiles from exchange formats in CH Core
       * EMED done
