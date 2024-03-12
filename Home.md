@@ -22,7 +22,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
       * done for: CH EMED, CH AllergyIntolerance, CH VACD ongoing
 
 * Ballot 2023 
-   * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC published
+   * published: CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC
    * CH LAB-Order: resolution of objections
    * Informative Ballots published: CH EPR mHealth, CH ATC, CH EPR PPQm
 
