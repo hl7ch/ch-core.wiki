@@ -16,17 +16,15 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 * Update on the ongoing work on Swiss IGs
    * CH Term ([ci-build](https://build.fhir.org/ig/hl7ch/ch-epr-term/branches/master/index.html)): move the terminology (which can be used regardless of the use case) from the exchange formats to CH Term
       * CH EPR Term renamed to CH Term
-      * CH EMED terminology moved
-      * CH Core terminology moved
+      * CH EMED terminology moved: CH Core, CH EMED, CH AllergyIntolerance, CH VACD
       * ongoing work
    * CH Core ([ci-build](https://build.fhir.org/ig/hl7ch/ch-core/branches/master/index.html)): base profiles from exchange formats in CH Core
-      * EMED done
-      * ongoing work
+      * done for: CH EMED, CH AllergyIntolerance, CH VACD ongoing
 
 * Ballot 2023 
    * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC published
    * CH LAB-Order: resolution of objections
-   * Informative Ballots will be published Q1 2024: CH EPR mHealth, (CH ATC, CH EPR PPQm published)
+   * Informative Ballots published: CH EPR mHealth, CH ATC, CH EPR PPQm
 
 * Ballot 2024 ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
    * tentative: CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC, CH RAD-Order, CH LAB-Order, CH LAB-Report
