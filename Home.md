@@ -4,7 +4,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 27.03.2024, 2:00 PM - 3:00 PM
+### Wed, 10.04.2024, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
@@ -42,7 +42,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
      
 * Meetings/Events 
-   * **HL7.ch FHIR Telco**: Wed, 10.04.2024, 2:00 PM - 3:00 PM 
+   * **HL7.ch FHIR Telco**: Wed, 24.04.2024, 2:00 PM - 3:00 PM 
    * [Annual Meeting HL7.ch & IHE Suisse](https://www.hl7.ch/de/aktuell/veranstaltungen/mitgliederversammlung-2024/): 25.04.2024, Olten
    * Save the date: [TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/tc-meeting-am-14-mai-2024/): 14.05.2024
    
