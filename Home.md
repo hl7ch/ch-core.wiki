@@ -9,8 +9,8 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 **Agenda:**
 
 * CH Core
+   * [#284](https://github.com/hl7ch/ch-core/issues/284) Check BER/UIDB identifiers
    * [Open issues](https://github.com/hl7ch/ch-core/issues) 
-   * ...
    * Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
 
 * Update on the ongoing work on Swiss IGs
