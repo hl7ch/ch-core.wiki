@@ -4,22 +4,22 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 10.04.2024, 2:00 PM - 3:00 PM
+### Wed, 24.04.2024, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
 * CH Core
-   * [#284](https://github.com/hl7ch/ch-core/issues/284) Check BER/UIDB identifiers
+   * #...
    * [Open issues](https://github.com/hl7ch/ch-core/issues) 
    * Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
 
 * Update on the ongoing work on Swiss IGs
    * CH Term ([ci-build](https://build.fhir.org/ig/hl7ch/ch-epr-term/branches/master/index.html)): move the terminology (which can be used regardless of the use case) from the exchange formats to CH Term
       * CH EPR Term renamed to CH Term
-      * CH EMED terminology moved: CH Core, CH EMED, CH AllergyIntolerance, CH VACD
+      * terminology moved: CH Core, CH EMED, CH AllergyIntolerance, CH VACD
       * ongoing work
    * CH Core ([ci-build](https://build.fhir.org/ig/hl7ch/ch-core/branches/master/index.html)): base profiles from exchange formats in CH Core
-      * done for: CH EMED, CH AllergyIntolerance, CH VACD ongoing
+      * done for: CH EMED, CH AllergyIntolerance, CH VACD
 
 * Ballot 2023 
    * published: CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC
@@ -28,7 +28,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 * Ballot 2024 ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
    * tentative: CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC, CH RAD-Order, CH LAB-Order, CH LAB-Report
-   * Informative Ballots: CH EPR Term, CH EPR mHealth, CH EPR PPQm, CH ATC, CH IPS
+   * Informative Ballots: CH Term, CH EPR FHIR (CH EPR mHealth, CH EPR PPQm), CH ATC, CH IPS
    * Agenda   
      10.05.2024 - IG delivery   
      14.05.2024 - TC meeting: Announcement of voting procedure, ballot, newsletter   
@@ -39,12 +39,11 @@ _Note: Agenda items from participants are very welcome and can be communicated i
      18.10.2024 - Publication of interim result of voting procedure to participants   
      29.11.2024 - Publication of result of voting procedure, start of objection period   
      13.12.2024 - End of objection period   
-
      
 * Meetings/Events 
-   * **HL7.ch FHIR Telco**: Wed, 24.04.2024, 2:00 PM - 3:00 PM 
    * [Annual Meeting HL7.ch & IHE Suisse](https://www.hl7.ch/de/aktuell/veranstaltungen/mitgliederversammlung-2024/): 25.04.2024, Olten
-   * Save the date: [TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/tc-meeting-am-14-mai-2024/): 14.05.2024
+   * **HL7.ch FHIR Telco**: Wed, 08.05.2024, 2:00 PM - 3:00 PM 
+   * [TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/tc-meeting-am-14-mai-2024/): 14.05.2024 ([registration](https://forms.gle/uwMX4xRvffSqxtsK8))
    
 * AOB
 
@@ -57,6 +56,53 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 ***
 
 ## History:
+
+### Wed, 10.04.2024, 2:00 PM - 2:20 PM
+
+* Introduction round
+
+* CH Core
+   * [#284](https://github.com/hl7ch/ch-core/issues/284): Check BER/UIDB identifiers
+   * [Open issues](https://github.com/hl7ch/ch-core/issues) 
+
+* Update on the ongoing work on Swiss IGs
+   * CH Term ([ci-build](https://build.fhir.org/ig/hl7ch/ch-epr-term/branches/master/index.html)): move the terminology (which can be used regardless of the use case) from the exchange formats to CH Term
+      * CH EPR Term renamed to CH Term
+      * terminology moved: CH Core, CH EMED, CH AllergyIntolerance, CH VACD
+      * ongoing work
+   * CH Core ([ci-build](https://build.fhir.org/ig/hl7ch/ch-core/branches/master/index.html)): base profiles from exchange formats in CH Core
+      * done for: CH EMED, CH AllergyIntolerance, CH VACD
+
+* Ballot 2023 
+   * published: CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC
+   * CH LAB-Order: resolution of objections
+   * Informative Ballots published: CH EPR mHealth, CH ATC, CH EPR PPQm
+
+* Ballot 2024 ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
+   * tentative: CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC, CH RAD-Order, CH LAB-Order, CH LAB-Report
+   * Informative Ballots: CH Term, CH EPR FHIR (CH EPR mHealth, CH EPR PPQm), CH ATC, CH IPS
+   * Agenda   
+     10.05.2024 - IG delivery   
+     14.05.2024 - TC meeting: Announcement of voting procedure, ballot, newsletter   
+     17.05.2024 - Publication of FHIR IG's   
+     05.08.2024 - End of registration for voting   
+     06.08.2024 - Start of ballot   
+     30.09.2024 - End of voting procedure   
+     18.10.2024 - Publication of interim result of voting procedure to participants   
+     29.11.2024 - Publication of result of voting procedure, start of objection period   
+     13.12.2024 - End of objection period   
+  
+* Meetings/Events 
+   * **HL7.ch FHIR Telco**: Wed, 24.04.2024, 2:00 PM - 3:00 PM 
+   * [Annual Meeting HL7.ch & IHE Suisse](https://www.hl7.ch/de/aktuell/veranstaltungen/mitgliederversammlung-2024/): 25.04.2024, Olten
+   * Save the date: [TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/tc-meeting-am-14-mai-2024/): 14.05.2024 ([registration](https://forms.gle/uwMX4xRvffSqxtsK8))
+   
+* AOB
+
+**Participants (12):**     
+Benjamin Arfa, Daniel Vazquez, Emmanuel Eschmann, Fabian Schwarzer, François von Kaenel, Juerg Bleuer, Marcel Hanselmann, Michaela Ziegler, Quentin Ligier, Stephan Gerhard, Walter Wellauer, Oliver Egger 
+
+***
 
 ### Wed, 28.02.2024, 2:00 PM - 3:00 PM
 
