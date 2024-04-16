@@ -9,17 +9,11 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 **Agenda:**
 
 * CH Core
-   * #...
+   * [CH Core #116](https://github.com/hl7ch/ch-core/issues/116): CH Core Coverage Profile
+   * [CH Core #119](https://github.com/hl7ch/ch-core/issues/119): CH Core base profiles
+   * [CH Term #24](https://github.com/hl7ch/ch-epr-term/issues/24): include terminology of swiss exchange formats
    * [Open issues](https://github.com/hl7ch/ch-core/issues) 
    * Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
-
-* Update on the ongoing work on Swiss IGs
-   * CH Term ([ci-build](https://build.fhir.org/ig/hl7ch/ch-epr-term/branches/master/index.html)): move the terminology (which can be used regardless of the use case) from the exchange formats to CH Term
-      * CH EPR Term renamed to CH Term
-      * terminology moved: CH Core, CH EMED, CH AllergyIntolerance, CH VACD
-      * ongoing work
-   * CH Core ([ci-build](https://build.fhir.org/ig/hl7ch/ch-core/branches/master/index.html)): base profiles from exchange formats in CH Core
-      * done for: CH EMED, CH AllergyIntolerance, CH VACD
 
 * Ballot 2023 
    * published: CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC
