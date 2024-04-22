@@ -10,6 +10,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 * CH Core
    * [CH Core #116](https://github.com/hl7ch/ch-core/issues/116): CH Core Coverage Profile
+   * [CH Core #287](https://github.com/hl7ch/ch-core/issues/287): Identifier slicing
    * [CH Core #119](https://github.com/hl7ch/ch-core/issues/119): CH Core base profiles, see new introduced base profiles mentioned in [changelog](https://build.fhir.org/ig/hl7ch/ch-core/changelog.html)
    * [Open issues](https://github.com/hl7ch/ch-core/issues) 
    * Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
