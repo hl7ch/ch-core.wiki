@@ -4,6 +4,55 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
+### Wed, 08.05.2024, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
+
+* CH Core
+   * [CH Core #119](https://github.com/hl7ch/ch-core/issues/119): CH Core base profiles, see new introduced base profiles mentioned in [changelog](https://build.fhir.org/ig/hl7ch/ch-core/changelog.html) 
+   * [Open issues](https://github.com/hl7ch/ch-core/issues) 
+
+* CH Term
+   * [CH Term #24](https://github.com/hl7ch/ch-epr-term/issues/24): include terminology of swiss exchange formats
+
+* Ballot 2023 
+   * published: CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC
+   * CH LAB-Order: resolution of objections
+   * Informative Ballots published: CH EPR mHealth, CH ATC, CH EPR PPQm
+
+* Ballot 2024 ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
+   * tentative: CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC, CH RAD-Order, CH LAB-Order, CH LAB-Report
+   * Informative Ballots: CH Term, CH EPR FHIR (CH EPR mHealth, CH EPR PPQm), CH ATC, CH IPS
+   * Agenda   
+     10.05.2024 - IG delivery   
+     14.05.2024 - TC meeting: Announcement of voting procedure, ballot, newsletter   
+     17.05.2024 - Publication of FHIR IG's   
+     05.08.2024 - End of registration for voting   
+     06.08.2024 - Start of ballot   
+     30.09.2024 - End of voting procedure   
+     18.10.2024 - Publication of interim result of voting procedure to participants   
+     29.11.2024 - Publication of result of voting procedure, start of objection period   
+     13.12.2024 - End of objection period   
+     
+* Meetings/Events 
+   * [Annual Meeting HL7.ch & IHE Suisse](https://www.hl7.ch/de/aktuell/veranstaltungen/mitgliederversammlung-2024/): 25.04.2024, Olten
+   * [TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/tc-meeting-am-14-mai-2024/): 14.05.2024 ([registration](https://forms.gle/uwMX4xRvffSqxtsK8))
+   * **HL7.ch FHIR Telco**: Wed, 22.05.2024, 2:00 PM - 3:00 PM 
+   
+* AOB
+
+
+_**Google Meet:**_   
+_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
+_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
+_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+
+
+
+## History:
+
 ### Wed, 24.04.2024, 2:00 PM - 3:00 PM
 
 **Agenda:**
@@ -11,12 +60,12 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 * CH Core
    * [CH Core #116](https://github.com/hl7ch/ch-core/issues/116): CH Core Coverage Profile
    * [CH Core #287](https://github.com/hl7ch/ch-core/issues/287): Identifier slicing
-   * [CH Core #119](https://github.com/hl7ch/ch-core/issues/119): CH Core base profiles, see new introduced base profiles mentioned in [changelog](https://build.fhir.org/ig/hl7ch/ch-core/changelog.html)
+   * [CH Core #119](https://github.com/hl7ch/ch-core/issues/119): CH Core base profiles, see new introduced base profiles mentioned in [changelog](https://build.fhir.org/ig/hl7ch/ch-core/changelog.html) -> moved to 08.05.
    * [Open issues](https://github.com/hl7ch/ch-core/issues) 
    * Please put an issue on the agenda for our calls (send an e-mail before) if you want to 
 
 * CH Term
-   * [CH Term #24](https://github.com/hl7ch/ch-epr-term/issues/24): include terminology of swiss exchange formats
+   * [CH Term #24](https://github.com/hl7ch/ch-epr-term/issues/24): include terminology of swiss exchange formats -> moved to 08.05.
 
 * Ballot 2023 
    * published: CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC
@@ -43,16 +92,12 @@ _Note: Agenda items from participants are very welcome and can be communicated i
    * [TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/tc-meeting-am-14-mai-2024/): 14.05.2024 ([registration](https://forms.gle/uwMX4xRvffSqxtsK8))
    
 * AOB
+   * [HL7 FHIR Foundational Exam Pilot - The New HL7 Credentialing Program](https://www.hl7.org/training/fhir-exam.cfm)
 
-
-_**Google Meet:**_   
-_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
-_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
-_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+**Participants (14):**     
+Daniel Vazquez, Daniel Ratschiller, Dmytro Rud, Fabian Schwarzer, Gabriel Hess, Lucas Antelo, Marcel Hanselmann, Michaela Ziegler, Oliver Egger, Patrick Jolo, Quentin Ligier, Roeland Luykx, Thomas Weilenmann, Walter Wellauer
 
 ***
-
-## History:
 
 ### Wed, 10.04.2024, 2:00 PM - 2:20 PM
 
