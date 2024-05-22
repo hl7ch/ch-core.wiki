@@ -74,8 +74,10 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 * AOB
    * Emmanuel: will present at openEHR.ch symposium next week (27.5), see also presentation of Grahame [link](https://www.linkedin.com/posts/jan-de-lange-83314822_slide-deck-grahame-grieve-2024-may-ugcPost-7195990843646697473-1iPK/?utm_source=share&utm_medium=member_desktop)
 
-* Participants:
-  Gabriel Hess, Emmanuel Eschmann, Dmytro Rud, Oliver Egger
+**Participants (4):**   
+Gabriel Hess, Emmanuel Eschmann, Dmytro Rud, Oliver Egger
+ 
+***
 
 ### Wed, 08.05.2024, 2:00 PM - 3:00 PM
 
@@ -122,6 +124,8 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 
 **Participants (11):**     
 Dmytro Rud, Marcel Hanselmann, Daniel Vazquez,  Fabian Schwarzer, Walter Wellauer, Benjamin Arfa, Lucas Antelo, Daniel Ratschiller, Roeland Luykx, Gabriel Hess, Oliver Egger 
+
+***
 
 ### Wed, 24.04.2024, 2:00 PM - 3:00 PM
 
