@@ -16,8 +16,8 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * CH LAB-Order: resolution of objections
 
 * Ballot 2024 ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
-   * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC, CH RAD-Order, CH LAB-Order, CH LAB-Report, CH IPS
-   * Informative Ballots: CH Term, CH EPR FHIR (CH EPR mHealth, CH EPR PPQm), CH ATC
+   * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC, CH RAD-Order, CH LAB-Report, CH IPS
+   * Informative Ballots: CH EPR FHIR (CH EPR mHealth, CH EPR PPQm), CH ATC
    * Agenda   
      05.08.2024 - End of registration for voting   
      06.08.2024 - Start of ballot   
@@ -57,8 +57,8 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * CH LAB-Order: resolution of objections
 
 * Ballot 2024 ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
-   * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC, CH RAD-Order, CH LAB-Order, CH LAB-Report, CH IPS
-   * Informative Ballots: CH Term, CH EPR FHIR (CH EPR mHealth, CH EPR PPQm), CH ATC
+   * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC, CH RAD-Order, CH LAB-Report, CH IPS
+   * Informative Ballots: CH EPR FHIR (CH EPR mHealth, CH EPR PPQm), CH ATC
    * Agenda   
      17.05.2024 - Publication of FHIR IG's   
      05.08.2024 - End of registration for voting   
