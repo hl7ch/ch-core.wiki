@@ -4,18 +4,14 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-
-### Wed, 08.05.2024, 2:00 PM - 3:00 PM
+### Wed, 19.06.2024, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
-* CH Core
-   * [Open issues](https://github.com/hl7ch/ch-core/issues) 
-
+* CH Core 
 * CH Term
-
 * Ballot 2023 
    * CH LAB-Order: resolution of objections
 
@@ -23,9 +19,6 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC, CH RAD-Order, CH LAB-Order, CH LAB-Report, CH IPS
    * Informative Ballots: CH Term, CH EPR FHIR (CH EPR mHealth, CH EPR PPQm), CH ATC
    * Agenda   
-     10.05.2024 - IG delivery   
-     14.05.2024 - TC meeting: Announcement of voting procedure, ballot, newsletter   
-     17.05.2024 - Publication of FHIR IG's   
      05.08.2024 - End of registration for voting   
      06.08.2024 - Start of ballot   
      30.09.2024 - End of voting procedure   
@@ -34,12 +27,9 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
      13.12.2024 - End of objection period   
      
 * Meetings/Events 
-   * [Annual Meeting HL7.ch & IHE Suisse](https://www.hl7.ch/de/aktuell/veranstaltungen/mitgliederversammlung-2024/): 25.04.2024, Olten
-   * [TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/tc-meeting-am-14-mai-2024/): 14.05.2024 ([registration](https://forms.gle/uwMX4xRvffSqxtsK8))
-   * Telco summer break, monthly cycle? 
+   * probably monthly cycle until ballot finishes, next meeting 19.6 
    
 * AOB
-
 
 _**Google Meet:**_   
 _[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
@@ -49,6 +39,43 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 
 
 ## History:
+
+### Wed, 22.05.2024, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
+
+* CH Core 
+   * 5.0.0-ballot published see fhir.ch
+   * [Open issues](https://github.com/hl7ch/ch-core/issues) 
+
+* CH Term
+   * new version published https://fhir.ch/ig/ch-term/index.html
+
+* Ballot 2023 
+   * CH LAB-Order: resolution of objections
+
+* Ballot 2024 ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
+   * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC, CH RAD-Order, CH LAB-Order, CH LAB-Report, CH IPS
+   * Informative Ballots: CH Term, CH EPR FHIR (CH EPR mHealth, CH EPR PPQm), CH ATC
+   * Agenda   
+     17.05.2024 - Publication of FHIR IG's   
+     05.08.2024 - End of registration for voting   
+     06.08.2024 - Start of ballot   
+     30.09.2024 - End of voting procedure   
+     18.10.2024 - Publication of interim result of voting procedure to participants   
+     29.11.2024 - Publication of result of voting procedure, start of objection period   
+     13.12.2024 - End of objection period   
+     
+* Meetings/Events 
+   * probably monthly cycle until ballot finishes, next meeting 19.6 
+   
+* AOB
+   * Emmanuel: will present at openEHR.ch symposium next week (27.5), see also presentation of Grahame [link](https://www.linkedin.com/posts/jan-de-lange-83314822_slide-deck-grahame-grieve-2024-may-ugcPost-7195990843646697473-1iPK/?utm_source=share&utm_medium=member_desktop)
+
+* Participants:
+  Gabriel Hess, Emmanuel Eschmann, Dmytro Rud, Oliver Egger
 
 ### Wed, 08.05.2024, 2:00 PM - 3:00 PM
 
