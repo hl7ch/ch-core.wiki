@@ -11,6 +11,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
 * CH Core 
+   * [#289](https://github.com/hl7ch/ch-core/issues/289): Validation issue with display values
 * CH Term
 * Ballot 2023 
    * CH LAB-Order: resolution of objections
