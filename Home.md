@@ -12,6 +12,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 
 * CH Core 
    * [#289](https://github.com/hl7ch/ch-core/issues/289): Validation issue with display values
+   * [#126](https://github.com/hl7ch/ch-core/issues/126): CH Core Practitioner und NIF?
 * CH Term
 * Ballot 2023 
    * CH LAB-Order: resolution of objections
