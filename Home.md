@@ -13,9 +13,9 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 * CH Core 
    * [#289](https://github.com/hl7ch/ch-core/issues/289): Validation issue with display values
    * [#126](https://github.com/hl7ch/ch-core/issues/126): CH Core Practitioner und NIF?
-* CH Term
+
 * Ballot 2023 
-   * CH LAB-Order: resolution of objections
+   * CH LAB-Order: resolution of objections done
 
 * Ballot 2024 ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
    * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC, CH RAD-Order, CH LAB-Report, CH IPS
@@ -27,9 +27,11 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
      18.10.2024 - Publication of interim result of voting procedure to participants   
      29.11.2024 - Publication of result of voting procedure, start of objection period   
      13.12.2024 - End of objection period   
+
+* Bezug von Leistungsdaten von den Versicherern (abgerechneten Arztbesuche), Andreas Unseld
      
 * Meetings/Events 
-   * probably monthly cycle until ballot finishes, next meeting 19.6 
+   * Next telco: 03.07.2024
    
 * AOB
 
@@ -38,7 +40,7 @@ _[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_
 _Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
 _Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
 
-
+***
 
 ## History:
 
