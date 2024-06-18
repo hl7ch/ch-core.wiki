@@ -31,7 +31,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 * Bezug von Leistungsdaten von den Versicherern (abgerechneten Arztbesuche), Andreas Unseld
      
 * Meetings/Events 
-   * Next telco: 03.07.2024
+   * Next telco: 31.07.2024
    
 * AOB
 
