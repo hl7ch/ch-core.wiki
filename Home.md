@@ -21,7 +21,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC, CH RAD-Order, CH LAB-Report, CH IPS
    * Informative Ballots: CH EPR FHIR (CH EPR mHealth, CH EPR PPQm), CH ATC
    * Agenda   
-     05.08.2024 - End of registration for voting   
+     05.08.2024 - End of registration for voting ([registration form](https://forms.gle/f8X96Yx2Tha84p6U7))   
      06.08.2024 - Start of ballot   
      30.09.2024 - End of voting procedure   
      18.10.2024 - Publication of interim result of voting procedure to participants   
