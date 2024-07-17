@@ -10,7 +10,8 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
-* CH Core 
+* CH Core
+   * [#293](https://github.com/hl7ch/ch-core/issues/293): Patient.gender description
    * [#292](https://github.com/hl7ch/ch-core/issues/292): CH Core Claim Resource Profile
    * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5
    * [#125](https://github.com/hl7ch/ch-core/issues/125): CHOP
