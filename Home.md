@@ -26,7 +26,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
      13.12.2024 - End of objection period   
      
 * Meetings/Events 
-   * Next telcos: 28.08.2024
+   * Next telcos: 28.08.2024, 11.09.2024
    * [EPR projectathon](https://www.e-health-suisse.ch/technik/epd-projectathon/epr-projectathon-2024): 16th to 20th September 2024 
    
 * AOB
