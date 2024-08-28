@@ -4,7 +4,41 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 28.08.2024, 2:00 PM - 3:00 PM
+### Wed, 11.09.2024, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
+
+* CH Core
+   * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5
+
+* Ballot 2024 ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
+   * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC, CH RAD-Order, CH LAB-Report, CH IPS
+   * Informative Ballots: CH EPR FHIR, CH ATC
+   * Agenda     
+     06.08.2024 - Start of ballot   
+     30.09.2024 - End of voting procedure   
+     18.10.2024 - Publication of interim result of voting procedure to participants   
+     29.11.2024 - Publication of result of voting procedure, start of objection period   
+     13.12.2024 - End of objection period   
+     
+* Meetings/Events 
+   * Next telcos: 25.09.2024, 09.10.2024
+   * [EPR projectathon](https://www.e-health-suisse.ch/technik/epd-projectathon/epr-projectathon-2024): 16th to 20th September 2024 
+   
+* AOB
+
+_**Google Meet:**_   
+_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
+_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
+_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+
+***
+
+## History:
+
+### Wed, 28.08.2024, 2:00 PM - 2:10 PM
 
 **Agenda:**
 
@@ -27,17 +61,19 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 * Meetings/Events 
    * Next telcos: 11.09.2024, 25.09.2024
    * [EPR projectathon](https://www.e-health-suisse.ch/technik/epd-projectathon/epr-projectathon-2024): 16th to 20th September 2024 
-   
-* AOB
 
-_**Google Meet:**_   
-_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
-_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
-_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+**Participants (9):**   
+Andreas Unseld, 
+Dmytro Rud, 
+Lucas Antelo, 
+Marcel Hanselmann, 
+Michael Rebsamen, 
+Michaela Ziegler, 
+Oliver Egger, 
+Quentin Ligier, 
+Walter Wellauer  
 
 ***
-
-## History:
 
 ### Wed, 14.08.2024, 2:00 PM - 3:00 PM
 
