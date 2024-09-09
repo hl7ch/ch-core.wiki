@@ -4,7 +4,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 11.09.2024, 2:00 PM - 3:00 PM
+### Wed, 25.09.2024, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
@@ -24,7 +24,8 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
      13.12.2024 - End of objection period   
      
 * Meetings/Events 
-   * Next telcos: 25.09.2024, 09.10.2024
+   * Next telcos: 09.10.2024, 09.10.2024
+   * TC Meeting: 12.11.2024, 14-17, Zürich
    * [EPR projectathon](https://www.e-health-suisse.ch/technik/epd-projectathon/epr-projectathon-2024): 16th to 20th September 2024 
    
 * AOB
