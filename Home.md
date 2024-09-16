@@ -17,15 +17,14 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC, CH RAD-Order, CH LAB-Report, CH IPS
    * Informative Ballots: CH EPR FHIR, CH ATC
    * Agenda     
-     06.08.2024 - Start of ballot   
-     30.09.2024 - End of voting procedure   
+     **30.09.2024 - End of voting procedure**   
      18.10.2024 - Publication of interim result of voting procedure to participants   
      29.11.2024 - Publication of result of voting procedure, start of objection period   
      13.12.2024 - End of objection period   
      
 * Meetings/Events 
    * Next telcos: 09.10.2024, 09.10.2024
-   * TC Meeting: 12.11.2024, 14-17, Zürich
+   * [TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/): 12.11.2024, 2:00 PM - 5:00 PM, Zürich
    * [EPR projectathon](https://www.e-health-suisse.ch/technik/epd-projectathon/epr-projectathon-2024): 16th to 20th September 2024 
    
 * AOB
