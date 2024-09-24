@@ -25,7 +25,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 * Meetings/Events 
    * Next telcos: 09.10.2024, 09.10.2024
    * [TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/): 12.11.2024, 2:00 PM - 5:00 PM, Zürich
-   * [EPR projectathon](https://www.e-health-suisse.ch/technik/epd-projectathon/epr-projectathon-2024): 16th to 20th September 2024 
+      * We are looking for two input presentations. We would be happy if someone could present a FHIR project.
    
 * AOB
 
