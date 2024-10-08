@@ -11,6 +11,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
 * CH Core
+   * [Feedback from Ballot CH Core STU 5](https://github.com/hl7ch/ch-core/blob/master/ballots/5.0.0-ballot.md)
    * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5
    * [#300](https://github.com/hl7ch/ch-core/issues/300): Original Representation Guidance
 
