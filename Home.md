@@ -4,6 +4,39 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
+### Wed, 23.10.2024, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
+
+* CH Core
+   * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5
+
+* Ballot 2024 ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
+   * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC, CH RAD-Order, CH LAB-Report, CH IPS
+   * Informative Ballots: CH EPR FHIR, CH ATC
+   * Agenda     
+     18.10.2024 - Publication of interim result of voting procedure to participants   
+     29.11.2024 - Publication of result of voting procedure, start of objection period   
+     13.12.2024 - End of objection period   
+     
+* Meetings/Events 
+   * Next telcos: 
+   * [TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/): 12.11.2024, 2:00 PM - 5:00 PM, Zürich
+      * We are looking for two input presentations. We would be happy if someone could present a FHIR project.
+   
+* AOB
+
+_**Google Meet:**_   
+_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
+_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
+_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+
+***
+
+## History:
+
 ### Wed, 09.10.2024, 2:00 PM - 3:00 PM
 
 **Agenda:**
@@ -12,7 +45,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 
 * CH Core
    * [Feedback from Ballot CH Core STU 5](https://github.com/hl7ch/ch-core/blob/master/ballots/5.0.0-ballot.md)
-   * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5
+   * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5 -> no updates
    * [#300](https://github.com/hl7ch/ch-core/issues/300): Original Representation Guidance
 
 * Ballot 2024 ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
@@ -29,15 +62,30 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
       * We are looking for two input presentations. We would be happy if someone could present a FHIR project.
    
 * AOB
+   * General question to FHIR community: Does an overview exist of who is using which Swiss IGs? (adoption rate, learnings form adopters)
+      - Participation of organizations at the annual projectathon (CH EMED, CH VACD, CH AllergyIntolerance, CH RAD-Order)
+         - see also https://www.e-health-suisse.ch/upload/documents/2024_Maturity_levels.pdf
+      - CH LAB-Report indirect tested at side event projectation (2024) for CH ELM
+      - CH ATC is in use (EPR requirement)
+      - CH EMS no implementation so far
+   * New projects on EU level:
+     https://chat.fhir.org/#narrow/stream/242580-europe/topic/Kick.20off.20call.20new.20HL7.20Europe.20FHIR.20IGs.20-.20OCT.204th 
 
-_**Google Meet:**_   
-_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
-_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
-_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+**Participants (12):**   
+Andreas Unseld, 
+Daniel Vasquez, 
+Dmytro Rud, 
+Emmanuel Eschmann, 
+Juerg Bleuer, 
+Lucas Antelo, 
+Marcel Hanselmann, 
+Michael Rebsamen, 
+Michaela Ziegler, 
+Oliver Egger, 
+Roeland Luykx, 
+participant with German phone number
 
 ***
-
-## History:
 
 ### Wed, 25.09.2024, 2:00 PM - 3:00 PM
 
