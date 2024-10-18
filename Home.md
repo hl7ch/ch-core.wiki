@@ -13,6 +13,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 * CH Core
    * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5
    * Information: [#299](https://github.com/hl7ch/ch-core/issues/299) & [CH Term #41](https://github.com/hl7ch/ch-term/issues/41) added to [changelog](https://build.fhir.org/ig/hl7ch/ch-core/branches/master/changelog.html) as open issues/feature request for the next version
+   * [#303](https://github.com/hl7ch/ch-core/issues/303): Entry Resource Cross References, Usage/Description
 
 * Ballot 2024 ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
    * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC, CH RAD-Order, CH LAB-Report, CH IPS
