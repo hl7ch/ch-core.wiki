@@ -10,7 +10,8 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
-* CH LAB-Report: Introduction to new profile overview (ballot comment) (Patrick & Marcel)
+* CH LAB-Report
+   * Introduction to new profile overview (ballot comment) (Patrick & Marcel)
 
 * CH Core
    * [#303](https://github.com/hl7ch/ch-core/issues/303): Entry Resource Cross References, Usage/Description (Roeland)
