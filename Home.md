@@ -32,7 +32,6 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 * Meetings/Events 
    * Next telcos: 20.11 (6.11 cancelled)
    * [TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/): 12.11.2024, 2:00 PM - 5:00 PM, Zürich
-      * We are looking for two input presentations. We would be happy if someone could present a FHIR project.
    
 * AOB
 
