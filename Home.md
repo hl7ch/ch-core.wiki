@@ -4,6 +4,38 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
+### Wed, 20.11.2024, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
+
+* CH Core
+   * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5 (Michael & Walter)
+
+* Ballot 2024 ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
+   * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC, CH RAD-Order, CH LAB-Report, CH IPS
+   * Informative Ballots: CH EPR FHIR, CH ATC
+   * Agenda     
+     18.10.2024 - Publication of interim result of voting procedure to participants   
+     29.11.2024 - Publication of result of voting procedure, start of objection period   
+     13.12.2024 - End of objection period   
+     
+* Meetings/Events 
+   * Next telcos: 04.12., 18.12.
+   * [TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/): 12.11.2024, 2:00 PM - 5:00 PM, Zürich
+   
+* AOB
+
+_**Google Meet:**_   
+_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
+_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
+_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+
+***
+
+## History:
+
 ### Wed, 23.10.2024, 2:00 PM - 3:00 PM
 
 **Agenda:**
@@ -12,11 +44,31 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 
 * CH LAB-Report
    * Introduction to new profile overview (ballot comment) (Patrick & Marcel)
+   - Topic to discuss:
+      - Several profiles with only few differences
+      - Ballot feedback to merge those profiles
+      - Today presentation of a possible resolution and explanation why some of the profiles can't be merged
+   - Questions Michael: 
+      - 3 Profiles (platelet count, platelet distribution width, platelet mean volume) with only a different loinc code, why do we have 3 profiles instead of 1?
+         - The reason is the different cardinalities in the panel, where these profiles are referenced.
+	     - Oliver: This would be a good approach to specify that and not using constraints in the panel profile.
+      - What is the end goal? How deep should we go in the IG?
+      - Why do we do that deepness in the Swiss IG and not on the level of EU? Shouldn't we just do the Swiss specific topics?  
+         - Panels are not Swiss specific, they should give a guidance. It is now statet as optional in the IG.
+	     - Added a dragon box, to say, that it is guidance and optional and we would collect feedback on it.
+	     - Oliver: It's not clear, if that helps the Swiss laboratories. 	  
+   - Statement Gabriel: Proposal to have example instances to the different topics instead of profiles.  
+      - All profiles already have examples. 
+   - Question to Lab Group: Who will implement it and do they see an advantage of all these profiles?
 
 * CH Core
    * [#303](https://github.com/hl7ch/ch-core/issues/303): Entry Resource Cross References, Usage/Description (Roeland)
+      - Task in CH VACD: Explanation how this cross referencing works
+      - Extension is located in CH Core: In this context the description of the extension was improved
    * Information: [#299](https://github.com/hl7ch/ch-core/issues/299) & [CH Term #41](https://github.com/hl7ch/ch-term/issues/41) added to [changelog](https://build.fhir.org/ig/hl7ch/ch-core/branches/master/changelog.html) as open issues/feature request for the next version (Michaela)
    * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5 (Michael & Walter)
+      - goal integrate a R4 profile in CH Core (we can discuss the modelling in R5 and/or R4, that does not matter)
+      - do it in R5 backporting to R4 is also possible
 
 * CH Term
   * [#66](https://github.com/hl7ch/ch-term/issues/66): canonical for TARPSY?
@@ -34,15 +86,27 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * [TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/): 12.11.2024, 2:00 PM - 5:00 PM, Zürich
    
 * AOB
+   * [https://www.ehealthstandards.ch/](https://www.ehealthstandards.ch/)
 
-_**Google Meet:**_   
-_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
-_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
-_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+**Participants (15):**   
+Andreas Unseld, 
+Daniel Vasquez, 
+Daniel Ratschiller, 
+Dmytro Rud, 
+Emmanuel Eschmann, 
+Gabriel Hess, 
+Lucas Antelo, 
+Marcel Hanselmann, 
+Michael Rebsamen, 
+Michaela Ziegler, 
+Oliver Egger, 
+Patrick Jolo, 
+Quentin Ligier, 
+Roeland Luykx, 
+Walter Wellauer
+
 
 ***
-
-## History:
 
 ### Wed, 09.10.2024, 2:00 PM - 3:00 PM
 
