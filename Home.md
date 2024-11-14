@@ -11,19 +11,19 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
 * CH Core
+   * [#306](https://github.com/hl7ch/ch-core/issues/306): New IG publisher warning about discriminator type 'pattern'
+      * **Please note**: this adaption need to be done in every IG
    * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5 (Michael & Walter)
 
 * Ballot 2024 ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
    * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC, CH RAD-Order, CH LAB-Report, CH IPS
    * Informative Ballots: CH EPR FHIR, CH ATC
    * Agenda     
-     18.10.2024 - Publication of interim result of voting procedure to participants   
      29.11.2024 - Publication of result of voting procedure, start of objection period   
      13.12.2024 - End of objection period   
      
 * Meetings/Events 
    * Next telcos: 04.12., 18.12.
-   * [TC Meeting](https://www.hl7.ch/de/aktuell/veranstaltungen/): 12.11.2024, 2:00 PM - 5:00 PM, Zürich
    
 * AOB
 
