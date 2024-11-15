@@ -12,7 +12,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 
 * CH Core
    * [#306](https://github.com/hl7ch/ch-core/issues/306): New IG publisher warning about discriminator type 'pattern'
-      * **Please note**: this adaption need to be done in every IG
+      * **Please note**: this adaption need to be done in various IGs -> MZ did a check on the IGs from the ballot and raised an issue where pattern is used
    * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5 (Michael & Walter)
 
 * Ballot 2024 ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
