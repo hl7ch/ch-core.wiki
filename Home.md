@@ -11,11 +11,9 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
 * CH Core
-   * [#306](https://github.com/hl7ch/ch-core/issues/306): New IG publisher warning about discriminator type 'pattern'
-      * **Please note**: this adaption need to be done in various IGs -> MZ did a check on the IGs from the ballot and raised an issue where pattern is used
    * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5 (Michael & Walter)
 
-* Ballot 2024 ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
+* Ballots 2024 ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
    * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC, CH RAD-Order, CH LAB-Report, CH IPS
    * Informative Ballots: CH EPR FHIR, CH ATC
    * Agenda     
@@ -24,6 +22,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
      
 * Meetings/Events 
    * Next telcos: 18.12.
+   * Save the date: Annual assembly of HL7 Switzerland & IHE Suisse on Tue, April 29, 2025 
    
 * AOB
 
