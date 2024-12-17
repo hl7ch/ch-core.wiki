@@ -4,24 +4,24 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 4.12.2024, 2:00 PM - 3:00 PM
+### Wed, 18.12.2024, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
-* CH Core
+* CH Core STU6
+   * [#309](https://github.com/hl7ch/ch-core/issues/309): add warning to ZSR #309
    * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5 (Michael & Walter)
 
 * Ballots 2024 ([rules](https://www.hl7.ch/default/assets/File/Technisches_Komitee/20220409_BallotVerfahrenHL7Schweiz.pdf))
    * CH Core, CH EMED, CH VACD, CH AllergyIntolerance, CH ORF, CH eTOC, CH RAD-Order, CH LAB-Report, CH IPS
    * Informative Ballots: CH EPR FHIR, CH ATC
    * Agenda     
-     29.11.2024 - Publication of result of voting procedure, start of objection period   
      13.12.2024 - End of objection period   
      
 * Meetings/Events 
-   * Next telcos: 18.12.
+   * Next telcos: 15.1.2025
    * Save the date: Annual assembly of HL7 Switzerland & IHE Suisse on Tue, April 29, 2025 
    
 * AOB
