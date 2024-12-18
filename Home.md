@@ -15,8 +15,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
      
 * Meetings/Events 
    * Next telco: 19.01.2025
-   * Annual assembly of HL7 Switzerland & IHE Suisse ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/save-the-date-hl7-ihe-tag-2025-mit-jubilaeumsabend/)
-), [fr](https://www.hl7.ch/fr/actualites/evenements/colloque-assemblee-generale-2025/)): Tue, April 29, 2025 
+   * Annual assembly of HL7 Switzerland & IHE Suisse ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/save-the-date-hl7-ihe-tag-2025-mit-jubilaeumsabend/), [fr](https://www.hl7.ch/fr/actualites/evenements/colloque-assemblee-generale-2025/)): Tue, April 29, 2025 
    
 * AOB
 
