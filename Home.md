@@ -12,6 +12,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 
 * CH Core STU6
    * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5 (Michael & Walter)
+   * [#302](https://github.com/hl7ch/ch-core/issues/302): CH Core Encounter - allow possible references
      
 * Meetings/Events 
    * Next telco: 29.01.2025
