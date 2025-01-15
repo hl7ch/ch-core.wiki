@@ -4,18 +4,17 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 15.01.2025, 2:00 PM - 3:00 PM
+### Wed, 29.01.2025, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
-* CH Core STU6
+* CH Core STU 6
    * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5 (Michael & Walter)
-   * [#302](https://github.com/hl7ch/ch-core/issues/302): CH Core Encounter - allow possible references
      
 * Meetings/Events 
-   * Next telco: 29.01.2025
+   * Next telco: 26.02.2025
    * Annual assembly of HL7 Switzerland & IHE Suisse ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/save-the-date-hl7-ihe-tag-2025-mit-jubilaeumsabend/), [fr](https://www.hl7.ch/fr/actualites/evenements/colloque-assemblee-generale-2025/)): Tue, April 29, 2025 
    
 * AOB
@@ -29,6 +28,29 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 ***
 
 ## History:
+
+### Wed, 15.01.2025, 2:00 PM - 2:15 PM
+
+* CH Core STU 6
+   * [#302](https://github.com/hl7ch/ch-core/issues/302): CH Core Encounter - allow possible references
+     
+* Meetings/Events 
+   * Next telco: 29.01.2025
+   * Annual assembly of HL7 Switzerland & IHE Suisse ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/save-the-date-hl7-ihe-tag-2025-mit-jubilaeumsabend/), [fr](https://www.hl7.ch/fr/actualites/evenements/colloque-assemblee-generale-2025/)): Tue, April 29, 2025 
+
+**Participants (10):**     
+Andreas Unseld, 
+Benjamin Arfa, 
+Daniel Ratschiller, 
+Daniel Vasquez, 
+Dmytro Rud, 
+Gabriel Hess, 
+Michael Rebsamen, 
+Michaela Ziegler, 
+Oliver Egger, 
+Walter Wellauer
+
+***
 
 ### Wed, 18.12.2024, 2:00 PM - 3:00 PM
 
