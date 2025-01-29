@@ -16,6 +16,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 * CH Core STU 6
    * [#315](https://github.com/hl7ch/ch-core/issues/315): CH Core Patient - citizenship binding extensible as required
    * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5 (Michael & Walter)
+   * SCT Swiss Extension expansion parameter: [#313 CH Core](https://github.com/hl7ch/ch-core/issues/313), [#83 CH Term](https://github.com/hl7ch/ch-term/issues/83)
      
 * Meetings/Events 
    * Next telco: 26.02.2025
