@@ -4,21 +4,17 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 26.02.2025, 2:00 PM - 3:00 PM
+### Wed, 12.03.2025, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
-* CH Term
-   * [PR for governance update](https://github.com/hl7ch/ch-term/pull/81) -> feel free to add your feedback
-
 * CH Core STU 6
-   * [#318](https://github.com/hl7ch/ch-core/issues/318): CH Core Location - relax min card of name
    * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5 (Michael & Walter)
      
 * Meetings/Events 
-   * Next telco: 12.03.2025
+   * Next telco: 26.03.2025
    * Annual assembly of HL7 Switzerland & IHE Suisse ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/save-the-date-hl7-ihe-tag-2025-mit-jubilaeumsabend/), [fr](https://www.hl7.ch/fr/actualites/evenements/colloque-assemblee-generale-2025/)): Tue, April 29, 2025 
    * TC meeting ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/save-the-date-tc-meeting-am-20-mai-2025/), [fr](https://www.hl7.ch/fr/actualites/evenements/save-the-date-reunion-du-comite-technique-le-20-mai-2025/)): Tue, May 20, 2025, 2:00 PM - 5:00 PM, online 
       * Input presentations: We welcome suggestions for topics and offers for contributions.
@@ -34,6 +30,40 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 ***
 
 ## History:
+
+### Wed, 26.02.2025, 2:00 PM - 2:15 PM
+
+* CH Term
+   * [PR for governance update](https://github.com/hl7ch/ch-term/pull/81) 
+
+* CH Core STU 6
+   * [#318](https://github.com/hl7ch/ch-core/issues/318): CH Core Location - relax min card of name
+   * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5 (Michael & Walter)
+     
+* Meetings/Events 
+   * Next telco: 12.03.2025
+   * Annual assembly of HL7 Switzerland & IHE Suisse ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/save-the-date-hl7-ihe-tag-2025-mit-jubilaeumsabend/), [fr](https://www.hl7.ch/fr/actualites/evenements/colloque-assemblee-generale-2025/)): Tue, April 29, 2025 
+   * TC meeting ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/save-the-date-tc-meeting-am-20-mai-2025/), [fr](https://www.hl7.ch/fr/actualites/evenements/save-the-date-reunion-du-comite-technique-le-20-mai-2025/)): Tue, May 20, 2025, 2:00 PM - 5:00 PM, online 
+      * Input presentations: We welcome suggestions for topics and offers for contributions.
+
+**Participants (15):**     
+Benjamin Arfa, 
+Daniel Ratschiller, 
+Daniel Vasquez, 
+Dmytro Rud, 
+Emmanuel Eschmann, 
+Gabriel Hess, 
+Katie Reynolds, 
+Marcel Hanselmann, 
+Michael Rebsamen, 
+Michaela Ziegler,  
+Patrick Jolo, 
+Quentin Ligier,
+Roeland Luykx, 
+Samuel Colin, 
+Walter Wellauer
+
+***
 
 ### Wed, 29.01.2025, 2:00 PM - 3:00 PM
 
