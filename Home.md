@@ -13,6 +13,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 * CH Core STU 6
    * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5 (Michael & Walter)
    * [#326](https://github.com/hl7ch/ch-core/issues/326): CH Core Patient EPR - gender 'unknown'
+   * [#325](https://github.com/hl7ch/ch-core/issues/325): CH Core Observation Results: Laboratory
    * [#308](https://github.com/hl7ch/ch-core/issues/308): Is slicing on $this correct?
    * [#324](https://github.com/hl7ch/ch-core/issues/324): CH Core Composition EPR
    * [#323](https://github.com/hl7ch/ch-core/issues/323): citizenship vs. nationality
