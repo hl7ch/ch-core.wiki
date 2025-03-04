@@ -13,6 +13,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 * CH Core STU 6
    * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5 (Michael & Walter)
    * [#308](https://github.com/hl7ch/ch-core/issues/308): Is slicing on $this correct?
+   * [#323](https://github.com/hl7ch/ch-core/issues/323): citizenship vs. nationality
      
 * Meetings/Events 
    * Next telco: 26.03.2025
