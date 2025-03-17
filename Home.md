@@ -11,13 +11,30 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
 * CH Core STU 6
+   * [#330](https://github.com/hl7ch/ch-core/issues/330): Add new VS imunglobulines for vaccinecode to Immunization (Roeland)
    * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5 (Michael & Walter)
    * [#326](https://github.com/hl7ch/ch-core/issues/326): CH Core Patient EPR - gender 'unknown'
    * [#325](https://github.com/hl7ch/ch-core/issues/325): CH Core Observation Results: Laboratory
    * [#308](https://github.com/hl7ch/ch-core/issues/308): Is slicing on $this correct?
    * [#324](https://github.com/hl7ch/ch-core/issues/324): CH Core Composition EPR
    * [#323](https://github.com/hl7ch/ch-core/issues/323): citizenship vs. nationality
-     
+
+* Ballot 2025
+   * Announcement period (min. 14d before start)
+     - Mon, 19.05.2025 IG delivery
+     - Tue, 20.05.2025 TC meeting: Announcement of ballots
+     - Mon, 26.05.2025 Publication of FHIR IG's
+     - Mon, 04.08.2025 End of registration for voting
+   * Voting procedure
+     - Tue, 05.08.2025 Start of ballot
+     - Tue, 30.09.2025 End of voting procedure
+     - Mon, 20.10.2025 Publication of interim result of voting procedure to participants
+   * Objection period
+     - Mon, 01.12.2025 Publication of result of voting procedure, start of objection period
+     - Mon, 15.12.2025    End of objection period
+   * Final publication
+     - End of year Publication
+    
 * Meetings/Events 
    * Next telco: 9.04.2025
    * Annual assembly of HL7 Switzerland & IHE Suisse ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/save-the-date-hl7-ihe-tag-2025-mit-jubilaeumsabend/), [fr](https://www.hl7.ch/fr/actualites/evenements/colloque-assemblee-generale-2025/)): Tue, April 29, 2025 
