@@ -12,13 +12,13 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 
 * CH Core STU 6
    * [#338](https://github.com/hl7ch/ch-core/issues/338): New IG publisher warnings about versioning
-   * [#315](https://github.com/hl7ch/ch-core/issues/315): CH Core Patient - citizenship binding extensible as required (Oliver)
    * [#325](https://github.com/hl7ch/ch-core/issues/325): CH Core Observation Results: Laboratory (Michaela)
    * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5 (Michael & Walter)
    * [#326](https://github.com/hl7ch/ch-core/issues/326): CH Core Patient EPR - gender 'unknown'
    * [#308](https://github.com/hl7ch/ch-core/issues/308): Is slicing on $this correct?
    * [#323](https://github.com/hl7ch/ch-core/issues/323): citizenship vs. nationality
    * [#324](https://github.com/hl7ch/ch-core/issues/324): CH Core Composition EPR
+   * [#315](https://github.com/hl7ch/ch-core/issues/315): CH Core Patient - citizenship binding extensible as required (Oliver)
 
 * Ballot 2025
    * Announcement period 
