@@ -4,6 +4,57 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
+### Wed, 23.04.2025, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
+
+* CH Core STU 6
+   * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5 (Michael & Walter)
+   * [#305](https://github.com/hl7ch/ch-core/issues/305): Are external Binary references allowed?
+   * [#326](https://github.com/hl7ch/ch-core/issues/326): CH Core Patient EPR - gender 'unknown'
+   * [#323](https://github.com/hl7ch/ch-core/issues/323): citizenship vs. nationality
+   * [#315](https://github.com/hl7ch/ch-core/issues/315): CH Core Patient - citizenship binding extensible as required (Oliver)
+
+* Ballot 2025
+   * Announcement period 
+     - Mon, 19.05.2025 IG delivery
+     - Tue, 20.05.2025 TC meeting: Announcement of ballots
+     - Mon, 26.05.2025 Publication of FHIR IG's
+     - Mon, 04.08.2025 End of registration for voting
+   * Voting procedure
+     - Tue, 05.08.2025 Start of ballot
+     - Tue, 30.09.2025 End of voting procedure
+     - Mon, 20.10.2025 Publication of interim result of voting procedure to participants
+   * Objection period
+     - Mon, 01.12.2025 Publication of result of voting procedure, start of objection period
+     - Mon, 15.12.2025    End of objection period
+   * Final publication
+     - End of year Publication
+   * Proposed IGs to go to ballot:
+      * STU Ballot: CH Core, CH EMED, CH VACD, CH LAB-Order, CH LAB-Report, CH IPS, CH EPREG
+      * Informative Ballot: CH EPR FHIR
+    
+* Meetings/Events 
+   * Next telco: 07.05.2025
+   * Annual assembly of HL7 Switzerland & IHE Suisse ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/save-the-date-hl7-ihe-tag-2025-mit-jubilaeumsabend/), [fr](https://www.hl7.ch/fr/actualites/evenements/colloque-assemblee-generale-2025/)): Tue, April 29, 2025 
+   * TC meeting ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/save-the-date-tc-meeting-am-20-mai-2025/), [fr](https://www.hl7.ch/fr/actualites/evenements/save-the-date-reunion-du-comite-technique-le-20-mai-2025/)): Tue, May 20, 2025, 2:00 PM - 5:00 PM, online 
+      * Input presentations: We welcome suggestions for topics and offers for contributions.
+         * evtl. Laura from Cistec with Consent topic
+   
+* AOB
+
+_**Google Meet:**_   
+_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
+_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
+_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+
+
+***
+
+## History:
+
 ### Wed, 09.04.2025, 2:00 PM - 3:00 PM
 
 **Agenda:**
@@ -16,7 +67,6 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5 (Michael & Walter)
    * [#308](https://github.com/hl7ch/ch-core/issues/308): Is slicing on $this correct?
    * [#324](https://github.com/hl7ch/ch-core/issues/324): CH Core Composition EPR
-
    * [#326](https://github.com/hl7ch/ch-core/issues/326): CH Core Patient EPR - gender 'unknown'
    * [#323](https://github.com/hl7ch/ch-core/issues/323): citizenship vs. nationality
    * [#315](https://github.com/hl7ch/ch-core/issues/315): CH Core Patient - citizenship binding extensible as required (Oliver)
@@ -49,15 +99,19 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    
 * AOB
 
-_**Google Meet:**_   
-_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
-_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
-_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+**Participants (10):**    
+Daniel Vasquez, 
+Dmytro Rud, 
+Emmanuel Eschmann, 
+Fabian Schwarzer, 
+Marcel Hanselmann, 
+Michael Rebsamen, 
+Michaela Ziegler, 
+Oliver Egger, 
+Quentin Ligier, 
+Roeland Luykx
 
-
-***
-
-## History:
+*** 
 
 ### Wed, 26.03.2025, 2:00 PM - 3:00 PM
 
