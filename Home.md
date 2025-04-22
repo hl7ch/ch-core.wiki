@@ -4,7 +4,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 23.04.2025, 2:00 PM - 3:00 PM
+### Wed, 7.05.2025, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
@@ -37,7 +37,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
       * Informative Ballot: CH EPR FHIR
     
 * Meetings/Events 
-   * Next telco: 07.05.2025
+   * Next telco: 21.05.2025
    * Annual assembly of HL7 Switzerland & IHE Suisse ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/save-the-date-hl7-ihe-tag-2025-mit-jubilaeumsabend/), [fr](https://www.hl7.ch/fr/actualites/evenements/colloque-assemblee-generale-2025/)): Tue, April 29, 2025 
    * TC meeting ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/save-the-date-tc-meeting-am-20-mai-2025/), [fr](https://www.hl7.ch/fr/actualites/evenements/save-the-date-reunion-du-comite-technique-le-20-mai-2025/)): Tue, May 20, 2025, 2:00 PM - 5:00 PM, online 
       * Input presentations: We welcome suggestions for topics and offers for contributions.
