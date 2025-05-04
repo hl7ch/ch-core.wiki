@@ -11,6 +11,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
 * CH Core STU 6
+   * [#344](https://github.com/hl7ch/ch-core/issues/344): New profile: CH Core RelatedPerson
    * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5 (Michael & Walter)
    * [#305](https://github.com/hl7ch/ch-core/issues/305): Are external Binary references allowed?
    * [#326](https://github.com/hl7ch/ch-core/issues/326): CH Core Patient EPR - gender 'unknown'
