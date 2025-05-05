@@ -11,6 +11,8 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
 * CH Core STU 6
+   * [#339](https://github.com/hl7ch/ch-core/issues/339): urn:oid: and http url's which do not resolve -> information
+      * [CH Term #98](https://github.com/hl7ch/ch-term/issues/98): Missing NamingSystems 
    * [#344](https://github.com/hl7ch/ch-core/issues/344): New profile: CH Core RelatedPerson
    * [#346](https://github.com/hl7ch/ch-core/issues/346): New warning: ext-ab-1 (additional bindings)
    * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5 (Michael & Walter)
