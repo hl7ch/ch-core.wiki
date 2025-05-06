@@ -14,13 +14,12 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * [#339](https://github.com/hl7ch/ch-core/issues/339): urn:oid: and http url's which do not resolve -> information
       * [CH Term #98](https://github.com/hl7ch/ch-term/issues/98): Missing NamingSystems 
    * [#344](https://github.com/hl7ch/ch-core/issues/344): New profile: CH Core RelatedPerson
+   * [#315](https://github.com/hl7ch/ch-core/issues/315): CH Core Patient - country iso codes binding as warning
    * [#346](https://github.com/hl7ch/ch-core/issues/346): New warning: ext-ab-1 (additional bindings)
    * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5 (Michael & Walter)
    * [#305](https://github.com/hl7ch/ch-core/issues/305): Are external Binary references allowed?
    * [#326](https://github.com/hl7ch/ch-core/issues/326): CH Core Patient EPR - gender 'unknown'
    * [#323](https://github.com/hl7ch/ch-core/issues/323): citizenship vs. nationality
-   * [#315](https://github.com/hl7ch/ch-core/issues/315): CH Core Patient - citizenship binding extensible as required (Oliver)
-      * [CH Term #100](https://github.com/hl7ch/ch-term/issues/100): BFS country code valueset #100 #102
 
 
 * Ballot 2025
