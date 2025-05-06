@@ -20,6 +20,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * [#326](https://github.com/hl7ch/ch-core/issues/326): CH Core Patient EPR - gender 'unknown'
    * [#323](https://github.com/hl7ch/ch-core/issues/323): citizenship vs. nationality
    * [#315](https://github.com/hl7ch/ch-core/issues/315): CH Core Patient - citizenship binding extensible as required (Oliver)
+      * [CH Term #100](https://github.com/hl7ch/ch-term/issues/100)
 
 * Ballot 2025
    * Announcement period 
