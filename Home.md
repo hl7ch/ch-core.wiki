@@ -10,6 +10,8 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
+* tx.fhir.ch (Roeland)
+
 * CH Core STU 6
    * [#339](https://github.com/hl7ch/ch-core/issues/339): urn:oid: and http url's which do not resolve -> information
       * [CH Term #98](https://github.com/hl7ch/ch-term/issues/98): Missing NamingSystems 
