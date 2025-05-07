@@ -108,7 +108,7 @@ Quentin Ligier,
 Robert Hauck, 
 Roeland Luykx, 
 Stephanie Widauer, 
-Walter Wellauer, 
+Walter Wellauer 
 
 ***
 
