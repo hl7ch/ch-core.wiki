@@ -4,25 +4,13 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 7.05.2025, 2:00 PM - 3:00 PM
+### Wed, 18.06.2025, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
-* tx.fhir.ch (Roeland)
-
 * CH Core STU 6
-   * [#339](https://github.com/hl7ch/ch-core/issues/339): urn:oid: and http url's which do not resolve -> information
-      * [CH Term #98](https://github.com/hl7ch/ch-term/issues/98): Missing NamingSystems 
-   * [#344](https://github.com/hl7ch/ch-core/issues/344): New profile: CH Core RelatedPerson
-   * [#315](https://github.com/hl7ch/ch-core/issues/315): CH Core Patient - country iso codes binding as warning
-   * [#346](https://github.com/hl7ch/ch-core/issues/346): New warning: ext-ab-1 (additional bindings)
-   * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5 (Michael & Walter)
-   * [#305](https://github.com/hl7ch/ch-core/issues/305): Are external Binary references allowed?
-   * [#326](https://github.com/hl7ch/ch-core/issues/326): CH Core Patient EPR - gender 'unknown'
-   * [#323](https://github.com/hl7ch/ch-core/issues/323): citizenship vs. nationality
-
 
 * Ballot 2025
    * Announcement period 
@@ -44,8 +32,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
       * Informative Ballot: CH EPR FHIR
     
 * Meetings/Events 
-   * Next telco: 21.05.2025
-   * TC meeting ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/save-the-date-tc-meeting-am-20-mai-2025/), [fr](https://www.hl7.ch/fr/actualites/evenements/save-the-date-reunion-du-comite-technique-le-20-mai-2025/)): Tue, May 20, 2025, 2:00 PM - 5:00 PM, online 
+   * Next telco: 02.07.2025
    
 * AOB
 
@@ -58,6 +45,72 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 ***
 
 ## History:
+
+### Wed, 7.05.2025, 2:00 PM - 3:00 PM
+
+* tx.fhir.ch (Roeland)
+
+* CH Core STU 6
+   * [#339](https://github.com/hl7ch/ch-core/issues/339): urn:oid: and http url's which do not resolve -> information
+      * [CH Term #98](https://github.com/hl7ch/ch-term/issues/98): Missing NamingSystems 
+   * [#344](https://github.com/hl7ch/ch-core/issues/344): New profile: CH Core RelatedPerson
+   * [#315](https://github.com/hl7ch/ch-core/issues/315): CH Core Patient - country iso codes binding as warning
+   * [#346](https://github.com/hl7ch/ch-core/issues/346): New warning: ext-ab-1 (additional bindings)
+   * [#291](https://github.com/hl7ch/ch-core/issues/291): CH Core Consent Resource according R5 (Michael & Walter)
+   * [#305](https://github.com/hl7ch/ch-core/issues/305): Are external Binary references allowed?
+   * [#326](https://github.com/hl7ch/ch-core/issues/326): CH Core Patient EPR - gender 'unknown'
+   * [#323](https://github.com/hl7ch/ch-core/issues/323): citizenship vs. nationality
+   * [#351](https://github.com/hl7ch/ch-core/issues/351): Third slicing variant swiss pharmacode in CH Core Medication
+
+* Ballot 2025
+   * Announcement period 
+     - Mon, 19.05.2025 IG delivery
+     - Tue, 20.05.2025 TC meeting: Announcement of ballots
+     - Mon, 26.05.2025 Publication of FHIR IG's
+     - Mon, 04.08.2025 End of registration for voting
+   * Voting procedure
+     - Tue, 05.08.2025 Start of ballot
+     - Tue, 30.09.2025 End of voting procedure
+     - Mon, 20.10.2025 Publication of interim result of voting procedure to participants
+   * Objection period
+     - Mon, 01.12.2025 Publication of result of voting procedure, start of objection period
+     - Mon, 15.12.2025    End of objection period
+   * Final publication
+     - End of year Publication
+   * Proposed IGs to go to ballot:
+      * STU Ballot: CH Core, CH EMED, CH VACD, CH LAB-Order, CH LAB-Report, CH IPS, CH EPREG
+      * Informative Ballot: CH EPR FHIR
+    
+* Meetings/Events 
+   * Next telco: 18.06.2025
+   * TC meeting ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/save-the-date-tc-meeting-am-20-mai-2025/), [fr](https://www.hl7.ch/fr/actualites/evenements/save-the-date-reunion-du-comite-technique-le-20-mai-2025/)): Tue, May 20, 2025, 2:00 PM - 5:00 PM, online 
+   
+* AOB
+
+**Participants (20):**    
+Andreas Unseld, 
+Benjamin Arfa, 
+Daniel Ratschiller, 
+Daniel Vasquez, 
+David Richter, 
+Dmytro Rud, 
+Emmanuel Eschmann, 
+Fabian Schwarzer,
+Gabriel Hess, 
+Katie Reynolds, 
+Lana Cvijić, 
+Marcel Hanselmann, 
+Michael Rebsamen, 
+Michaela Ziegler, 
+Oliver Egger, 
+Patrick Jolo, 
+Quentin Ligier,
+Robert Hauck, 
+Roeland Luykx, 
+Stephanie Widauer, 
+Walter Wellauer, 
+
+***
 
 ### Wed, 09.04.2025, 2:00 PM - 3:00 PM
 
