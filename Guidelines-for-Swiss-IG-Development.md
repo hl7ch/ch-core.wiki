@@ -9,7 +9,6 @@ HL7.ch will perform the publication process, for which the following requirement
 
 * You need to be member of HL7 Switzerland that an IG will be published under fhir.ch (e.g. fhir.ch/ig/....). For IG's which are under the governance of HL7.ch the publication is according to the ballot process (ig for ballot will be published and if after ballot a new version will be published).
 * The IG is available on a public GitHub repository.
-   * For compatibility with the publication pipeline, your default branch must be named **`master`**, not `main`.
 * The CI build of the IG works.
    * Webhook: https://github.com/FHIR/auto-ig-builder#fhir-implementation-guide-auto-builder
 * The QA has no errors. If errors cannot be resolved, for example due to dependencies, this should be documented in the repository by an issue.
