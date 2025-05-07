@@ -46,7 +46,7 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 
 ## History:
 
-### Wed, 7.05.2025, 2:00 PM - 3:00 PM
+### Wed, 07.05.2025, 2:00 PM - 3:00 PM
 
 * tx.fhir.ch (Roeland)
 
