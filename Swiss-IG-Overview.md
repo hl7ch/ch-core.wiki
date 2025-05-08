@@ -1,12 +1,12 @@
 
 Overview of the [Swiss FHIR Implementation Guides](https://fhir.ch/) from HL7 Switzerland and eHealth Suisse, showing their dependencies.
 
-![image](https://github.com/user-attachments/assets/fa59d299-adb8-48a4-b786-b59982f39a03)
+![image](https://github.com/user-attachments/assets/6600e8bc-0299-423d-ab03-8c3094ee70de)
 
 ***
 
 **Rendered with:**   
-[PlanText UML Editor](https://www.planttext.com/) -> [shared link](https://www.planttext.com?text=ZPN1Sfim54NtV8KcNViFkeWD96R67bDmCkrIGI-OiP2e46xzzqLF6E44aNg5TC-J7jAz-B7LLEckva5xhaH35Qr98Uj62X0wrrSEH46XgIWv1C6ea8TmIqAfu87GjYzGGBxjglAaqqgSFs17K3LYkd_mO_4-ZX236fWVUrs75hlGOW5RSmwgl2P2o_w1Yi9sIYj_oI5xGaQgTpy4nqDekzIoy6FPEbeT50E5hA9Cce6Vtwqt4vxJj__WCsYaqhS2XID_HPBcY5PDkt07QHO_szTh59IB87dQ9jcDVJzLlcvVNiUzkulR_HTmBlzy0FCe7C2M5KiWdXK9gQPSbaC97bbXfxoryGlPcTEbMgehcHmXTFqX3cNv-RhX7KphacrCacD2qkIdDNDJ_JLcfXSG_RQpQFHZGDdl2KhcsFtMche-iUL5wp0VoABz0jsiTocYRvGt4pJ077vVhORS9e9LL6J00XmRmKPmHh2Xcn5CiDoqkURFioEC2NFpzhP7uLbo1YAJB313R0UpvWh6FCs9jo8Nki-Q2zYqYpi3tMEk9-jXtDWwnabsOYYyvJ6Ih0Grs6buVqp1k3EPh8cAMz5TY8sZwzRjC2jF2sqsdORElTFsmAgkJZlLz1zvTAjN9e6nw99iVEbV7RtebytliRTf_uVq3m00)
+[PlanText UML Editor](https://www.planttext.com/) -> [shared link](https://www.planttext.com?text=fPPDSvim48Rl_0fDScaFcRI7NZ8UDpPsOcRiCSLEfZqgQ8qP2uaAuTR_llh0WDs8U30da9vzjQoqBpmM4WjPPjGhTYdBiS0PYdcMSmPChkI10X8GIymI2fvNpw0RVuPyBk06uK85242typJPoZ1bkpDi3I8pc5GtRcowc4uC1XaGD_OwyYssnt47Dg8KH788cEJg1hFOPefJTyWoUZ8C5nit1EkbRxEKF7PZqMXojnG4X6459bm_kFdvQDpYANwxW8yWvq8U0uHvSaS4uSgWQLvqx44OJP_jw-K2aauGFSs2wCXkjgahsvVNUkrotwp-2oZbVyx0rSIlm8B4NQ2f5VAnn9GdLOWfMMo7dB7J5pJNrSMIYmDgbH1ALSGgRBKxZ6a9xRXWDaN1Ea1XyDCUvZpzgmyptWDJoxwBJdvKAFdTGj5xx69c3tMs9TsYcR-goBZu01sFvg51tp3DMwXd-d1mTrVrRS18Ybcaciup0th6zc0pyu06CQTSFDH3G-KLUhbSy4rAeHZS6s3OQDW6lKv3zsil1NtGhXAeKp1sS9r4gprx2Tbsg9DvvfG0YpZnzAFPBcD6lRHhRxfGvplwTFlroxVFjS0nXyRaUkLnb6cyhsUfJcpWLB4fd7KYyygsx-ifvDcHitsRS9A0qAxGPDEC3MFEDbnawXl7_zz-Otezt-QOfj5eagmrwg7k52exxvL4KuLBbJvAnNujUYLZRFT4PW4aBREm5BdwGp5Mwvn6dlRNhcbjgcvrOwJkQNqzAezLVrF_0000)
 
 **Raw source:**
 ```
@@ -36,25 +36,26 @@ component "IHE ITI MHD" as mhd #Lavender
 component "IHE ITI mCSD" as mcsd #Lavender
 component "IHE ITI BALP" as balp #Lavender
 
-term <-- core #IndianRed
-core <-- emed #IndianRed
-core <-- vacd #IndianRed
-core <-- ai #IndianRed
-ips <-- ai #IndianRed
-core <-- orf #IndianRed
+term <-- core #IndianRed 
+core <-- emed #IndianRed : <color:IndianRed>parent profiles</color>
+core <-- vacd #IndianRed : <color:IndianRed>parent profiles</color>
+core <-- ai #IndianRed : <color:IndianRed>parent profiles</color>
+ips <-- ai #IndianRed : <color:IndianRed>parent profiles</color>
+core <-- orf #IndianRed : <color:IndianRed>parent profiles</color>
+core <-- labreport #IndianRed : <color:IndianRed>parent profiles</color>
 uvsdc <-- orf #GoldenRod
-orf <-- etoc #IndianRed
-radorder <-- etoc #IndianRed
-orf <-- radorder #IndianRed
-orf <-- laborder #IndianRed
+orf <-- etoc #IndianRed : <color:IndianRed>parent profiles</color>
+radorder <-- etoc #IndianRed : <color:IndianRed>? (#105)</color>
+orf <-- radorder #IndianRed : <color:IndianRed>parent profiles</color>
+orf <-- laborder #IndianRed : <color:IndianRed>parent profiles</color>
 uvordercatalog <-- laborder #GoldenRod
-uvips <-- eulab #GoldenRod
-eulab <-- labreport #DodgerBlue
-core <-- ips #IndianRed 
-uvips <-- ips #GoldenRod
-core <-- epreg #IndianRed
-labreport <-- epreg #IndianRed
-core <-- eprfhir #IndianRed
+uvips <-- eulab #GoldenRod 
+eulab <-- labreport #DodgerBlue : <color:DodgerBlue>conforms to</color>
+core <-- ips #IndianRed : <color:IndianRed>parent profiles</color>
+uvips <-- ips #GoldenRod : <color:GoldenRod>conforms to</color>
+core <-- epreg #IndianRed : <color:IndianRed>parent profiles</color>
+labreport <-- epreg #IndianRed : <color:IndianRed>conforms to</color>
+core <-- eprfhir #IndianRed : <color:IndianRed>parent profiles</color>
 pixm <-- eprfhir #MediumPurple
 pdqm <-- eprfhir #MediumPurple 
 mhd <-- eprfhir #MediumPurple 
