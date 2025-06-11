@@ -14,10 +14,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 
 * Ballot 2025
    * Announcement period 
-     - Mon, 19.05.2025 IG delivery
-     - Tue, 20.05.2025 TC meeting: Announcement of ballots
-     - Mon, 26.05.2025 Publication of FHIR IG's
-     - Mon, 04.08.2025 End of registration for voting
+     - Mon, 04.08.2025 End of registration for voting -> **[please register](https://forms.gle/WF9MDfwycgsVRHJE9)**
    * Voting procedure
      - Tue, 05.08.2025 Start of ballot
      - Tue, 30.09.2025 End of voting procedure
@@ -29,10 +26,11 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
      - End of year Publication
    * Proposed IGs to go to ballot:
       * STU Ballot: CH Core, CH EMED, CH VACD, CH LAB-Order, CH LAB-Report, CH IPS, CH EPREG
-      * Informative Ballot: CH EPR FHIR
+      * Informative Ballot: CH EPR FHIR, CH EPL
     
 * Meetings/Events 
    * Next telco: 02.07.2025
+   * Save the date: TC Meeting 18.11.2025 (13:30-16:30) @Lindenhofspital Bern
    
 * AOB
 
