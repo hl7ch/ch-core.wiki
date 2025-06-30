@@ -4,7 +4,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 02.07.2025, 2:00 PM - 3:00 PM
+### Wed, 13.08.2025, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
@@ -29,7 +29,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
       * Informative Ballot: CH EPR FHIR, CH EPL
     
 * Meetings/Events 
-   * Next telco: 30.07.2025
+   * Next telco: 27.08.2025
    * Save the date: TC Meeting 18.11.2025 (13:30-16:30) @Lindenhofspital Bern
    
 * AOB
