@@ -30,7 +30,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
     
 * Meetings/Events 
    * Next telco: 27.08.2025
-   * Save the date: TC Meeting 18.11.2025 (13:30-16:30) @Lindenhofspital Bern
+   * Save the date: TC Meeting 18.11.2025 (13:30-16:30) @Lindenhofspital Bern ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/save-the-date-technisches-komitee-meeting-am-18-november-2025/), [fr](https://www.hl7.ch/fr/actualites/evenements/save-the-date-reunion-du-comite-technique-le-18-novembre-2025/))
    
 * AOB
 
