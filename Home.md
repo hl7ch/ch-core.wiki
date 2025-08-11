@@ -13,8 +13,6 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 * CH Core STU 6
 
 * Ballot 2025
-   * Announcement period 
-     - Mon, 04.08.2025 End of registration for voting -> **[please register](https://forms.gle/WF9MDfwycgsVRHJE9)**
    * Voting procedure
      - Tue, 05.08.2025 Start of ballot
      - Tue, 30.09.2025 End of voting procedure
@@ -24,7 +22,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
      - Mon, 15.12.2025    End of objection period
    * Final publication
      - End of year Publication
-   * Proposed IGs to go to ballot:
+   * IGs in ballot:
       * STU Ballot: CH Core, CH EMED, CH VACD, CH LAB-Order, CH LAB-Report, CH IPS, CH EPREG
       * Informative Ballot: CH EPR FHIR, CH EPL
     
