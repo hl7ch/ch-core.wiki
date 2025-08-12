@@ -12,6 +12,9 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 
 * CH Core STU 6
 
+* CH Term
+   * [#112](https://github.com/hl7ch/ch-term/issues/112): VS usage
+
 * Ballot 2025
    * Voting procedure
      - Tue, 05.08.2025 Start of ballot
