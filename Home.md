@@ -11,9 +11,10 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
 * CH Core STU 6
+   * [#356](https://github.com/hl7ch/ch-term/issues/356): xhtml narrative is not correct (OE)
 
 * CH Term
-   * [#112](https://github.com/hl7ch/ch-term/issues/112): VS usage
+   * [#112](https://github.com/hl7ch/ch-term/issues/112): VS usage (MZ)
 
 * Ballot 2025
    * Voting procedure
