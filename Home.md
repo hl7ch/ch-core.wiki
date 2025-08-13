@@ -4,6 +4,49 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
+### Wed, 27.08.2025, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
+
+* CH Core STU 6
+   * ...
+
+* CH Term
+   * [#112](https://github.com/hl7ch/ch-term/issues/112): VS usage (MZ)
+
+* CH Consent R5 backport - waiting for extension package
+
+* Ballot 2025
+   * Voting procedure
+     - Tue, 30.09.2025 End of voting procedure
+     - Mon, 20.10.2025 Publication of interim result of voting procedure to participants
+   * Objection period
+     - Mon, 01.12.2025 Publication of result of voting procedure, start of objection period
+     - Mon, 15.12.2025    End of objection period
+   * Final publication
+     - End of year Publication
+   * IGs in ballot:
+      * STU Ballot: CH Core, CH EMED, CH VACD, CH LAB-Order, CH LAB-Report, CH IPS, CH EPREG
+      * Informative Ballot: CH EPR FHIR, CH EPL
+    
+* Meetings/Events 
+   * Next telco: 10.09.2025
+   * Save the date: TC Meeting 18.11.2025 (13:30-16:30) @Lindenhofspital Bern ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/save-the-date-technisches-komitee-meeting-am-18-november-2025/), [fr](https://www.hl7.ch/fr/actualites/evenements/save-the-date-reunion-du-comite-technique-le-18-novembre-2025/))
+   
+* AOB
+
+_**Google Meet:**_   
+_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
+_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
+_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+
+
+***
+
+## History:
+
 ### Wed, 13.08.2025, 2:00 PM - 3:00 PM
 
 **Agenda:**
@@ -35,18 +78,23 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 * Meetings/Events 
    * Next telco: 27.08.2025
    * Save the date: TC Meeting 18.11.2025 (13:30-16:30) @Lindenhofspital Bern ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/save-the-date-technisches-komitee-meeting-am-18-november-2025/), [fr](https://www.hl7.ch/fr/actualites/evenements/save-the-date-reunion-du-comite-technique-le-18-novembre-2025/))
-   
-* AOB
 
-_**Google Meet:**_   
-_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
-_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
-_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
-
+**Participants (13):**    
+Daniel Vasquez, 
+Dmytro Rud, 
+Fabian Schwarzer,
+Gabriel Hess, 
+Katie Reynolds, 
+Marcel Hanselmann, 
+Michaela Ziegler, 
+Oliver Egger, 
+Patrick Jolo, 
+Quentin Ligier,
+Robert Hauck, 
+Roeland Luykx, 
+Walter Wellauer
 
 ***
-
-## History:
 
 ### Wed, 07.05.2025, 2:00 PM - 3:00 PM
 
