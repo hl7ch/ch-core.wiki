@@ -14,7 +14,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * ...
 
 * CH Term
-   * [#112](https://github.com/hl7ch/ch-term/issues/112): VS usage (MZ)
+   * [#112](https://github.com/hl7ch/ch-term/issues/112): VS usage (MZ/OE)
 
 * CH Consent R5 backport - waiting for extension package
 
