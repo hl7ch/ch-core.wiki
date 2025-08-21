@@ -11,7 +11,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
 * CH Core STU 6
-   * ...
+   * [#360](https://github.com/hl7ch/ch-core/issues/360): CH Core Composition EPR: VS binding (MZ)
 
 * CH Term
    * [#112](https://github.com/hl7ch/ch-term/issues/112): VS usage (MZ/OE)
@@ -24,7 +24,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
      - Mon, 20.10.2025 Publication of interim result of voting procedure to participants
    * Objection period
      - Mon, 01.12.2025 Publication of result of voting procedure, start of objection period
-     - Mon, 15.12.2025    End of objection period
+     - Mon, 15.12.2025 End of objection period
    * Final publication
      - End of year Publication
    * IGs in ballot:
