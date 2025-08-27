@@ -4,17 +4,17 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 27.08.2025, 2:00 PM - 3:00 PM
+### Wed, 10.09.2025, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
 * CH Core STU 6
-   * [#360](https://github.com/hl7ch/ch-core/issues/360): CH Core Composition EPR: VS binding (MZ)
+   * 
 
 * CH Term
-   * [#112](https://github.com/hl7ch/ch-term/issues/112): VS usage (MZ/OE)
+   * 
 
 * CH Consent R5 backport - waiting for extension package
 
@@ -32,7 +32,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
       * Informative Ballot: CH EPR FHIR, CH EPL
     
 * Meetings/Events 
-   * Next telco: 10.09.2025
+   * Next telco: 24.09.2025
    * Save the date: TC Meeting 18.11.2025 (13:30-16:30) @Lindenhofspital Bern ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/save-the-date-technisches-komitee-meeting-am-18-november-2025/), [fr](https://www.hl7.ch/fr/actualites/evenements/save-the-date-reunion-du-comite-technique-le-18-novembre-2025/))
    
 * AOB
@@ -46,6 +46,31 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 ***
 
 ## History:
+
+
+### Wed, 27.08.2025, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
+
+* CH Core STU 6
+   * [#360](https://github.com/hl7ch/ch-core/issues/360): CH Core Composition EPR: VS binding -> suggest not to add
+
+* CH Term
+   * [#112](https://github.com/hl7ch/ch-term/issues/112): VS usage (MZ/OE) -> accepted and integrated
+ 
+* CH Consent R5 backport - waiting for extension package
+
+**Participants (8):**    
+Daniel Vasquez, 
+Dmytro Rud, 
+Fabian Schwarzer,
+Marcel Hanselmann, 
+Oliver Egger, 
+Quentin Ligier,
+Roeland Luykx, 
+Walter Wellauer
 
 ### Wed, 13.08.2025, 2:00 PM - 3:00 PM
 
