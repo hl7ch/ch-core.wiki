@@ -11,10 +11,10 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
 * CH Core STU 6
-   * 
+   * [#316](https://github.com/hl7ch/ch-core/issues/316): Guidance - Narrative data idref invalid (MZ)
 
 * CH Term
-   * 
+   * ...
 
 * CH Consent R5 backport - waiting for extension package
 
