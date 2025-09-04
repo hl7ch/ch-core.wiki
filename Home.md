@@ -12,6 +12,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 
 * CH Core STU 6
    * [#316](https://github.com/hl7ch/ch-core/issues/316): Guidance - Narrative data idref invalid (MZ)
+   * [#363](https://github.com/hl7ch/ch-core/issues/363): Invalid extension context (MZ)
 
 * CH Term
    * ...
