@@ -4,17 +4,14 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 10.09.2025, 2:00 PM - 3:00 PM
+### Wed, 24.9.2025, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
 * CH Core STU 6
-   * [#316](https://github.com/hl7ch/ch-core/issues/316): Guidance - Narrative data idref invalid (MZ)
-   * [#363](https://github.com/hl7ch/ch-core/issues/363): Invalid extension context (MZ)
-   * [#364](https://github.com/hl7ch/ch-core/issues/364): Author of the content: Extension context missing (MZ)
-   * [#308](https://github.com/hl7ch/ch-core/issues/308): Is slicing on $this correct? (MZ)
+   * 
 
 * CH Term
    * ...
@@ -36,7 +33,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
       * Informative Ballot: CH EPR FHIR, CH EPL
     
 * Meetings/Events 
-   * Next telco: 24.09.2025
+   * Next telco: 8.10.2025
    * Save the date: TC Meeting 18.11.2025 (13:30-16:30) @Lindenhofspital Bern ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/save-the-date-technisches-komitee-meeting-am-18-november-2025/), [fr](https://www.hl7.ch/fr/actualites/evenements/save-the-date-reunion-du-comite-technique-le-18-novembre-2025/))
    
 * AOB
@@ -50,6 +47,47 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 ***
 
 ## History:
+
+### Wed, 10.09.2025, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+* CH Core STU 6
+   * [#316](https://github.com/hl7ch/ch-core/issues/316): Guidance - Narrative data idref invalid -> ready to integrate after change (MZ)
+   * [#363](https://github.com/hl7ch/ch-core/issues/363): Invalid extension context (MZ) -> merged into master
+   * [#364](https://github.com/hl7ch/ch-core/issues/364): Author of the content: Extension context missing (MZ) -> merged on master
+   * [#308](https://github.com/hl7ch/ch-core/issues/308): Is slicing on $this correct? (MZ) -> merged on master
+
+* CH Term
+   * ...
+
+* CH Consent R5 backport - waiting for extension package
+
+* Ballot 2025
+   * Voting procedure
+     - Tue, 30.09.2025 End of voting procedure    
+       -> **Please don't forget to vote. Every vote counts and is important to reach the quorum.**
+     - Mon, 20.10.2025 Publication of interim result of voting procedure to participants
+   * Objection period
+     - Mon, 01.12.2025 Publication of result of voting procedure, start of objection period
+     - Mon, 15.12.2025 End of objection period
+   * Final publication
+     - End of year Publication
+   * IGs in ballot:
+      * STU Ballot: CH Core, CH EMED, CH VACD, CH LAB-Order, CH LAB-Report, CH IPS, CH EPREG
+      * Informative Ballot: CH EPR FHIR, CH EPL
+    
+Participants (10)
+Daniel Vasquez, 
+Dmytro Rud, 
+Gabriel Hess,
+Michael Rebsamen,
+Michaela Ziegler,
+Oliver Egger, 
+Patrick Jolo,
+Quentin Ligier,
+Robert Hauck,
+Roeland Luykx
 
 
 ### Wed, 27.08.2025, 2:00 PM - 3:00 PM
