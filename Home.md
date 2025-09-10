@@ -11,7 +11,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
 * CH Core STU 6
-   * 
+   * ...
 
 * CH Term
    * ...
@@ -55,13 +55,10 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 * CH Core STU 6
    * [#316](https://github.com/hl7ch/ch-core/issues/316): Guidance - Narrative data idref invalid -> ready to integrate after change (MZ)
    * [#363](https://github.com/hl7ch/ch-core/issues/363): Invalid extension context (MZ) -> merged into master
-   * [#364](https://github.com/hl7ch/ch-core/issues/364): Author of the content: Extension context missing (MZ) -> merged on master
-   * [#308](https://github.com/hl7ch/ch-core/issues/308): Is slicing on $this correct? (MZ) -> merged on master
+   * [#364](https://github.com/hl7ch/ch-core/issues/364): Author of the content: Extension context missing (MZ) -> merged into master
+   * [#308](https://github.com/hl7ch/ch-core/issues/308): Is slicing on $this correct? (MZ) -> merged into master
 
-* CH Term
-   * ...
-
-* CH Consent R5 backport - waiting for extension package
+* CH Consent R5 backport - still waiting for extension package
 
 * Ballot 2025
    * Voting procedure
@@ -77,9 +74,10 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
       * STU Ballot: CH Core, CH EMED, CH VACD, CH LAB-Order, CH LAB-Report, CH IPS, CH EPREG
       * Informative Ballot: CH EPR FHIR, CH EPL
     
-Participants (10)
+**Participants (11):**    
 Daniel Vasquez, 
 Dmytro Rud, 
+Fabian Schwarzer, 
 Gabriel Hess,
 Michael Rebsamen,
 Michaela Ziegler,
@@ -89,6 +87,7 @@ Quentin Ligier,
 Robert Hauck,
 Roeland Luykx
 
+***
 
 ### Wed, 27.08.2025, 2:00 PM - 3:00 PM
 
