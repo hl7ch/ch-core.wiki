@@ -34,7 +34,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
     
 * Meetings/Events 
    * Next telco: 8.10.2025
-   * Save the date: TC Meeting 18.11.2025 (13:30-16:30) @Lindenhofspital Bern ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/save-the-date-technisches-komitee-meeting-am-18-november-2025/), [fr](https://www.hl7.ch/fr/actualites/evenements/save-the-date-reunion-du-comite-technique-le-18-novembre-2025/))
+   * TC Meeting: Tue, 18.11.2025, 13:30-16:30, Lindenhofspital Bern ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/technisches-komitee-meeting-am-18-november-2025/), [fr](https://www.hl7.ch/fr/actualites/evenements/reunion-du-comite-technique-le-18-novembre-2025/)) -> [**Please register**](https://forms.gle/QaRqWDyPk3kW61BQA) by Nov. 13.
    
 * AOB
 
