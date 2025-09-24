@@ -85,7 +85,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 
 Participants: 
 
-Daniel
+Daniel Vazquez
 Fabian Schwarzer
 Gabriel Hess
 Katie Reynolds
