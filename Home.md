@@ -22,8 +22,6 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 
 * Ballot 2025
    * Voting procedure
-     - Tue, 30.09.2025 End of voting procedure    
-       -> **Please don't forget to vote. Every vote counts and is important to reach the quorum.**
      - Mon, 20.10.2025 Publication of interim result of voting procedure to participants
    * Objection period
      - Mon, 01.12.2025 Publication of result of voting procedure, start of objection period
