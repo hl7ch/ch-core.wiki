@@ -48,6 +48,51 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 
 ## History:
 
+### Wed, 8.10.2025, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
+
+* CH Core STU 6
+   * two GLN identifiers for a insurance organization [#389](https://github.com/hl7ch/ch-core/issues/389) OE
+   * Entry Resource Cross References [#358](https://github.com/hl7ch/ch-core/issues/358) RL
+   * discuss the new open added issues https://github.com/hl7ch/ch-core/issues
+
+* CH Term
+   * check https://github.com/hl7ch/ch-term/issues
+
+* CH Consent R5 backport - waiting for extension package
+
+* Ballot 2025
+   * Voting procedure
+     - Mon, 20.10.2025 Publication of interim result of voting procedure to participants
+   * Objection period
+     - Mon, 01.12.2025 Publication of result of voting procedure, start of objection period
+     - Mon, 15.12.2025 End of objection period
+   * Final publication
+     - End of year Publication
+   * IGs in ballot:
+      * STU Ballot: CH Core, CH EMED, CH VACD, CH LAB-Order, CH LAB-Report, CH IPS, CH EPREG
+      * Informative Ballot: CH EPR FHIR, CH EPL
+    
+* Meetings/Events 
+   * Next telco: 29.10.2025 instead of 22.10.205
+   * TC Meeting: Tue, 18.11.2025, 13:30-16:30, Lindenhofspital Bern ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/technisches-komitee-meeting-am-18-november-2025/), [fr](https://www.hl7.ch/fr/actualites/evenements/reunion-du-comite-technique-le-18-novembre-2025/)) -> [**Please register**](https://forms.gle/QaRqWDyPk3kW61BQA) by Nov. 13.
+
+Participants: 
+
+Daniel Vazquez
+Dmytro Rud
+Fabian Schwarzer
+Marcel Hanselmann
+Michael Rebsamen
+Quentin Ligier
+Oliver Egger
+Roeland Luykx
+
+   
+
 ### Wed, 24.9.2025, 2:00 PM - 3:00 PM
 
 **Agenda:**
