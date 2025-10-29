@@ -14,7 +14,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * ballot resolution [desk](https://github.com/hl7ch/ch-core/blob/master/ballots/6.0.0-ballot.md) also issues [tagged](https://github.com/hl7ch/ch-core/issues?q=state%3Aopen%20label%3A%22STU%206%20Ballot%22)
    * two GLN identifiers for a insurance organization [#389](https://github.com/hl7ch/ch-core/issues/389) OE
    * Replace deprecated extension iso21090-SC-coding with iso21090-codedString https://github.com/hl7ch/ch-core/issues/354 https://github.com/hl7ch/ch-core/issues/368 https://github.com/hl7ch/ch-core/issues/388 OE
-   * Guidance core profiles https://github.com/hl7ch/ch-core/pull/395
+   * Guidance core profiles https://github.com/hl7ch/ch-core/pull/395 MZ/OE
 
 
 * CH Term
