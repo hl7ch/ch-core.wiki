@@ -4,6 +4,52 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
+### Wed, 5.11.2025, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
+
+* CH Core STU 6
+   * ballot resolution [desk](https://github.com/hl7ch/ch-core/blob/master/ballots/6.0.0-ballot.md) also issues [tagged](https://github.com/hl7ch/ch-core/issues?q=state%3Aopen%20label%3A%22STU%206%20Ballot%22)
+
+* CH Term
+   * check https://github.com/hl7ch/ch-term/issues
+
+* CH Consent R5 backport - waiting for extension package
+
+* Ballot 2025
+   * Voting procedure
+     - Mon, 20.10.2025 Publication of interim result of voting procedure to participants
+   * Objection period
+     - Mon, 01.12.2025 Publication of result of voting procedure, start of objection period
+     - Mon, 15.12.2025 End of objection period
+   * Final publication
+     - End of year Publication
+   * IGs in ballot:
+      * STU Ballot: CH Core, CH EMED, CH VACD, CH LAB-Order, CH LAB-Report, CH IPS, CH EPREG
+      * Informative Ballot: CH EPR FHIR, CH EPL
+    
+* Meetings/Events 
+   * Next telco: 5.11.2025 14.00 -15.00
+   * TC Meeting: Tue, 18.11.2025, 13:30-16:30, Lindenhofspital Bern ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/technisches-komitee-meeting-am-18-november-2025/), [fr](https://www.hl7.ch/fr/actualites/evenements/reunion-du-comite-technique-le-18-novembre-2025/)) -> [**Please register**](https://forms.gle/QaRqWDyPk3kW61BQA) by Nov. 13.
+   
+* AOB
+
+* Participants
+
+Benjamin Arfa, Daniel Ratschiller, Dmytro Rud, Fabian Schwarzer, Gabriel Hess, Marcel Hanselmann, Michael Rebasmen, Oliver Egger, Quentin Ligier, Walter Wellauer
+
+_**Google Meet:**_   
+_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
+_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
+_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+
+
+***
+
+## History:
+
 ### Wed, 29.10.2025, 2:00 PM - 3:00 PM
 
 **Agenda:**
@@ -39,17 +85,9 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * Next telco: 5.11.2025 14.00 -15.00
    * TC Meeting: Tue, 18.11.2025, 13:30-16:30, Lindenhofspital Bern ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/technisches-komitee-meeting-am-18-november-2025/), [fr](https://www.hl7.ch/fr/actualites/evenements/reunion-du-comite-technique-le-18-novembre-2025/)) -> [**Please register**](https://forms.gle/QaRqWDyPk3kW61BQA) by Nov. 13.
    
-* AOB
+* Participants
 
-_**Google Meet:**_   
-_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
-_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
-_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
-
-
-***
-
-## History:
+Benjamin Arfa, Daniel Ratschiller, Dmytro Rud, Fabian Schwarzer, Gabriel Hess, Marcel Hanselmann, Michael Rebasmen, Oliver Egger, Quentin Ligier, Walter Wellauer
 
 ### Wed, 8.10.2025, 2:00 PM - 3:00 PM
 
