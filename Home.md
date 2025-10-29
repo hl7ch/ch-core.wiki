@@ -15,6 +15,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * two GLN identifiers for a insurance organization [#389](https://github.com/hl7ch/ch-core/issues/389) OE
    * Replace deprecated extension iso21090-SC-coding with iso21090-codedString https://github.com/hl7ch/ch-core/issues/354 https://github.com/hl7ch/ch-core/issues/368 https://github.com/hl7ch/ch-core/issues/388 OE
    * Guidance core profiles https://github.com/hl7ch/ch-core/pull/395 MZ/OE
+   * TBD allow oid and http as identifier for GLN / GTIN? see https://github.com/hl7ch/ch-core/issues/385 and https://github.com/hl7ch/ch-core/issues/386
 
 
 * CH Term
