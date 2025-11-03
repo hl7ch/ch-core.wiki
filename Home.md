@@ -12,6 +12,8 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 
 * CH Core STU 6
    * ballot resolution [desk](https://github.com/hl7ch/ch-core/blob/master/ballots/6.0.0-ballot.md) also issues [tagged](https://github.com/hl7ch/ch-core/issues?q=state%3Aopen%20label%3A%22STU%206%20Ballot%22)
+   * Allow multiple preferred languages https://github.com/hl7ch/ch-core/issues/382 
+
 
 * CH Term
    * check https://github.com/hl7ch/ch-term/issues
