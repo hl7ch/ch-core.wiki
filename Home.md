@@ -15,6 +15,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * Allow multiple preferred languages https://github.com/hl7ch/ch-core/issues/382 
    * Name extension should not have extensible code binding https://github.com/hl7ch/ch-core/issues/381
    * originalRepresentation does not make sense as a Composition.section slice #380
+   * Allow multiple attester:legalAuthenticator slices #379
 
 
 * CH Term
@@ -35,14 +36,11 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
       * Informative Ballot: CH EPR FHIR, CH EPL
     
 * Meetings/Events 
-   * Next telco: 5.11.2025 14.00 -15.00
+   * Next telco: 12.11.2025 14.00-15.00
    * TC Meeting: Tue, 18.11.2025, 13:30-16:30, Lindenhofspital Bern ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/technisches-komitee-meeting-am-18-november-2025/), [fr](https://www.hl7.ch/fr/actualites/evenements/reunion-du-comite-technique-le-18-novembre-2025/)) -> [**Please register**](https://forms.gle/QaRqWDyPk3kW61BQA) by Nov. 13.
    
 * AOB
 
-* Participants
-
-Benjamin Arfa, Daniel Ratschiller, Dmytro Rud, Fabian Schwarzer, Gabriel Hess, Marcel Hanselmann, Michael Rebasmen, Oliver Egger, Quentin Ligier, Walter Wellauer
 
 _**Google Meet:**_   
 _[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
