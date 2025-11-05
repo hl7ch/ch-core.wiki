@@ -4,19 +4,14 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 5.11.2025, 2:00 PM - 3:00 PM
+### Wed, 12.11.2025, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
 * CH Core STU 6
-   * ballot resolution [desk](https://github.com/hl7ch/ch-core/blob/master/ballots/6.0.0-ballot.md) also issues [tagged](https://github.com/hl7ch/ch-core/issues?q=state%3Aopen%20label%3A%22STU%206%20Ballot%22)
-   * Allow multiple preferred languages https://github.com/hl7ch/ch-core/issues/382 
-   * Name extension should not have extensible code binding https://github.com/hl7ch/ch-core/issues/381
-   * originalRepresentation does not make sense as a Composition.section slice #380
-   * Allow multiple attester:legalAuthenticator slices #379
-
+   * ...
 
 * CH Term
    * check https://github.com/hl7ch/ch-term/issues
@@ -24,8 +19,44 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 * CH Consent R5 backport - waiting for extension package
 
 * Ballot 2025
-   * Voting procedure
-     - Mon, 20.10.2025 Publication of interim result of voting procedure to participants
+   * [Ballot resolution desk](https://github.com/hl7ch/ch-core/blob/master/ballots/6.0.0-ballot.md) & [tagged issues](https://github.com/hl7ch/ch-core/issues?q=state%3Aopen%20label%3A%22STU%206%20Ballot%22)
+   * Mon, 01.12.2025: Publication of result of voting procedure, start of objection period
+   * Mon, 15.12.2025: End of objection period
+   * End of year: Final publication
+    
+* Meetings/Events 
+   * Next telco: TBD, 14.00-15.00
+   * TC Meeting: Tue, 18.11.2025, 13:30-16:30, Lindenhofspital Bern ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/technisches-komitee-meeting-am-18-november-2025/), [fr](https://www.hl7.ch/fr/actualites/evenements/reunion-du-comite-technique-le-18-novembre-2025/)) -> [**Please register**](https://forms.gle/QaRqWDyPk3kW61BQA) by Nov. 13.
+   
+* AOB
+
+
+_**Google Meet:**_   
+_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
+_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
+_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+
+
+***
+
+## History:
+
+### Wed, 5.11.2025, 2:00 PM - 3:00 PM
+
+* CH Core STU 6
+   * Allow multiple preferred languages #382 
+   * Name extension should not have extensible code binding #381
+   * originalRepresentation does not make sense as a Composition.section slice #380
+   * Allow multiple attester:legalAuthenticator slices #379
+   * Claim: allow for multiple treatment reasons #387
+   * Use system "http://www.gs1.org/gln" for GLN identifiers #386
+   * Use Provenance resource instead of author extension #384
+   * Use Encounter.hospitalization.reAdmission instead of an extension #383
+   * confidentialityCode extension #378
+
+* CH Consent R5 backport - waiting for extension package
+
+* Ballot 2025
    * Objection period
      - Mon, 01.12.2025 Publication of result of voting procedure, start of objection period
      - Mon, 15.12.2025 End of objection period
@@ -41,16 +72,20 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    
 * AOB
 
-
-_**Google Meet:**_   
-_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
-_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
-_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
-
+**Participants (11):**    
+Daniel Vasquez, 
+Dmytro Rud, 
+Fabian Schwarzer,
+Gabriel Hess, 
+Katie Reynolds, 
+Michael Rebsamen, 
+Michaela Ziegler, 
+Oliver Egger, 
+Patrick Jolo, 
+Roeland Luykx, 
+Walter Wellauer, 
 
 ***
-
-## History:
 
 ### Wed, 29.10.2025, 2:00 PM - 3:00 PM
 
