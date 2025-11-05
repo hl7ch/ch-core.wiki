@@ -25,7 +25,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * End of year: Final publication
     
 * Meetings/Events 
-   * Next telco: TBD, 14.00-15.00
+   * Next telco: Wed, 26.11.2025, 14.00-15.00
    * TC Meeting: Tue, 18.11.2025, 13:30-16:30, Lindenhofspital Bern ([de](https://www.hl7.ch/de/aktuell/veranstaltungen/technisches-komitee-meeting-am-18-november-2025/), [fr](https://www.hl7.ch/fr/actualites/evenements/reunion-du-comite-technique-le-18-novembre-2025/)) -> [**Please register**](https://forms.gle/QaRqWDyPk3kW61BQA) by Nov. 13.
    
 * AOB
