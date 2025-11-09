@@ -12,6 +12,8 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 
 * CH Core STU 6
    * [Clarify purpose of Composition.extension:dataEnterer and Composition.author.extension:time](https://github.com/hl7ch/ch-core/issues/377)
+   * [Update identifier constraints](https://github.com/hl7ch/ch-core/issues/372)
+   * [Extensions with only optional values](https://github.com/hl7ch/ch-core/issues/373)
 
 * CH Term
    * check https://github.com/hl7ch/ch-term/issues
