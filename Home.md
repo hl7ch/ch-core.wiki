@@ -15,6 +15,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * [Update identifier constraints](https://github.com/hl7ch/ch-core/issues/372)
    * [Extensions with only optional values](https://github.com/hl7ch/ch-core/issues/373)
    * [Deprecations in QA](https://github.com/hl7ch/ch-core/issues/371)
+   * [Status of CHCoreEPRConsent?](https://github.com/hl7ch/ch-core/issues/370)
 
 * CH Term
    * check https://github.com/hl7ch/ch-term/issues
