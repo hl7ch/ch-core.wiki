@@ -4,7 +4,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 26.11.2025, **11am-12:00 PM**
+### Wed, 26.11.2025, **11am - 12 PM**
 
 **Agenda:**
 
