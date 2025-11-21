@@ -10,10 +10,11 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
-* CH Core STU 6
+* CH Core
    * [Relax Rule on HumanName for EPR Patient and EPR PractionerRole](https://github.com/hl7ch/ch-core/issues/416)
    * [EPR Information Recipient mark as deprecated](https://github.com/hl7ch/ch-core/issues/400)
 [feature request](https://github.com/hl7ch/ch-core/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22feature%20request%22)
+   * [CH Core Coverage](https://github.com/hl7ch/ch-core/issues/398)
 
 * CH Term
    * check https://github.com/hl7ch/ch-term/issues
