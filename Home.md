@@ -4,18 +4,14 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 26.11.2025, **11am - 12 PM**
+### Wed, 03.12.2025, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
 * CH Core
-   * [Relax Rule on HumanName for EPR Patient and EPR PractionerRole](https://github.com/hl7ch/ch-core/issues/416)
-   * [EPR Information Recipient mark as deprecated](https://github.com/hl7ch/ch-core/issues/400)
-[feature request](https://github.com/hl7ch/ch-core/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22feature%20request%22)
-   * [Clarify purpose of Composition.extension:dataEnterer and Composition.author.extension:time](https://github.com/hl7ch/ch-core/issues/377)
-   * [CH Core Coverage](https://github.com/hl7ch/ch-core/issues/398)
+   * ...
 
 * CH Term
    * check https://github.com/hl7ch/ch-term/issues
@@ -29,10 +25,10 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * End of year: Final publication
     
 * Meetings/Events 
-   * Next telco: Wed, 3.12.2025, 14.00-15.00
+   * Next telco: 
    
 * AOB
-   * Testfiles Specialitätenliste in [FHIR-NDJSON](https://epl.u.c.bag.admin.ch/static/fhir/foph-sl-export-20251121.ndjson) 
+   * ... 
 
 
 _**Google Meet:**_   
@@ -45,6 +41,42 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 
 ## History:
 
+### Wed, 26.11.2025, **11:00 AM - 11:30 AM**
+
+* CH Core
+   * [Relax Rule on HumanName for EPR Patient and EPR PractionerRole](https://github.com/hl7ch/ch-core/issues/416)
+   * [EPR Information Recipient mark as deprecated](https://github.com/hl7ch/ch-core/issues/400)
+[feature request](https://github.com/hl7ch/ch-core/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22feature%20request%22)
+   * [Clarify purpose of Composition.extension:dataEnterer and Composition.author.extension:time](https://github.com/hl7ch/ch-core/issues/377)
+   * [CH Core Coverage](https://github.com/hl7ch/ch-core/issues/398)
+
+* CH Consent R5 backport - waiting for extension package
+
+* Ballot 2025
+   * [Ballot resolution desk](https://github.com/hl7ch/ch-core/blob/master/ballots/6.0.0-ballot.md) & [tagged issues](https://github.com/hl7ch/ch-core/issues?q=state%3Aopen%20label%3A%22STU%206%20Ballot%22)
+   * Mon, 01.12.2025: Publication of result of voting procedure, start of objection period
+   * Mon, 15.12.2025: End of objection period
+   * End of year: Final publication
+    
+* Meetings/Events 
+   * Next telco: Wed, 3.12.2025, 14.00-15.00 (if we won't have anything to discuss, the meeting we'll be cancelled)
+   
+* AOB
+   * Testfiles Specialitätenliste in [FHIR-NDJSON](https://epl.u.c.bag.admin.ch/static/fhir/foph-sl-export-20251121.ndjson) 
+
+**Participants (10):**    
+Daniel Ratschiller, 
+Daniel Vasquez, 
+Gabriel Hess, 
+Katie Reynolds, 
+Marvin Marqua, 
+Michaela Ziegler, 
+Oliver Egger, 
+Quentin Ligier,
+Roeland Luykx, 
+Walter Wellauer
+
+***
 
 ### Wed, 12.11.2025, 2:00 PM - 3:00 PM
 
