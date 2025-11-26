@@ -31,6 +31,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * Next telco: Wed, 3.12.2025, 14.00-15.00
    
 * AOB
+   * Testfiles Specialitätenliste in [FHIR-NDJSON](https://epl.u.c.bag.admin.ch/static/fhir/foph-sl-export-20251121.ndjson) 
 
 
 _**Google Meet:**_   
