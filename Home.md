@@ -4,7 +4,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 03.12.2025, 2:00 PM - 3:00 PM
+### Wed, 17.12.2025, 11:00 AM - 12:00 PM
 
 **Agenda:**
 
@@ -19,13 +19,11 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 * CH Consent R5 backport - waiting for extension package
 
 * Ballot 2025
-   * [Ballot resolution desk](https://github.com/hl7ch/ch-core/blob/master/ballots/6.0.0-ballot.md) & [tagged issues](https://github.com/hl7ch/ch-core/issues?q=state%3Aopen%20label%3A%22STU%206%20Ballot%22)
-   * Mon, 01.12.2025: Publication of result of voting procedure, start of objection period
    * Mon, 15.12.2025: End of objection period
    * End of year: Final publication
     
 * Meetings/Events 
-   * Next telco: 
+   * Next telco: January 14th 2pm
    
 * AOB
    * ... 
