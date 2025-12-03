@@ -4,7 +4,7 @@ Use the HL7 Switzerland IG template for IG Publisher as outlined [here](https://
 
 ### Publication on fhir.ch
 
-If you want to publish an IG on [fhir.ch](http://fhir.ch/), please contact Michaela Ziegler, technical manager of HL7.ch (michaela.ziegler@ahdis.ch). 
+If you want to publish an IG on [fhir.ch](http://fhir.ch/), please contact the [technical committee of HL7.ch](https://www.hl7.ch/de/technisches-komitee/). 
 HL7.ch will perform the publication process, for which the following requirements apply:
 
 * You need to be member of HL7 Switzerland that an IG will be published under fhir.ch (e.g. fhir.ch/ig/....). For IG's which are under the governance of HL7.ch the publication is according to the ballot process (ig for ballot will be published and if after ballot a new version will be published).
