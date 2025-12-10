@@ -12,7 +12,7 @@ HL7.ch will perform the publication process, for which the following requirement
 * The CI build of the IG works.
    * Webhook: https://github.com/FHIR/auto-ig-builder#fhir-implementation-guide-auto-builder
 * The QA has no errors. If errors cannot be resolved, for example due to dependencies, this should be documented in the repository by an issue.
-* Provide a 'Change Log' with all the significant changes, open and closed issues from the ballot, linked in the STU Note box (see example [here](http://build.fhir.org/ig/hl7ch/ch-emed/branches/master/changelog.html)).
+* Provide a 'Changelog' with all the significant changes, open and closed issues from the ballot, linked in the STU Note box (see example [here](http://build.fhir.org/ig/hl7ch/ch-emed/branches/master/changelog.html)).
 * Providing the information that will be listed on fhir.ch, see also the existing examples:
    * Short description of the IG
    * Link to the published IG (if possible/reasonable use same structure as other IGs: http://fhir.ch/ig/ch-xyz)
