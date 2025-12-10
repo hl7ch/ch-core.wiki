@@ -3,7 +3,7 @@ HL7 Switzerland has defined a process how to [ballot specifications (german)](ht
 This document defines the rules how a FHIR Implementation Guide can be balloted through the HL7 Switzerland process.
 
 ## 1. FHIR Implementation Guide
-1. The FHIR Implementation Guide has to have an Open Source license defined and have to follow the [HL7 FHIR Publishing Requirmements](https://confluence.hl7.org/display/FHIR/FHIR+Implementation+Guide+Publishing+Requirements).
+1. The FHIR Implementation Guide has to have an Open Source license defined and have to follow the [HL7 FHIR Publishing Requirements](https://confluence.hl7.org/display/FHIR/FHIR+Implementation+Guide+Publishing+Requirements).
 2. You can use the template to start your own IG from [here](https://github.com/ahdis/ch-ig).
 3. The FHIR Implementation Guide has to based on R4 or later. 
 4. Follow the [guidelines for Swiss IG development](https://github.com/hl7ch/ch-core/wiki/Guidelines-for-Swiss-IG-Development).
