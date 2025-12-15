@@ -11,22 +11,22 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
 * CH Core
-   * ...
+   * Published 
 
 * CH Term
+   * new version published 
    * check https://github.com/hl7ch/ch-term/issues
 
 * CH Consent R5 backport - waiting for extension package
 
 * Ballot 2025
-   * Mon, 15.12.2025: End of objection period
-   * End of year: Final publication
+   * Final publication, CH EPR FHIR by end of week
     
 * Meetings/Events 
    * Next telco: January 14th 2pm
    
 * AOB
-   * ... 
+   * Happy Holidays !!! 
 
 
 _**Google Meet:**_   
