@@ -48,8 +48,8 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 * CH Consent R5 backport - waiting for extension package
 
 * Ballot 2025
-   * [Final publications]([#switzerland > Ballots Swiss IGs 2025 @ 💬](https://chat.fhir.org/#narrow/channel/214781-switzerland/topic/Ballots.20Swiss.20IGs.202025/near/564032112)), CH EPR FHIR by end of week
-   * Also [updated]([#switzerland > fhir.ch: new FHIR Implementation Guide published](https://chat.fhir.org/#narrow/channel/214781-switzerland/topic/fhir.2Ech.3A.20new.20FHIR.20Implementation.20Guide.20published/with/564185848)) to current Swiss IG versions (as technical correction): CH eTOC, CH RAD-Order, CH AlltergyIntolerance
+   * [Final publications](https://chat.fhir.org/#narrow/channel/214781-switzerland/topic/Ballots.20Swiss.20IGs.202025/near/564032112), CH EPR FHIR by end of week
+   * Also [updated](https://chat.fhir.org/#narrow/channel/214781-switzerland/topic/fhir.2Ech.3A.20new.20FHIR.20Implementation.20Guide.20published/with/564185848) to current Swiss IG versions (as technical correction): CH eTOC, CH RAD-Order, CH AlltergyIntolerance
     
 * Meetings/Events 
    * Next telco: January 14th 2pm
