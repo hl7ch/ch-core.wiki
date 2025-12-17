@@ -38,10 +38,6 @@ _Use the current version of one of these browsers: **Google Chrome**, Mozilla Fi
 
 ### Wed, 17.12.2025, 11:00 AM - 11:10 AM
 
-**Agenda:**
-
-Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
-
 * CH Core
    * Published 
 
