@@ -4,7 +4,39 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 17.12.2025, 11:00 AM - 12:00 PM
+### Wed, 14.01.2026, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
+
+* CH Core
+   *  ...
+
+* CH Term
+   * check https://github.com/hl7ch/ch-term/issues
+
+* CH Consent R5 backport - waiting for extension package
+
+* Meetings/Events 
+   * Next telco: ...
+   * [Save the date: HL7-IHE-Day](https://www.hl7.ch/de/aktuell/veranstaltungen/save-the-date-hl7-ihe-tag-2026/): 30.04.2026, Olten
+
+* AOB
+   * ... 
+
+
+_**Google Meet:**_   
+_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
+_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
+_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
+
+
+***
+
+## History:
+
+### Wed, 17.12.2025, 11:00 AM - 11:10 AM
 
 **Agenda:**
 
@@ -20,7 +52,8 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 * CH Consent R5 backport - waiting for extension package
 
 * Ballot 2025
-   * Final publication, CH EPR FHIR by end of week
+   * [Final publications]([#switzerland > Ballots Swiss IGs 2025 @ 💬](https://chat.fhir.org/#narrow/channel/214781-switzerland/topic/Ballots.20Swiss.20IGs.202025/near/564032112)), CH EPR FHIR by end of week
+   * Also [updated]([#switzerland > fhir.ch: new FHIR Implementation Guide published](https://chat.fhir.org/#narrow/channel/214781-switzerland/topic/fhir.2Ech.3A.20new.20FHIR.20Implementation.20Guide.20published/with/564185848)) to current Swiss IG versions (as technical correction): CH eTOC, CH RAD-Order, CH AlltergyIntolerance
     
 * Meetings/Events 
    * Next telco: January 14th 2pm
@@ -28,16 +61,18 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 * AOB
    * Happy Holidays !!! 
 
-
-_**Google Meet:**_   
-_[**Join the video meeting**](https://meet.google.com/ahb-pite-noh)_   
-_Otherwise, to join by phone, dial **+41 43 430 96 52** and enter this PIN: **270 847 803#** ([view more phone numbers](https://tel.meet/ahb-pite-noh?hs=5))_   
-_Use the current version of one of these browsers: **Google Chrome**, Mozilla Firefox, Microsoft Edge, Apple Safari_   
-
+**Participants (9):**    
+Daniel Vasquez, 
+Dmytro Rud, 
+Marcel Hanselmann, 
+Marvin Marqua, 
+Michael Rebsamen, 
+Michaela Ziegler, 
+Oliver Egger, 
+Quentin Ligier,
+Roeland Luykx
 
 ***
-
-## History:
 
 ### Wed, 26.11.2025, **11:00 AM - 11:30 AM**
 
