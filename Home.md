@@ -10,8 +10,10 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
+* Introduction, Planning 2026
+
 * CH Core
-   *  ...
+   * CH Core Address #422
 
 * CH Term
    * check https://github.com/hl7ch/ch-term/issues
