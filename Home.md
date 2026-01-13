@@ -13,7 +13,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 * Introduction, Planning 2026
 
 * CH Core
-   * CH Core Address #422
+   * CH Core Address [#422](https://github.com/hl7ch/ch-core/issues/422)
 
 * CH Term
    * check https://github.com/hl7ch/ch-term/issues
@@ -21,11 +21,11 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 * CH Consent R5 backport - waiting for extension package
 
 * Meetings/Events 
-   * Next telco: ...
+   * Next telco: 28.1.2026
    * [Save the date: HL7-IHE-Day](https://www.hl7.ch/de/aktuell/veranstaltungen/save-the-date-hl7-ihe-tag-2026/): 30.04.2026, Olten
 
 * AOB
-   * ... 
+   * 
 
 
 _**Google Meet:**_   
