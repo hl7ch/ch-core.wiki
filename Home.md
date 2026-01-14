@@ -11,6 +11,11 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
 * Introduction, Planning 2026
+  * Potential planing for ballot 2026 (publication by end of May): 
+      - CH Core
+      - CH EMED, CH VACD and CH EPREG as potential candidates, 2 potential new Emergency Passport and Children Heatlh booklet (from eHS)
+      - CH EMS from IVR to be clarified
+      - Digisanté CH EPL to be clarified
 
 * CH Core
    * CH Core Address [#422](https://github.com/hl7ch/ch-core/issues/422)
