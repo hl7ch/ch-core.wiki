@@ -4,6 +4,38 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
+### Wed, 28.01.2026, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
+
+* CH Core
+   * CH Core Address [#422](https://github.com/hl7ch/ch-core/issues/422)
+
+* CH Term
+   * check https://github.com/hl7ch/ch-term/issues
+
+* CH Consent R5 backport - waiting for extension package
+
+* Meetings/Events 
+   * Next telco: 25.2.2026
+   * [Save the date: HL7-IHE-Day](https://www.hl7.ch/de/aktuell/veranstaltungen/save-the-date-hl7-ihe-tag-2026/): 30.04.2026, Olten
+
+* AOB
+   * 
+
+
+_**Google Meet (new link for 2026):**_   
+https://meet.google.com/qhw-vjki-byt
+[Per Telefon teilnehmen](tel:+41-43-430-91-33)
+‪(CH) +41 43 430 91 33‬ PIN: ‪705 677 269‬#
+
+***
+
+## History:
+
+
 ### Wed, 14.01.2026, 2:00 PM - 3:00 PM
 
 **Agenda:**
@@ -29,18 +61,8 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * Next telco: 28.1.2026
    * [Save the date: HL7-IHE-Day](https://www.hl7.ch/de/aktuell/veranstaltungen/save-the-date-hl7-ihe-tag-2026/): 30.04.2026, Olten
 
-* AOB
-   * 
-
-
-_**Google Meet (new link for 2026):**_   
-https://meet.google.com/qhw-vjki-byt
-[Per Telefon teilnehmen](tel:+41-43-430-91-33)
-‪(CH) +41 43 430 91 33‬ PIN: ‪705 677 269‬#
-
-***
-
-## History:
+* Participants
+   * Daniel Vazquez, Gabriel Hess, Marcel Hanselmann, Michael Rebsamen, Patrick Jolo, Yolanda Sabuco, Oliver Egger, Quentin Ligier
 
 ### Wed, 17.12.2025, 11:00 AM - 11:10 AM
 
