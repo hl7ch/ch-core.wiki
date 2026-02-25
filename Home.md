@@ -26,6 +26,8 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 * AOB
    * 
 
+* Participants: Daniel Ratschiller, Dmytro Rud, Fabian Schwarzer, Gabriel Hess, Marco Wedekind, Oliver Egger, Patrick Jolo, Robert Hauck, Roeland Luykx, Stephanie Widauer, Quentin Ligier
+
 _**Google Meet (new link for 2026):**_   
 https://meet.google.com/qhw-vjki-byt
 [Per Telefon teilnehmen](tel:+41-43-430-91-33)
