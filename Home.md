@@ -4,6 +4,41 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
+### Wed, 11.03.2026, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
+
+* CH Core
+   * CH Core Address [#422](https://github.com/hl7ch/ch-core/issues/422)
+   * CH Core Coverage Binding [#398](https://github.com/hl7ch/ch-core/issues/398)
+   * CH Core MedicationStatement [#427](https://github.com/hl7ch/ch-core/issues/427)
+
+* CH Term
+   * check https://github.com/hl7ch/ch-term/issues
+
+* CH Consent R5 backport - waiting for extension package
+
+* Meetings/Events 
+   * Next telco: 8.4.2026 (except someone willing to take over 25.3 call)
+   * HL7-IHE-Day, 30.04.2026, Olten, [Anmeldung](https://docs.google.com/forms/d/e/1FAIpQLSeDwRPqXQpDpACqHryvplje-JnN9WipPrjYisgJ9kl1JrQobg/viewform)
+
+* AOB
+   * 
+
+
+_**Google Meet (new link for 2026):**_   
+https://meet.google.com/qhw-vjki-byt
+[Per Telefon teilnehmen](tel:+41-43-430-91-33)
+‪(CH) +41 43 430 91 33‬ PIN: ‪705 677 269‬#
+
+
+
+***
+
+## History:
+
 ### Wed, 25.02.2026, 2:00 PM - 3:00 PM
 
 **Agenda:**
@@ -27,16 +62,6 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * 
 
 * Participants: Daniel Ratschiller, Dmytro Rud, Fabian Schwarzer, Gabriel Hess, Marco Wedekind, Oliver Egger, Patrick Jolo, Robert Hauck, Roeland Luykx, Stephanie Widauer, Quentin Ligier
-
-_**Google Meet (new link for 2026):**_   
-https://meet.google.com/qhw-vjki-byt
-[Per Telefon teilnehmen](tel:+41-43-430-91-33)
-‪(CH) +41 43 430 91 33‬ PIN: ‪705 677 269‬#
-
-***
-
-## History:
-
 
 ### Wed, 28.01.2026, 2:00 PM - 3:00 PM
 
