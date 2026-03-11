@@ -14,6 +14,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * CH Core Address [#422](https://github.com/hl7ch/ch-core/issues/422)
    * CH Core Coverage Binding [#398](https://github.com/hl7ch/ch-core/issues/398)
    * CH Core MedicationStatement [#427](https://github.com/hl7ch/ch-core/issues/427)
+   * CH Core Immunization [#425](https://github.com/hl7ch/ch-core/issues/425)
 
 * CH Term
    * check https://github.com/hl7ch/ch-term/issues
