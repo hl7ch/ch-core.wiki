@@ -22,7 +22,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 * CH Consent R5 backport - waiting for extension package
 
 * Meetings/Events 
-   * Next telco: 8.4.2026 (except someone willing to take over 25.3 call)
+   * Next telco: 22.4.2026 (except someone willing to take over 25.3 call)
    * HL7-IHE-Day, 30.04.2026, Olten, [Anmeldung](https://docs.google.com/forms/d/e/1FAIpQLSeDwRPqXQpDpACqHryvplje-JnN9WipPrjYisgJ9kl1JrQobg/viewform)
 
 * AOB
