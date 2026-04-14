@@ -4,7 +4,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 11.03.2026, 2:00 PM - 3:00 PM
+### Wed, 22.04.2026, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
@@ -22,14 +22,10 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 * CH Consent R5 backport - waiting for extension package
 
 * Meetings/Events 
-   * Next telco: 22.4.2026 (except someone willing to take over 25.3 call)
-   * HL7-IHE-Day, 30.04.2026, Olten, [Anmeldung](https://docs.google.com/forms/d/e/1FAIpQLSeDwRPqXQpDpACqHryvplje-JnN9WipPrjYisgJ9kl1JrQobg/viewform)
+   * Next telco: 6.5.2026 
+   * HL7-IHE-Day, 30.04.2026,
 
-* AOB
-   * 
 
-* Participants
-   * Andreas Unseld, Benjamin Arfa, Daniel Vazquez Rivera, Daniel Ratschiller, Dmytro Rud, Fabian Schwarzer, Gabriel Hess, Marco Wedekind, Oliver Egger, Roeland Luykx, Walter Wellauer, Yelyzaveta Riabtseva, Yolanda Sabuco, Quentin Ligier
 
 _**Google Meet (new link for 2026):**_   
 https://meet.google.com/qhw-vjki-byt
@@ -41,6 +37,28 @@ https://meet.google.com/qhw-vjki-byt
 ***
 
 ## History:
+
+### Wed, 11.03.2026, 2:00 PM - 3:00 PM
+
+
+* CH Core
+   * CH Core Address [#422](https://github.com/hl7ch/ch-core/issues/422)
+   * CH Core Coverage Binding [#398](https://github.com/hl7ch/ch-core/issues/398)
+   * CH Core MedicationStatement [#427](https://github.com/hl7ch/ch-core/issues/427)
+   * CH Core Immunization [#425](https://github.com/hl7ch/ch-core/issues/425)
+
+* CH Term
+   * check https://github.com/hl7ch/ch-term/issues
+
+* CH Consent R5 backport - waiting for extension package
+
+* Meetings/Events 
+   * Next telco: 22.4.2026 (except someone willing to take over 25.3 call)
+   * HL7-IHE-Day, 30.04.2026, Olten, [Anmeldung](https://docs.google.com/forms/d/e/1FAIpQLSeDwRPqXQpDpACqHryvplje-JnN9WipPrjYisgJ9kl1JrQobg/viewform)
+
+
+* Participants
+   * Andreas Unseld, Benjamin Arfa, Daniel Vazquez Rivera, Daniel Ratschiller, Dmytro Rud, Fabian Schwarzer, Gabriel Hess, Marco Wedekind, Oliver Egger, Roeland Luykx, Walter Wellauer, Yelyzaveta Riabtseva, Yolanda Sabuco, Quentin Ligier
 
 ### Wed, 25.02.2026, 2:00 PM - 3:00 PM
 
