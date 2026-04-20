@@ -12,6 +12,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 
 * CH Core
    * Clarification Needed: Does CH Core Encounter Represent a Swiss “Fall”? [#431](https://github.com/hl7ch/ch-core/issues/431)
+   * FOPH indicationCode [#432](https://github.com/hl7ch/ch-core/issues/432)
    * CH Core Address [#422](https://github.com/hl7ch/ch-core/issues/422)
    * CH Core Coverage Binding [#398](https://github.com/hl7ch/ch-core/issues/398)
    * CH Core MedicationStatement [#427](https://github.com/hl7ch/ch-core/issues/427)
