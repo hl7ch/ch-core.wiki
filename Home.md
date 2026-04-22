@@ -27,6 +27,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * Next telco: 6.5.2026 
    * HL7-IHE-Day, 30.04.2026,
 
+* Participants: Benjamin Arfa, Daniel Vazquez Rivera, Dmytro Rud, Gabriel Hess, Jens Villadsen, Luis Fábregas-Ibáñez, Michael Rebsamen, Oliver Egger, Patrick Jolo, Roeland Luykx, Rolf Oberholzer, Stefan Csomor, Yolanda Sabuco, Quentin Ligier
 
 
 _**Google Meet (new link for 2026):**_   
