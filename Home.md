@@ -23,7 +23,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 
 * CH Consent R5 backport 
   - check status for extensions package
-  - what is the current branch?
+  - current R5 repo: https://github.com/hl7ch/ch-consent-r5/
 
 * Ballot 2026 plan
 
