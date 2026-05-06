@@ -46,7 +46,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 
 * Meetings/Events 
    * Next telco: 20.5.2026 
-   * Tue, 16.06.2026, link to registration and meeting link
+   * Tue, 16.06.2026, [link to registration]([https://](https://forms.gle/3zfeEJ2RPrwtGiHY6)[forms.gle](https://forms.gle/3zfeEJ2RPrwtGiHY6)[/3zfeEJ2RPrwtGiHY6](https://forms.gle/3zfeEJ2RPrwtGiHY6) and [meeting link](https://meet.google.com/jkk-unpv-xmr)
 
 * Participants: Benjamin Arfa, Clément Grossmann, Daniel Vazquez Rivera, Daniel Ratschiller, David M. Richter, Dmytro Rud, Jens Villadsen, Marcel Hanselmann, Michael Rebsamen, Oliver Egger, Patrick Jolo, Robert Hauck, Roeland Luykx, Stefan Csomor, Walter Wellauer, Quentin Ligier
 
