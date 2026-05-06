@@ -13,7 +13,6 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 * CH Core
    * Clarification Needed: Does CH Core Encounter Represent a Swiss “Fall”? [#431](https://github.com/hl7ch/ch-core/issues/431) deferred to next meeting
    * FOPH indicationCode [#432](https://github.com/hl7ch/ch-core/issues/432)
-   * CH Core Address [#422](https://github.com/hl7ch/ch-core/issues/422)
    * CH Core Coverage Binding [#398](https://github.com/hl7ch/ch-core/issues/398)
    * CH Core MedicationStatement [#427](https://github.com/hl7ch/ch-core/issues/427)
    * CH Core Immunization [#430](https://github.com/hl7ch/ch-core/issues/430): Merged as voted in last meeeting
@@ -46,7 +45,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 
 * Meetings/Events 
    * Next telco: 20.5.2026 
-   * Tue, 16.06.2026, [link to registration](https://forms.gle/3zfeEJ2RPrwtGiHY6) and [meeting link](https://meet.google.com/jkk-unpv-xmr)
+   * Tue, 16.06.2026, 14-17 [link to registration](https://forms.gle/3zfeEJ2RPrwtGiHY6) and [meeting link](https://meet.google.com/jkk-unpv-xmr)
 
 * Participants: Benjamin Arfa, Clément Grossmann, Daniel Vazquez Rivera, Daniel Ratschiller, David M. Richter, Dmytro Rud, Jens Villadsen, Marcel Hanselmann, Michael Rebsamen, Oliver Egger, Patrick Jolo, Robert Hauck, Roeland Luykx, Stefan Csomor, Walter Wellauer, Quentin Ligier
 
