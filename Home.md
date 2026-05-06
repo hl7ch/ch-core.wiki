@@ -21,7 +21,9 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 * CH Term
    * check https://github.com/hl7ch/ch-term/issues
 
-* CH Consent R5 backport - waiting for extension package
+* CH Consent R5 backport 
+  - check status for extensions package
+  - what is the current branch?
 
 * Ballot 2026 plan
 
