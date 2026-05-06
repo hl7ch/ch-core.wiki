@@ -46,6 +46,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 
 * Meetings/Events 
    * Next telco: 20.5.2026 
+   * Tue, 16.06.2026, link to registration and meeting link
 
 * Participants: 
 
