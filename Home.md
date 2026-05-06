@@ -48,7 +48,8 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * Next telco: 20.5.2026 
    * Tue, 16.06.2026, link to registration and meeting link
 
-* Participants: 
+* Participants: Benjamin Arfa, Clément Grossmann, Daniel Vazquez Rivera, Daniel Ratschiller, David M. Richter, Dmytro Rud, Jens Villadsen, Marcel Hanselmann, Michael Rebsamen, Oliver Egger, Patrick Jolo, Robert Hauck, Roeland Luykx, Stefan Csomor, Walter Wellauer, Quentin Ligier
+
 
 _**Google Meet (new link for 2026):**_   
 https://meet.google.com/qhw-vjki-byt
