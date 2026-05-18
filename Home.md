@@ -19,9 +19,9 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * check https://github.com/hl7ch/ch-term/issues
 
 * CH Consent R5 backport 
-  - check status for extensions package
   - current R5 repo: https://github.com/hl7ch/ch-consent-r5/
-
+  - adapted to R4 https://github.com/hl7ch/ch-core/tree/consent_r5
+ 
 * Ballot 2026 plan
 
   Planned new ballot cycle with updates for the following FHIR Implementation Guides:
