@@ -14,7 +14,9 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * Clarification Needed: Does CH Core Encounter Represent a Swiss “Fall”? [#431](https://github.com/hl7ch/ch-core/issues/431) deferred to next meeting
    * FOPH indicationCode [#432](https://github.com/hl7ch/ch-core/issues/432)
    * CH Core Coverage Binding [#398](https://github.com/hl7ch/ch-core/issues/398)
- 
+   * AHVN example [#428](https://github.com/hl7ch/ch-core/issues/428)
+   * PR update dependencies [#435](https://github.com/hl7ch/ch-core/pull/435)
+
 * CH Term
    * check https://github.com/hl7ch/ch-term/issues
 
