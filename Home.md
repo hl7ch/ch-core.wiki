@@ -13,20 +13,16 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 * CH Core
    * Clarification Needed: Does CH Core Encounter Represent a Swiss “Fall”? [#431](https://github.com/hl7ch/ch-core/issues/431) 
    * CH Core Coverage Binding [#398](https://github.com/hl7ch/ch-core/issues/398)
+   * Integrate CH Consent from R5 [#291](https://github.com/hl7ch/ch-core/issues/291)
 
 * CH Term
    * check https://github.com/hl7ch/ch-term/issues
-
-* CH Consent R5 backport 
-  - current R5 repo: https://github.com/hl7ch/ch-consent-r5/
-  - adapted to R4 https://github.com/hl7ch/ch-core/tree/consent_r5
  
 * Ballot 2026 plan
 
   Planned new ballot cycle with updates for the following FHIR Implementation Guides:
-  STU Ballots: 
-  CH Core, CH VACD, CH EMR, UMZH Connect IG, CH ALIS
-  Informative Ballots: -
+  STU Ballots: CH Core, CH VACD, CH EMR, CH EMS, UMZH Connect, CH ALIS Connect
+  Informative Ballots: CH IDMP
    
   - Tue, 9.06.2026 IG delivery
   - Tue, 16.06.2026 TC meeting: Announcement of ballots
