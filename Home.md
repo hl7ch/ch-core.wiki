@@ -11,7 +11,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
 * CH Core
-   * Clarification Needed: Does CH Core Encounter Represent a Swiss “Fall”? [#431](https://github.com/hl7ch/ch-core/issues/431) deferred to next meeting
+   * Clarification Needed: Does CH Core Encounter Represent a Swiss “Fall”? [#431](https://github.com/hl7ch/ch-core/issues/431) 
    * CH Core Coverage Binding [#398](https://github.com/hl7ch/ch-core/issues/398)
 
 * CH Term
