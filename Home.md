@@ -4,6 +4,47 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
+### Wed, 01.07.2026, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
+
+* CH Core
+   * Clarification Needed: Does CH Core Encounter Represent a Swiss “Fall”? [#431](https://github.com/hl7ch/ch-core/issues/431) 
+
+* CH Term
+   * check https://github.com/hl7ch/ch-term/issues
+ 
+* Ballot 2026 plan
+
+  Planned new ballot cycle with updates for the following FHIR Implementation Guides:
+  STU Ballots: CH Core, CH VACD, CH EMR, CH EMS
+  Informative Ballots: CH IDMP, UMZH Connect, CH ALIS Connect
+   
+  - Mon, 22.06.2026 Publication of FHIR IG's
+  - Mon, 03.08.2026 End of registration for voting /Start of ballot
+  - Wed, 30.09.2026 End of voting procedure
+  - Mon, 10.10.2026 Publication of interim result of voting procedure to participants
+  - Tue, 01.12.2026 Publication of result of voting procedure, start of objection period
+  - Tue, 15.12.2026 End of objection period
+
+* Meetings/Events 
+   * Next telco: 12.8.2026 
+
+* Participants: Benjamin Arfa, Daniel Vazquez Rivera, David M. Richter, Dmytro Rud, Fabian Schwarzer, Luis Fábregas-Ibáñez, Michael Rebsamen, Oliver Egger, Roeland Luykx, Stefan Csomor, Walter Wellauer, Quentin Ligier
+
+_**Google Meet (new link for 2026):**_   
+https://meet.google.com/qhw-vjki-byt
+[Per Telefon teilnehmen](tel:+41-43-430-91-33)
+‪(CH) +41 43 430 91 33‬ PIN: ‪705 677 269‬#
+
+
+
+***
+
+## History:
+
 ### Wed, 03.06.2026, 2:00 PM - 3:00 PM
 
 **Agenda:**
@@ -41,18 +82,6 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * Next telco: 1.7.2026 
 
 * Participants: Benjamin Arfa, Daniel Vazquez Rivera, David M. Richter, Dmytro Rud, Fabian Schwarzer, Luis Fábregas-Ibáñez, Michael Rebsamen, Oliver Egger, Roeland Luykx, Stefan Csomor, Walter Wellauer, Quentin Ligier
-
-_**Google Meet (new link for 2026):**_   
-https://meet.google.com/qhw-vjki-byt
-[Per Telefon teilnehmen](tel:+41-43-430-91-33)
-‪(CH) +41 43 430 91 33‬ PIN: ‪705 677 269‬#
-
-
-
-***
-
-## History:
-
 
 ### Wed, 20.05.2026, 2:00 PM - 3:00 PM
 
