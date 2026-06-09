@@ -31,6 +31,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 
 * Meetings/Events 
    * Next telco: 12.8.2026 
+   * RSVP TC Meeting 16.11.2026 Zurich afternoon
 
 * Participants: 
 
