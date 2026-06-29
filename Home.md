@@ -22,8 +22,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
   STU Ballots: CH Core, CH VACD, CH EMR, CH EMS
   Informative Ballots: CH IDMP, UMZH Connect, CH ALIS Connect
    
-  - Mon, 22.06.2026 Publication of FHIR IG's
-  - Mon, 03.08.2026 End of registration for voting /Start of ballot
+  - Mon, 03.08.2026 End of [registration for voting](https://docs.google.com/forms/d/e/1FAIpQLSfIYRuGHPsYyU29979xRkzMLcb1IykTZ_JgSqAUtI81VmELKw/viewform) /Start of ballot
   - Wed, 30.09.2026 End of voting procedure
   - Mon, 10.10.2026 Publication of interim result of voting procedure to participants
   - Tue, 01.12.2026 Publication of result of voting procedure, start of objection period
