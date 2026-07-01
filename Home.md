@@ -30,7 +30,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 
 * Meetings/Events 
    * Next telco: 12.8.2026 
-   * RSVP TC Meeting 16.11.2026 Zurich afternoon
+   * RSVP TC Meeting 10.11.2026 Zurich afternoon
 
 * Participants: Benjamin Arfa, Clément Grossmann, Daniel Ratschiller, Daniel Vazquez Rivera, Dmytro Rud, Fabian Schwarzer, Gabriel Hess, Michael Rebsamen, Oliver Egger, Roeland Luykx, Stephanie Widauer, Varvara Mitropoulos, Walter Wellauer, Quentin Ligier
 
