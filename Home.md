@@ -32,7 +32,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * Next telco: 12.8.2026 
    * RSVP TC Meeting 10.11.2026 Zurich afternoon
 
-* Participants: Benjamin Arfa, Clément Grossmann, Daniel Ratschiller, Daniel Vazquez Rivera, Dmytro Rud, Fabian Schwarzer, Gabriel Hess, Michael Rebsamen, Oliver Egger, Roeland Luykx, Stephanie Widauer, Varvara Mitropoulos, Walter Wellauer, Quentin Ligier
+* Participants: Benjamin Arfa, Clément Grossmann, Daniel Ratschiller, Daniel Vazquez Rivera, Dmytro Rud, Fabian Schwarzer, Gabriel Hess, Marco Wedekind, Michael Rebsamen, Oliver Egger, Roeland Luykx, Stephanie Widauer, Varvara Mitropoulos, Walter Wellauer, Quentin Ligier
 
 _**Google Meet (new link for 2026):**_   
 https://meet.google.com/qhw-vjki-byt
