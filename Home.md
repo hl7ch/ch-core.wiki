@@ -29,7 +29,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
   - Tue, 15.12.2026 End of objection period
 
 * Meetings/Events 
-   * Next telco: 26.8.2026 
+   * Next telco: 26.8.2026: O. Niederhauser Presentation of an initial draft version of an FHIR Implementation Guide for pathology as a basis for discussion. 
    * RSVP TC Meeting 10.11.2026 Zurich afternoon
 
 * Participants: 
