@@ -32,7 +32,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * Next telco: 26.8.2026: O. Niederhauser Presentation of an initial draft version of an FHIR Implementation Guide for pathology as a basis for discussion. 
    * RSVP TC Meeting 10.11.2026 Zurich afternoon
 
-* Participants: 
+* Participants: Benjamin Arfa, Clément Grossmann, Daniel Ratschiller, Daniel Vazquez Rivera, Denise Steiner, Dmytro Rud, Fabian Schwarzer, Gabriel Hess, Marco Wedekind, Michael Rebsamen, Oliver Egger, Roeland Luykx, Stefan Csomor, Stephanie Widauer, Walter Wellauer, Quentin Ligier
 
 _**Google Meet (new link for 2026):**_   
 https://meet.google.com/qhw-vjki-byt
