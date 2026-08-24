@@ -4,6 +4,48 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
+### Wed, 26.08.2026, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
+
+* CH Core
+   *   
+
+* CH Term
+   * check https://github.com/hl7ch/ch-term/issues
+
+* O. Niederhauser: Presentation of an initial draft version of an FHIR Implementation Guide for pathology as a basis for discussion. 
+ 
+* Ballot 2026 plan
+
+  Planned new ballot cycle with updates for the following FHIR Implementation Guides:
+  STU Ballots: CH Core, CH VACD, CH EMR, CH EMS
+  Informative Ballots: CH IDMP, UMZH Connect, CH ALIS Connect
+
+  - Wed, 30.09.2026 End of voting procedure
+  - Mon, 10.10.2026 Publication of interim result of voting procedure to participants
+  - Tue, 01.12.2026 Publication of result of voting procedure, start of objection period
+  - Tue, 15.12.2026 End of objection period
+
+* Meetings/Events 
+   * Next telco: 9.9.2026 
+   * RSVP TC Meeting 10.11.2026 Zurich afternoon
+
+* Participants: 
+
+_**Google Meet (new link for 2026):**_   
+https://meet.google.com/qhw-vjki-byt
+[Per Telefon teilnehmen](tel:+41-43-430-91-33)
+‪(CH) +41 43 430 91 33‬ PIN: ‪705 677 269‬#
+
+
+
+***
+
+## History:
+
 ### Wed, 12.08.2026, 2:00 PM - 3:00 PM
 
 **Agenda:**
@@ -34,16 +76,6 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 
 * Participants: Benjamin Arfa, Clément Grossmann, Daniel Ratschiller, Daniel Vazquez Rivera, Denise Steiner, Dmytro Rud, Fabian Schwarzer, Gabriel Hess, Marco Wedekind, Michael Rebsamen, Oliver Egger, Roeland Luykx, Stefan Csomor, Stephanie Widauer, Walter Wellauer, Quentin Ligier
 
-_**Google Meet (new link for 2026):**_   
-https://meet.google.com/qhw-vjki-byt
-[Per Telefon teilnehmen](tel:+41-43-430-91-33)
-‪(CH) +41 43 430 91 33‬ PIN: ‪705 677 269‬#
-
-
-
-***
-
-## History:
 
 ### Wed, 01.07.2026, 2:00 PM - 3:00 PM
 
