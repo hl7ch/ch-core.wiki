@@ -33,7 +33,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * Next telco: 9.9.2026 
    * RSVP TC Meeting 10.11.2026 Zurich afternoon
 
-* Participants: 
+* Participants: Daniel Vazquez Rivera, Davis Richter, Denise Steiner, Dmytro Rud, Gabriel Hess, Luis Fábregas-Ibáñez, Marco Wedekind, Michael Rebsamen, Oliver Egger, Olivier Niederhauser, Patrick Jolo, Roeland Luykx, Stefan Csomor, Walter Wellauer, Quentin Ligier
 
 _**Google Meet (new link for 2026):**_   
 https://meet.google.com/qhw-vjki-byt
