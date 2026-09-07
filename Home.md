@@ -15,8 +15,6 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 
 * CH Term
    * check https://github.com/hl7ch/ch-term/issues
-
-* O. Niederhauser: Presentation of an initial draft version of an FHIR Implementation Guide for pathology as a basis for discussion. 
  
 * Ballot 2026 plan
 
