@@ -31,7 +31,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * Next telco: 23.9.2026 
    * RSVP TC Meeting 10.11.2026 Zurich afternoon
 
-* Participants: 
+* Participants: Benjamin Arfa, Clément Grossmann, Fabian Schwarzer, Gabriel Hess, Les Parmars, Luis Fábregas Ibáñez, Oliver Egger, Patrick Jolo, Pedro dos Santos, Roeland Luykx, Stefan Csomor, Stephanie Widauer, Walter Wellauer, Quentin Ligier
 
 _**Google Meet (new link for 2026):**_   
 https://meet.google.com/qhw-vjki-byt
