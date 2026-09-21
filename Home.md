@@ -4,7 +4,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
-### Wed, 07.010.2026, 2:00 PM - 3:00 PM
+### Wed, 07.10.2026, 2:00 PM - 3:00 PM
 
 **Agenda:**
 
@@ -66,7 +66,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
   - Tue, 15.12.2026 End of objection period
 
 * Meetings/Events 
-   * Next telco: 23.9.2026 
+   * Next telco: 7.10.2026 (23.9 cancelled due to projectahton)
    * RSVP TC Meeting 10.11.2026 Zurich afternoon
 
 * Participants: Benjamin Arfa, Clément Grossmann, David M. Richter, Fabian Schwarzer, Gabriel Hess, Les Parmars, Luis Fábregas Ibáñez, Oliver Egger, Patrick Jolo, Pedro dos Santos, Roeland Luykx, Stefan Csomor, Stephanie Widauer, Walter Wellauer, Quentin Ligier
