@@ -11,7 +11,7 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
 * CH Core  
-   * Final Review Encounter/Fall: https://github.com/hl7ch/ch-core/issues/431
+   * Final Review Encounter/Fall: https://github.com/hl7ch/ch-core/issues/431, see ci-build: https://build.fhir.org/ig/hl7ch/ch-core/branches/issue431_fall_definition/en/StructureDefinition-ch-administrative-case.html
    * Ballot [Resolution Desk](https://github.com/hl7ch/ch-core/blob/ballot-7.0.0-resolution-desk/ballots/7.0.0-ballot.md)
    * Some simple fixes - typos, wording PR [#460](https://github.com/hl7ch/ch-core/pull/460)
 
