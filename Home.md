@@ -11,7 +11,15 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
 * CH Core  
-   * 
+   * PR: 449 ch core immunization bindings documentation [#471](https://github.com/hl7ch/ch-core/pull/471)
+   * PR: 448 ImmunizationRecommendation extension indication code extension sliced not on the right level [#470](https://github.com/hl7ch/ch-core/pull/470)
+   * Non-unique binding keys [#453](https://github.com/hl7ch/ch-core/issues/453)
+   * Invalid check digit invariants [#452](https://github.com/hl7ch/ch-core/issues/452)
+   * ch-addr-2 doesn't allow addresses from Chile or China [#451](https://github.com/hl7ch/ch-core/issues/451)
+   * CHCoreGeneralConsent: ban on grantee's alternate ref not effective [#450](https://github.com/hl7ch/ch-core/issues/450)
+   * CH Core Immunization - default Valueset [#449](https://github.com/hl7ch/ch-core/issues/449)
+   * Immunization Recommendation: indication code extension sliced on the resource root, but its context is ImmunizationRecommendation.recommendation [#448](https://github.com/hl7ch/ch-core/issues/448)
+   * Composition EPR: remove slices for the deprecated extensions EPR Time and EPR DataEnterer [#447](https://github.com/hl7ch/ch-core/issues/447)
 
 * CH Term
    * check https://github.com/hl7ch/ch-term/issues
