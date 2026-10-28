@@ -11,7 +11,23 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
 * CH Core  
-   * 
+   * Block vote
+      * Breaking change on consentpolicycodes version [#454](https://github.com/hl7ch/ch-core/issues/454), PR [#481](https://github.com/hl7ch/ch-core/pull/481)
+      * ECH0010AddressLineType should have been fixed in #381 [#455](https://github.com/hl7ch/ch-core/issues/455), PR [#482](https://github.com/hl7ch/ch-core/pull/482)
+      * ECH011Name should have been fixed in #373 [#456](https://github.com/hl7ch/ch-core/issues/456), PR [#482](https://github.com/hl7ch/ch-core/pull/482)
+   * Vaccination
+      * CH Core Immunization - Definitions usage NUVA [#463](https://github.com/hl7ch/ch-core/issues/463), PR [#472](https://github.com/hl7ch/ch-core/pull/472)
+      * CH Core Immunization - Definitions Immunoglobulin vs Immunsera [#464](https://github.com/hl7ch/ch-core/issues/464), PR [#472](https://github.com/hl7ch/ch-core/pull/472)
+   * Invoice 5.0
+      * CHCoreClaim isn't updated to generalInvoice 5.0 [#459](https://github.com/hl7ch/ch-core/issues/459), PR [#484](https://github.com/hl7ch/ch-core/pull/484)
+      * CH Core Claim [#465](https://github.com/hl7ch/ch-core/issues/465), PR [#486](https://github.com/hl7ch/ch-core/pull/486)
+   * General topics
+      * Definitions indicationCode (CH Core Medication, CH Core Immunization...) [#462](https://github.com/hl7ch/ch-core/issues/462), PR [#485](https://github.com/hl7ch/ch-core/pull/485), [#472](https://github.com/hl7ch/ch-core/pull/472)
+   * Consent
+      * CHCoreEPRConsent: provision.type isn't allowed on root provision [#457](https://github.com/hl7ch/ch-core/issues/457), PR [#483](https://github.com/hl7ch/ch-core/pull/483)
+      * Both General Consent examples show the same result [#458](https://github.com/hl7ch/ch-core/issues/458)
+      * CH Core EPR-Consent - Definitions [#461](https://github.com/hl7ch/ch-core/issues/461)
+      * CH Core General Consent [#466](https://github.com/hl7ch/ch-core/issues/466), PR [#487](https://github.com/hl7ch/ch-core/pull/487)
 
 * CH Term
    * check https://github.com/hl7ch/ch-term/issues
