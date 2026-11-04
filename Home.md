@@ -46,7 +46,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * [HL7.TC Meeting](https://docs.google.com/forms/d/e/1FAIpQLSeNv7HqgRK74NdNRsOpfEQpyo6mOUW16P3vP2V-imDq2-RiTg/viewform) Zurich
    * Next telco: 18.11.2026 
 
-* Participants: 
+* Participants: Clément Grossmann, Daniel Vazquez Rivera, Daniel Ratschiller, David M. Richter, Gabriel Hess, Marcel Hanselmann, Michael Rebsamen, Oliver Egger, Patrick Jolo, Roeland Luykx, Sahin Karakoc, Stefan Csomor, Victor Parmar, Walter Wellauer, Quentin Ligier
 
 _**Google Meet (new link for 2026):**_   
 https://meet.google.com/qhw-vjki-byt
