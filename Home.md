@@ -42,7 +42,7 @@ https://meet.google.com/qhw-vjki-byt
 
 ## History:
 
-### 04.11.2026
+### Wed, 04.11.2026, 2:00 PM - 3:00 PM
 
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
