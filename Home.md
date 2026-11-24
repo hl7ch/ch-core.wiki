@@ -26,11 +26,9 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
   - Tue, 15.12.2026 End of objection period
 
 * Meetings/Events 
-   * [Healthcare Breakfast am 10. November](https://0xlum.mjt.lu/nl3/O2_h3yiRsiHNDeLhI1Ym-Q?m=CAAACX7xB-YAAdbC7n4AAJrxw74AAAAAuUwAAQrmABk0uABqx2vkpAGSl1B5Q8Oa4iyHpwcHdAAVQvk&b=5406e138&e=2b2f28f0&x=CbL8Y4wjmDcuUw_-9oNlueLdYs5jEu-wjPMySfjAya4)
-   * [HL7.TC Meeting](https://docs.google.com/forms/d/e/1FAIpQLSeNv7HqgRK74NdNRsOpfEQpyo6mOUW16P3vP2V-imDq2-RiTg/viewform) Zurich
    * Next telco: 9.12.2026 
 
-* Participants: Clément Grossmann, Daniel Vazquez Rivera, Daniel Ratschiller, David M. Richter, Gabriel Hess, Marcel Hanselmann, Michael Rebsamen, Oliver Egger, Patrick Jolo, Roeland Luykx, Sahin Karakoc, Stefan Csomor, Victor Parmar, Walter Wellauer, Quentin Ligier
+* Participants: 
 
 _**Google Meet (new link for 2026):**_   
 https://meet.google.com/qhw-vjki-byt
