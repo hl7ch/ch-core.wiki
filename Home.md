@@ -12,6 +12,8 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 
 * CH Core  
    * Final Issues before ballot
+   * Consent
+      * CH Core Consent: R5→R4 backport of multiple provisions – status and proposal [#490](https://github.com/hl7ch/ch-core/issues/490), PR [#492](https://github.com/hl7ch/ch-core/pull/492)
 
 * CH Term
    * check https://github.com/hl7ch/ch-term/issues
