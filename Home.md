@@ -33,6 +33,8 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 
 * Participants: 
 
+Benjamin Arfa, Jan Hürlimann, Roeland Luykx, Stefan Csomor, Walter Wellauer, William Schaefermeier
+
 _**Google Meet (new link for 2026):**_   
 https://meet.google.com/qhw-vjki-byt
 [Per Telefon teilnehmen](tel:+41-43-430-91-33)
