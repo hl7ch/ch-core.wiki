@@ -29,7 +29,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
   - Tue, 15.12.2026 End of objection period
 
 * Meetings/Events 
-   * Next telco: 9.12.2026 
+   * Next telco: 16.12.2026 
 
 * Participants: 
 
