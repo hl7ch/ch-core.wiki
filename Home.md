@@ -4,6 +4,38 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 
 ## HL7.ch FHIR Telco
 
+### Wed, 16.12.2026, 2:00 PM - 3:00 PM
+
+**Agenda:**
+
+Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
+
+* CH Core  
+   * todo
+
+* CH Term
+   * check https://github.com/hl7ch/ch-term/issues
+ 
+* Ballot 2027 plan
+
+
+* Meetings/Events 
+   * Next telco: 13.1.2027 
+
+* Participants: 
+
+
+_**Google Meet (new link for 2026):**_   
+https://meet.google.com/qhw-vjki-byt
+[Per Telefon teilnehmen](tel:+41-43-430-91-33)
+‪(CH) +41 43 430 91 33‬ PIN: ‪705 677 269‬#
+
+
+***
+
+## History:
+
+
 ### Wed, 25.11.2026, 2:00 PM - 3:00 PM
 
 **Agenda:**
@@ -34,17 +66,6 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 * Participants: 
 
 Benjamin Arfa, Jan Hürlimann, Roeland Luykx, Stefan Csomor, Walter Wellauer, William Schaefermeier
-
-_**Google Meet (new link for 2026):**_   
-https://meet.google.com/qhw-vjki-byt
-[Per Telefon teilnehmen](tel:+41-43-430-91-33)
-‪(CH) +41 43 430 91 33‬ PIN: ‪705 677 269‬#
-
-
-***
-
-## History:
-
 ### Wed, 04.11.2026, 2:00 PM - 3:00 PM
 
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
