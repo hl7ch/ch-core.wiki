@@ -27,7 +27,7 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
 * AOB
    * New feedback form for IG's (thanks @qligier ) https://fhir.ch/feedback/
 
-* Participants: 
+* Participants: Benjamin Arfa, Daniel Vazquez Rivera, Dmytro Rud, Gabriel Hess, Michael Rebsamen, Oliver Egger, Pedro dos Santos, Roeland Luykx, Stefan Csomor, Walter Wellauer, Quentin Ligier
 
 
 _**Google Meet (new link for 2026):**_   
