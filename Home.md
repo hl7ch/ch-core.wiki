@@ -11,16 +11,21 @@ _Note: Agenda items from participants are very welcome and can be communicated i
 Please put an issue on the agenda for our calls (send an e-mail before) if you want to.
 
 * CH Core  
-   * todo
+   * Planning 2027
 
 * CH Term
    * check https://github.com/hl7ch/ch-term/issues
+   * new publication before Core publication
  
 * Ballot 2027 plan
-
+   * Objection period finished for CH Core 7.0.0 (STU 7), CH VACD 7.0.0 (STU 7), CH EMR	1.0.0 (STU 1), CH EMS 2.0.0 (STU 2), CH UMZH Connect 1.0.0, CH ALIS Connect 1.0.0: publication in the next days
+   * CH IDMP still in comment resolution, objection period will be announced seperatly
 
 * Meetings/Events 
    * Next telco: 13.1.2027 
+
+* AOB
+   * New feedback form for IG's (thanks @qligier ) https://fhir.ch/feedback/
 
 * Participants: 
 
