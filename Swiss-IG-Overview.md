@@ -1,66 +1,63 @@
 
 Overview of the [Swiss FHIR Implementation Guides](https://fhir.ch/) from HL7 Switzerland and eHealth Suisse, showing their dependencies.
 
-![image](https://github.com/user-attachments/assets/6600e8bc-0299-423d-ab03-8c3094ee70de)
+```mermaid
+flowchart BT
+  core["CH Core"]
+  term["CH Term"]
+  emed["CH EMED"]
+  vacd["CH VACD"]
+  ai["CH AllergyIntolerance"]
+  orf["CH ORF"]
+  etoc["CH eTOC"]
+  radorder["CH RAD-Order"]
+  laborder["CH LAB-Order"]
+  labreport["CH LAB-Report"]
+  ips["CH IPS"]
+  epreg["CH EPREG"]
+  eprfhir["CH EPR FHIR"]
+  uvips["UV IPS"]
+  uvsdc["UV SDC"]
+  uvordercatalog["UV Order Catalog"]
+  eulab["EU Laboratory Report"]
+  pixm["IHE ITI PIXm"]
+  pdqm["IHE ITI PDQm"]
+  mhd["IHE ITI MHD"]
+  mcsd["IHE ITI mCSD"]
+  balp["IHE ITI BALP"]
 
-***
+  core --> term
+  emed -->|parent profiles| core
+  vacd -->|parent profiles| core
+  ai -->|parent profiles| core
+  ai -->|parent profiles| ips
+  orf -->|parent profiles| core
+  labreport -->|parent profiles| core
+  orf --> uvsdc
+  etoc -->|parent profiles| orf
+  etoc -->|"? (#35;105)"| radorder
+  radorder -->|parent profiles| orf
+  laborder -->|parent profiles| orf
+  laborder --> uvordercatalog
+  eulab --> uvips
+  labreport -->|conforms to| eulab
+  ips -->|parent profiles| core
+  ips -->|conforms to| uvips
+  epreg -->|parent profiles| core
+  epreg -->|conforms to| labreport
+  eprfhir -->|parent profiles| core
+  eprfhir --> pixm
+  eprfhir --> pdqm
+  eprfhir --> mhd
+  eprfhir --> mcsd
+  eprfhir --> balp
 
-**Rendered with:**   
-[PlanText UML Editor](https://www.planttext.com/) -> [shared link](https://www.planttext.com?text=fPPDSvim48Rl_0fDScaFcRI7NZ8UDpPsOcRiCSLEfZqgQ8qP2uaAuTR_llh0WDs8U30da9vzjQoqBpmM4WjPPjGhTYdBiS0PYdcMSmPChkI10X8GIymI2fvNpw0RVuPyBk06uK85242typJPoZ1bkpDi3I8pc5GtRcowc4uC1XaGD_OwyYssnt47Dg8KH788cEJg1hFOPefJTyWoUZ8C5nit1EkbRxEKF7PZqMXojnG4X6459bm_kFdvQDpYANwxW8yWvq8U0uHvSaS4uSgWQLvqx44OJP_jw-K2aauGFSs2wCXkjgahsvVNUkrotwp-2oZbVyx0rSIlm8B4NQ2f5VAnn9GdLOWfMMo7dB7J5pJNrSMIYmDgbH1ALSGgRBKxZ6a9xRXWDaN1Ea1XyDCUvZpzgmyptWDJoxwBJdvKAFdTGj5xx69c3tMs9TsYcR-goBZu01sFvg51tp3DMwXd-d1mTrVrRS18Ybcaciup0th6zc0pyu06CQTSFDH3G-KLUhbSy4rAeHZS6s3OQDW6lKv3zsil1NtGhXAeKp1sS9r4gprx2Tbsg9DvvfG0YpZnzAFPBcD6lRHhRxfGvplwTFlroxVFjS0nXyRaUkLnb6cyhsUfJcpWLB4fd7KYyygsx-ifvDcHitsRS9A0qAxGPDEC3MFEDbnawXl7_zz-Otezt-QOfj5eagmrwg7k52exxvL4KuLBbJvAnNujUYLZRFT4PW4aBREm5BdwGp5Mwvn6dlRNhcbjgcvrOwJkQNqzAezLVrF_0000)
-
-**Raw source:**
-```
-@startuml
-skinparam componentStyle rectangle
-
-component "CH Core" as core #LightPink
-component "CH Term" as term #LightPink
-component "CH EMED" as emed #LightPink
-component "CH VACD" as vacd #LightPink
-component "CH AllergyIntolerance" as ai #LightPink
-component "CH ORF" as orf #LightPink
-component "CH eTOC" as etoc #LightPink
-component "CH RAD-Order" as radorder #LightPink
-component "CH LAB-Order" as laborder #LightPink
-component "CH LAB-Report" as labreport #LightPink
-component "CH IPS" as ips #LightPink
-component "CH EPREG" as epreg #LightPink
-component "CH EPR FHIR" as eprfhir #LightPink
-component "UV IPS" as uvips #LightYellow
-component "UV SDC" as uvsdc #LightYellow
-component "UV Order Catalog" as uvordercatalog #LightYellow
-component "EU Laboratory Report" as eulab #LightSkyBlue
-component "IHE ITI PIXm" as pixm #Lavender
-component "IHE ITI PDQm" as pdqm #Lavender 
-component "IHE ITI MHD" as mhd #Lavender
-component "IHE ITI mCSD" as mcsd #Lavender
-component "IHE ITI BALP" as balp #Lavender
-
-term <-- core #IndianRed 
-core <-- emed #IndianRed : <color:IndianRed>parent profiles</color>
-core <-- vacd #IndianRed : <color:IndianRed>parent profiles</color>
-core <-- ai #IndianRed : <color:IndianRed>parent profiles</color>
-ips <-- ai #IndianRed : <color:IndianRed>parent profiles</color>
-core <-- orf #IndianRed : <color:IndianRed>parent profiles</color>
-core <-- labreport #IndianRed : <color:IndianRed>parent profiles</color>
-uvsdc <-- orf #GoldenRod
-orf <-- etoc #IndianRed : <color:IndianRed>parent profiles</color>
-radorder <-- etoc #IndianRed : <color:IndianRed>? (#105)</color>
-orf <-- radorder #IndianRed : <color:IndianRed>parent profiles</color>
-orf <-- laborder #IndianRed : <color:IndianRed>parent profiles</color>
-uvordercatalog <-- laborder #GoldenRod
-uvips <-- eulab #GoldenRod 
-eulab <-- labreport #DodgerBlue : <color:DodgerBlue>conforms to</color>
-core <-- ips #IndianRed : <color:IndianRed>parent profiles</color>
-uvips <-- ips #GoldenRod : <color:GoldenRod>conforms to</color>
-core <-- epreg #IndianRed : <color:IndianRed>parent profiles</color>
-labreport <-- epreg #IndianRed : <color:IndianRed>conforms to</color>
-core <-- eprfhir #IndianRed : <color:IndianRed>parent profiles</color>
-pixm <-- eprfhir #MediumPurple
-pdqm <-- eprfhir #MediumPurple 
-mhd <-- eprfhir #MediumPurple 
-mcsd <-- eprfhir #MediumPurple
-balp <-- eprfhir #MediumPurple
-
-@enduml
+  classDef ch fill:#FFB6C1,stroke:#c0707e,color:#000
+  classDef uv fill:#FFFFE0,stroke:#b8b86a,color:#000
+  classDef eu fill:#87CEFA,stroke:#4a8db5,color:#000
+  classDef ihe fill:#E6E6FA,stroke:#8f8fc0,color:#000
+  class core,term,emed,vacd,ai,orf,etoc,radorder,laborder,labreport,ips,epreg,eprfhir ch
+  class uvips,uvsdc,uvordercatalog uv
+  class eulab eu
+  class pixm,pdqm,mhd,mcsd,balp ihe
 ```
