@@ -1,120 +1,86 @@
-
 Overview of all [Swiss FHIR Implementation Guides published on fhir.ch](https://fhir.ch/) and their dependencies.
 
 State: 18.12.2026, built from the `package.json` of the latest published version of each IG.
-- **Solid arrow**: depends on the latest published version of that IG.
-- **Dashed arrow with a version**: depends on an older version. These IGs still use an older CH Core and need an update.
-- Labels on arrows to international packages show the pinned version (two different UV IPS versions are in use).
-- Direct dependencies on CH Term are not drawn (every IG also gets CH Term through CH Core); the table lists them.
+
+How to read the diagram:
+- **Levels**: Level 0 holds everything that has no drawn dependency (CH Term and the international packages). Every other box sits one level below the highest box it depends on. An IG can only be published after everything above it is published.
+- **Arrows**: A → B means A depends on B. Only the nearest dependency is drawn (e.g. CH eTOC → CH ORF → CH Core; the direct CH eTOC → CH Core link is not drawn).
+- **Colours**: red = CH base (CH Term, CH Core); pink = Swiss IG on the latest CH Core; grey dashed = Swiss IG still on an older CH Core; yellow = international package; white = not linked to the others (R5 IGs, MedNet).
+- **★ / ☆**: the IG depends directly on HL7 Terminology (THO) ★ and on UV Extensions ☆. The IG Publisher adds both automatically, so they are shown as markers instead of arrows (R5 versions for CH IDMP and CH EPL).
+- No version numbers in the diagram: the table below has the versions.
 
 ```mermaid
-flowchart BT
-  %% HL7 Switzerland
-  term["CH Term<br>3.5.0"]
-  core["CH Core<br>7.0.0"]
-  orf["CH ORF<br>3.0.3"]
-  ems["CH EMS<br>2.0.1"]
-  emed["CH EMED<br>6.0.1"]
-  ips["CH IPS<br>2.0.1"]
-  alis["CH ALIS Connect<br>1.0.0"]
-  labreport["CH LAB-Report<br>2.0.1"]
-  etoc["CH eTOC<br>3.0.2"]
-  vacd["CH VACD<br>7.0.0"]
-  emr["CH EMR<br>1.0.0"]
-  epreg["CH EPREG<br>1.0.2"]
-  umzh["CH UMZH Connect<br>1.0.0"]
-  idmp["CH IDMP<br>1.0.0-ballot"]
-  ai["CH AllergyIntolerance<br>3.0.1"]
-  laborder["CH LAB-Order<br>3.0.0"]
-  radorder["CH RAD-Order<br>2.0.1"]
-  cdamaps["CDA-FHIR-Maps<br>0.3.0"]
-  %% HL7 Switzerland / Federal Office of Public Health
-  eprfhir["CH EPR FHIR<br>5.0.0"]
-  epl["CH EPL<br>1.0.1 (R5)"]
-  crl["CH CRL<br>0.9.0"]
-  %% Other publishers
-  elm["CH ELM<br>1.16.0"]
-  emedepr["CH EMED EPR<br>3.0.0"]
-  swissnoso["Swissnoso<br>1.0.0"]
-  mednet["MedNet Interface"]
-  %% International
-  uvips["UV IPS"]
-  uvsdc["UV SDC"]
-  uvcow["UV Clinical Order Workflows"]
-  hl7cda["HL7 CDA"]
-  eulab["EU Laboratory Report"]
-  pixm["IHE ITI PIXm"]
-  pdqm["IHE ITI PDQm"]
-  mhd["IHE ITI MHD"]
-  mcsd["IHE ITI mCSD"]
-  balp["IHE ITI BALP"]
+block-beta
+  columns 17
+  l0["Level 0"] ihe["IHE ITI PIXm, PDQm,<br>MHD, mCSD, BALP"] space:3 uvsdc["UV SDC"] space term["CH Term ★☆"] hl7cda["HL7 CDA"] space:2 uvcow["UV Clinical Order<br>Workflows"] space uvips["UV IPS"] space:3
+  space:17
+  l1["Level 1"] space:6 core["CH Core ★☆"] space:7 eulab["EU Laboratory<br>Report"] space
+  space:17
+  space:17
+  l2["Level 2"] eprfhir["CH EPR FHIR ★☆"] crl["CH CRL"] swissnoso["Swissnoso ★"] ems["CH EMS ★☆"] orf["CH ORF ★☆"] alis["CH ALIS Connect ★☆"] space:2 emed["CH EMED ★☆"] space:3 ips["CH IPS ★☆"] space labreport["CH LAB-Report ★☆"] space
+  space:17
+  l3["Level 3"] space:2 laborder["CH LAB-Order ★☆"] radorder["CH RAD-Order ★☆"] etoc["CH eTOC ★☆"] space:2 cdamaps["CDA-FHIR-Maps"] emedepr["CH EMED EPR ★☆"] space:2 emr["CH EMR ★☆"] vacd["CH VACD ★☆"] ai["CH Allergy-<br>Intolerance ★☆"] elm["CH ELM ★☆"] epreg["CH EPREG ★☆"]
+  space:17
+  l4["Level 4"] space:10 umzh["CH UMZH Connect ★☆"] space:5
+  space:17
+  ln["Not linked<br>(R5 / external)"] idmp["CH IDMP (R5) ★☆"] epl["CH EPL (R5) ★☆"] mednet["MedNet<br>Interface"] space:13
+  space:17
+  lg["Legend"] k1["CH base<br>(CH Term, CH Core)"]:2 k2["Swiss IG on<br>the latest CH Core"]:2 k3["Swiss IG on<br>an older CH Core"]:2 k4["International<br>package"]:2 k5["Not linked"]:2 k6["★ = depends on THO<br>☆ = depends on UV Extensions<br>(added by the IG Publisher;<br>R5 versions for IDMP, EPL)"]:3 k7["A → B: A depends on B<br>only the nearest<br>dependency is drawn<br>versions: table below"]:3
 
+  eulab --> uvips
   core --> term
-  orf --> core
-  orf --> uvsdc
+  eprfhir --> core
+  crl --> core
+  swissnoso --> core
   ems --> core
+  orf --> core
+  alis --> core
   emed --> core
   ips --> core
-  ips -->|2.0.1| uvips
-  alis --> core
   labreport --> core
+  eprfhir --> ihe
+  orf --> uvsdc
+  ips --> uvips
   labreport --> eulab
-  labreport -->|1.1.0| uvips
-  eulab --> uvips
+  laborder --> orf
+  radorder --> orf
   etoc --> orf
-  etoc --> core
-  vacd --> ips
-  vacd --> core
-  emr --> ips
-  emr --> emed
-  emr --> core
-  emr -->|2.0.1| uvips
-  epreg --> labreport
-  epreg --> core
-  umzh --> emed
-  umzh --> etoc
-  umzh --> orf
-  umzh --> core
-  umzh --> uvcow
-  ai -.->|2.0.0| ips
-  ai -.->|6.0.0| core
-  laborder -.->|3.0.2| orf
-  laborder -.->|6.0.0| core
-  radorder -.->|3.0.2| orf
-  radorder -.->|6.0.0| core
-  cdamaps -.->|2.0.0| emed
   cdamaps --> hl7cda
-  eprfhir -.->|6.0.0| core
-  eprfhir --> pixm
-  eprfhir --> pdqm
-  eprfhir --> mhd
-  eprfhir --> mcsd
-  eprfhir --> balp
-  crl -.->|2.0.0| core
-  elm -.->|2.0.0| labreport
-  elm -.->|2.0.0| ips
-  elm -.->|6.0.0| core
-  elm --> eulab
-  elm -->|2.0.0| uvips
-  emedepr -.->|6.0.0| emed
-  emedepr -.->|6.0.0| core
-  swissnoso -.->|2.0.0| core
+  cdamaps --> emed
+  emedepr --> emed
+  emr --> emed
+  emr --> ips
+  vacd --> ips
+  ai --> ips
+  elm --> ips
+  elm --> labreport
+  epreg --> labreport
+  umzh --> etoc
+  umzh --> emed
+  umzh --> uvcow
 
-  classDef hl7ch fill:#FFB6C1,stroke:#c0707e,color:#000
-  classDef foph fill:#FFD8A8,stroke:#c08a4a,color:#000
-  classDef other fill:#D3F0D3,stroke:#6aa86a,color:#000
-  classDef uv fill:#FFFFE0,stroke:#b8b86a,color:#000
-  classDef eu fill:#87CEFA,stroke:#4a8db5,color:#000
-  classDef ihe fill:#E6E6FA,stroke:#8f8fc0,color:#000
-  class term,core,orf,ems,emed,ips,alis,labreport,etoc,vacd,emr,epreg,umzh,idmp,ai,laborder,radorder,cdamaps hl7ch
-  class eprfhir,epl,crl foph
-  class elm,emedepr,swissnoso,mednet other
-  class uvips,uvsdc,uvcow,hl7cda uv
-  class eulab eu
-  class pixm,pdqm,mhd,mcsd,balp ihe
+  classDef lvl fill:#FFFFFF,stroke:#FFFFFF,color:#555
+  classDef base fill:#E0475B,stroke:#7a1f2b,color:#fff
+  classDef current fill:#FFB6C1,stroke:#a0505e,color:#000
+  classDef old fill:#EEEEEE,stroke:#888,color:#333,stroke-dasharray:4 3
+  classDef ext fill:#FFF8D6,stroke:#B8A960,color:#000
+  classDef note fill:#FFFFFF,stroke:#B8A960,color:#555,stroke-dasharray:3 3
+  classDef free fill:#FFFFFF,stroke:#888,color:#333
+  class l0,l1,l2,l3,l4,ln,lg lvl
+  class term,core base
+  class ems,alis,orf,emed,ips,labreport,etoc,emr,vacd,epreg,umzh current
+  class eprfhir,crl,swissnoso,laborder,radorder,cdamaps,emedepr,ai,elm old
+  class ihe,uvsdc,uvips,eulab,hl7cda,uvcow ext
+  class idmp,epl,mednet free
+  class k6,k7 note
+  class k1 base
+  class k2 current
+  class k3 old
+  class k4 ext
+  class k5 free
 ```
 
-Colours, as the IGs are grouped on [fhir.ch](https://fhir.ch/): pink = HL7 Switzerland (incl. ALIS Connect, UMZH Connect, Refdata); orange = HL7 Switzerland / Federal Office of Public Health; green = other publishers (FOPH, CARA, Swissnoso, Open Medical); yellow = HL7 International; blue = HL7 Europe; lavender = IHE.
+Publisher, as the IGs are grouped on [fhir.ch](https://fhir.ch/), is in the table below.
 
 | IG | Latest on fhir.ch | Publisher (fhir.ch) | Swiss IGs it depends on |
 |---|---|---|---|
