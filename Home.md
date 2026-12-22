@@ -17,11 +17,29 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * check https://github.com/hl7ch/ch-term/issues
    * new publication before Core publication
  
-* Ballot 2027 plan
-   *
+* Ballot 2027 plan (proposal)
+
+   Planned new ballot cycle with updates for the following FHIR Implementation Guides:  
+   STU Ballots: CH Core (8.0.0-ballot), others tbd  
+   Informative Ballots: tbd
+
+   * Wed, 21.04.2027 Call for candidates closes, draft IG list reviewed in telco
+   * Tue, 25.05.2027 HL7 board decision on IG proposals from outside HL7.ch groups
+   * Tue, 08.06.2027 IG delivery
+   * Tue, 15.06.2027 TC meeting (virtual, tbc): Announcement of ballots
+   * Mon, 21.06.2027 Publication of FHIR IGs
+   * Mon, 02.08.2027 End of registration for voting / Start of ballot
+   * Mon, 27.09. - Fri, 01.10.2027 DigiSuisseathon, Bern: testing of the ballot versions
+   * Fri, 08.10.2027 End of voting procedure
+   * Mon, 18.10.2027 Publication of interim result of voting procedure to participants
+   * Tue, 09.11.2027 TC meeting (tbc): Status of ballot reconciliation
+   * Tue, 30.11.2027 Publication of result of voting procedure, start of objection period
+   * Tue, 14.12.2027 End of objection period, publication of the final versions afterwards
+
+   Note: If you want to ballot an IG outside of a HL7.ch group, you need to be a member and get it accepted by the HL7 board by 25.05.2027, see https://github.com/hl7ch/ch-core/wiki/HL7.ch-FHIR-IG-Balloting
 
 * Meetings/Events 
-   * Next telco: 17.1.2027 
+   * Next telco: 27.1.2027 
 
 * AOB
    * 
