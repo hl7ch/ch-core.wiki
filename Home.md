@@ -26,8 +26,8 @@ Please put an issue on the agenda for our calls (send an e-mail before) if you w
    * Wed, 21.04.2027 Call for candidates closes, draft IG list reviewed in telco
    * Tue, 25.05.2027 HL7 board decision on IG proposals from outside HL7.ch groups
    * Tue, 08.06.2027 IG delivery
-   * Tue, 15.06.2027 TC meeting (virtual, tbc): Announcement of ballots
    * Mon, 21.06.2027 Publication of FHIR IGs
+   * Tue, 22.06.2027 TC meeting (virtual, tbc): Presentation of IGs
    * Mon, 02.08.2027 End of registration for voting / Start of ballot
    * Mon, 27.09. - Fri, 01.10.2027 DigiSuisseathon, Bern: testing of the ballot versions
    * Fri, 08.10.2027 End of voting procedure
